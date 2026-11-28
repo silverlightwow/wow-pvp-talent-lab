@@ -18452,7 +18452,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "mage-frost",
-  "generated_at": "2026-11-28T08:35:38.000908+00:00",
+  "generated_at": "2026-11-28T20:44:22.800992+00:00",
   "validation": {
     "abilities": 9,
     "abilities_with_pvp_mechanics": 9,
@@ -18503,8 +18503,8 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "abff1182238d67b36972555a7dff6263611ad1077fb055a384e7329dd85acf3b",
-    "captured_at": "2026-11-28T08:22:30.797881+00:00",
+    "snapshot_hash": "a6424bcd846835fc0edc2672f576481e56aa30c04fb846204ec5b832f0fda280",
+    "captured_at": "2026-11-28T20:31:15.484754+00:00",
     "parser_hash": "7115a5f72cda032b68bc259a8c5e51da35b406d86d7e0a04092cb5338bd2bedb",
     "captured_parser_hash": "7115a5f72cda032b68bc259a8c5e51da35b406d86d7e0a04092cb5338bd2bedb",
     "archival_replay": false,
