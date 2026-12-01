@@ -16301,7 +16301,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "shaman-enhancement",
-  "generated_at": "2026-11-30T09:12:08.120671+00:00",
+  "generated_at": "2026-12-01T03:21:33.525120+00:00",
   "validation": {
     "abilities": 7,
     "abilities_with_pvp_mechanics": 7,
@@ -16352,8 +16352,8 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "d896bd88909879bc773917859e3dbd4e049b30aec32c6cf1582494ccd145b840",
-    "captured_at": "2026-11-30T08:56:29.026331+00:00",
+    "snapshot_hash": "a795f6e6e9ed841174a98968f1be01e4c5cf00500db49178a68af68d33ce63b9",
+    "captured_at": "2026-12-01T03:04:51.379009+00:00",
     "parser_hash": "7115a5f72cda032b68bc259a8c5e51da35b406d86d7e0a04092cb5338bd2bedb",
     "captured_parser_hash": "7115a5f72cda032b68bc259a8c5e51da35b406d86d7e0a04092cb5338bd2bedb",
     "archival_replay": false,
