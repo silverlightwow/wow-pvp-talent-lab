@@ -1,8 +1,8 @@
 window.WOW_PVP_DATA = {
   "class_name": "Warlock",
   "spec_name": "Destruction",
-  "tree_build": "12.1.7.71238",
-  "simc_build": "12.1.7.71238",
+  "tree_build": "12.1.7.71240",
+  "simc_build": "12.1.7.71240",
   "drustvar_builds": [
     "12.1.5.70783"
   ],
@@ -17,9 +17,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -77,9 +77,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -137,9 +137,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -197,9 +197,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -258,9 +258,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -384,7 +384,7 @@ window.WOW_PVP_DATA = {
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         },
         {
           "rank": 2,
@@ -404,7 +404,7 @@ window.WOW_PVP_DATA = {
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -419,9 +419,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -477,7 +477,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         },
         {
           "rank": 2,
@@ -486,7 +486,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -501,9 +501,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -562,9 +562,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -625,9 +625,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -745,9 +745,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -808,9 +808,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -872,9 +872,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -933,9 +933,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -1053,9 +1053,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -1173,9 +1173,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -1234,9 +1234,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -1298,7 +1298,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 6789,
           "source_spell_id": 108396,
           "effect_index": 1,
-          "effect_text": "Direct Heal% (136)",
+          "effect_text": "Heal for % of Total Health",
           "base_value": 20.0,
           "spell_pvp_multiplier": 0.5,
           "amount_kind": "direct",
@@ -1315,8 +1315,9 @@ window.WOW_PVP_DATA = {
           ],
           "aura_rules": [],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -1337,9 +1338,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -1401,9 +1402,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -1465,9 +1466,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -1530,9 +1531,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -1591,9 +1592,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -1699,9 +1700,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -1760,9 +1761,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -1822,9 +1823,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -1946,9 +1947,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -2009,9 +2010,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -2070,9 +2071,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -2133,9 +2134,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -2194,9 +2195,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -2255,9 +2256,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -2319,9 +2320,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -2382,9 +2383,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -2502,9 +2503,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -2563,9 +2564,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -2626,9 +2627,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -2689,9 +2690,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -2753,9 +2754,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -2817,9 +2818,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -2881,9 +2882,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -2942,9 +2943,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -3000,7 +3001,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         },
         {
           "rank": 2,
@@ -3009,7 +3010,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3024,9 +3025,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -3085,9 +3086,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -3143,7 +3144,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         },
         {
           "rank": 2,
@@ -3152,7 +3153,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3167,9 +3168,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -3228,9 +3229,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -3330,9 +3331,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -3571,9 +3572,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -3674,9 +3675,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -3796,9 +3797,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -3879,7 +3880,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 116858,
           "source_spell_id": 116858,
           "effect_index": 1,
-          "effect_text": "School Damage (2): chromatic (SP mod: 4.29049)",
+          "effect_text": "School Damage (Fire, Nature, Frost, Shadow, Arcane) (SP mod: 4.29049)",
           "base_value": null,
           "spell_pvp_multiplier": 2.28099,
           "amount_kind": "direct",
@@ -3902,9 +3903,9 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
-            "simc_generated"
+            "simc"
           ],
           "source_notes": [],
           "confidence": "high"
@@ -3924,9 +3925,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -4054,9 +4055,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -4188,9 +4189,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -4322,9 +4323,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -4383,9 +4384,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -4445,9 +4446,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -4507,9 +4508,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -4568,9 +4569,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -4631,9 +4632,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -4695,9 +4696,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -4759,9 +4760,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -4822,9 +4823,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -4952,9 +4953,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -5011,7 +5012,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         },
         {
           "rank": 2,
@@ -5020,7 +5021,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -5035,9 +5036,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -5096,9 +5097,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -5155,7 +5156,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         },
         {
           "rank": 2,
@@ -5164,7 +5165,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -5179,9 +5180,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -5308,9 +5309,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -5369,9 +5370,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -5431,9 +5432,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -5589,9 +5590,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -5793,9 +5794,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -5854,9 +5855,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -5916,9 +5917,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -6050,9 +6051,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -6114,9 +6115,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -6178,9 +6179,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -6240,9 +6241,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -6432,9 +6433,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -6496,9 +6497,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -6633,9 +6634,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -6690,7 +6691,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         },
         {
           "rank": 2,
@@ -6699,7 +6700,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -6714,9 +6715,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -6777,9 +6778,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -6840,9 +6841,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -6897,7 +6898,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         },
         {
           "rank": 2,
@@ -6906,7 +6907,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -6921,9 +6922,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -7182,9 +7183,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -7311,9 +7312,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -7373,9 +7374,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -7433,9 +7434,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -7495,9 +7496,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -7556,9 +7557,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -7760,9 +7761,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -7819,9 +7820,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -7878,9 +7879,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -7937,9 +7938,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -7996,9 +7997,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -8196,9 +8197,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -8248,7 +8249,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         },
         {
           "rank": 2,
@@ -8257,7 +8258,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -8272,9 +8273,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -8329,9 +8330,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Hellcaller",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -8556,9 +8557,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Hellcaller",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -8617,9 +8618,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Hellcaller",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -8751,9 +8752,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Hellcaller",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -8812,9 +8813,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Hellcaller",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -8930,9 +8931,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Hellcaller",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -9032,9 +9033,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Hellcaller",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -9093,9 +9094,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Hellcaller",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -9154,9 +9155,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Hellcaller",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -9215,9 +9216,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Hellcaller",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -9276,9 +9277,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Hellcaller",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -9337,9 +9338,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Hellcaller",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -9398,9 +9399,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Hellcaller",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -9459,9 +9460,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Hellcaller",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -9593,9 +9594,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Hellcaller",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -9654,9 +9655,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Hellcaller",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -9715,9 +9716,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Hellcaller",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -9852,9 +9853,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Diabolist",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -9914,9 +9915,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Diabolist",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -9975,9 +9976,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Diabolist",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -10093,9 +10094,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Diabolist",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -10227,9 +10228,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Diabolist",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -10361,9 +10362,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Diabolist",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -10422,9 +10423,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Diabolist",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -10540,9 +10541,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Diabolist",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -10601,9 +10602,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Diabolist",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -10662,9 +10663,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Diabolist",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -10723,9 +10724,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Diabolist",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -10784,9 +10785,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Diabolist",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -10845,9 +10846,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Diabolist",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -10906,9 +10907,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Diabolist",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -10967,9 +10968,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Diabolist",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -11028,9 +11029,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Diabolist",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -11151,9 +11152,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Diabolist",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Warlock",
         "class_id": 9,
         "spec_name": "Destruction",
@@ -11298,7 +11299,7 @@ window.WOW_PVP_DATA = {
         "class_id": 9,
         "spec_id": 267,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71238",
+        "wow_build": "12.1.7.71240",
         "icon": "spell_fire_immolation",
         "icon_candidates": [
           "spell_fire_immolation"
@@ -11396,7 +11397,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 348,
           "source_spell_id": 157736,
           "effect_index": 1,
-          "effect_text": "Apply Aura (6) | Periodic Damage (3): fire every 3 seconds (SP mod: 0.58469)",
+          "effect_text": "Apply Aura: Periodic Damage",
           "base_value": null,
           "spell_pvp_multiplier": 1.04348,
           "amount_kind": "periodic",
@@ -11424,8 +11425,9 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -11454,7 +11456,7 @@ window.WOW_PVP_DATA = {
         "class_id": 9,
         "spec_id": 267,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71238",
+        "wow_build": "12.1.7.71240",
         "icon": "spell_shadow_possession",
         "icon_candidates": [
           "spell_shadow_possession"
@@ -11531,7 +11533,7 @@ window.WOW_PVP_DATA = {
         "class_id": 9,
         "spec_id": 267,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71238",
+        "wow_build": "12.1.7.71240",
         "icon": "spell_fire_burnout",
         "icon_candidates": [
           "spell_fire_burnout"
@@ -11636,7 +11638,7 @@ window.WOW_PVP_DATA = {
         "class_id": 9,
         "spec_id": 267,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71238",
+        "wow_build": "12.1.7.71240",
         "icon": "spell_shadow_demonictactics",
         "icon_candidates": [
           "spell_shadow_demonictactics"
@@ -11713,7 +11715,7 @@ window.WOW_PVP_DATA = {
         "class_id": 9,
         "spec_id": 267,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71238",
+        "wow_build": "12.1.7.71240",
         "icon": "spell_fire_immolation",
         "icon_candidates": [
           "spell_fire_immolation"
@@ -11835,7 +11837,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 193541,
           "source_spell_id": 157736,
           "effect_index": 1,
-          "effect_text": "Apply Aura (6) | Periodic Damage (3): fire every 3 seconds (SP mod: 0.58469)",
+          "effect_text": "Apply Aura: Periodic Damage",
           "base_value": null,
           "spell_pvp_multiplier": 1.04348,
           "amount_kind": "periodic",
@@ -11865,8 +11867,9 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -11895,7 +11898,7 @@ window.WOW_PVP_DATA = {
         "class_id": 9,
         "spec_id": 267,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71238",
+        "wow_build": "12.1.7.71240",
         "icon": "spell_shadow_lifedrain02",
         "icon_candidates": [
           "spell_shadow_lifedrain02"
@@ -12244,16 +12247,6 @@ window.WOW_PVP_DATA = {
     ]
   },
   "source_warnings": [
-    {
-      "source": "wowhead",
-      "spell_id": 111771,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=111771'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 116858,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=116858'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
     {
       "source": "wowhead",
       "spell_id": 152108,
@@ -12811,23 +12804,8 @@ window.WOW_PVP_DATA = {
     },
     {
       "source": "wowhead",
-      "spell_id": 108396,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=108396'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 119898,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=119898'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
       "spell_id": 137042,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=137042'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 157736,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=157736'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -13855,8 +13833,8 @@ window.WOW_PVP_DATA = {
     "external": []
   },
   "spellbook_inventory": {
-    "build": "12.1.7.71238",
-    "source_ref": "5b2ebab81bc8f701c0e7850ce4eb37d43b7445a9",
+    "build": "12.1.7.71240",
+    "source_ref": "115a8b7cb4f5852454eff8fc18383cad5507e6ca",
     "baseline_spell_ids": [
       126,
       348,
@@ -17328,7 +17306,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "warlock-destruction",
-  "generated_at": "2026-12-02T03:43:25.749049+00:00",
+  "generated_at": "2026-12-03T10:54:25.072542+00:00",
   "validation": {
     "abilities": 6,
     "abilities_with_pvp_mechanics": 6,
@@ -17336,28 +17314,18 @@ window.WOW_PVP_DATA = {
     "changed_tooltips": 33,
     "talents_with_pvp_mechanics": 39,
     "unique_nodes": 109,
-    "tree_build": "12.1.7.71238",
-    "simc_build": "12.1.7.71238",
+    "tree_build": "12.1.7.71240",
+    "simc_build": "12.1.7.71240",
     "drustvar_builds": [
       "12.1.5.70783"
     ],
     "verification_status": "VERIFIED",
     "fetch_error_count": 0,
-    "source_warning_count": 154,
+    "source_warning_count": 149,
     "unresolved_count": 0,
     "review_required_count": 0,
     "fetch_error_examples": [],
     "source_warning_examples": [
-      {
-        "source": "wowhead",
-        "spell_id": 111771,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=111771'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-      },
-      {
-        "source": "wowhead",
-        "spell_id": 116858,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=116858'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-      },
       {
         "source": "wowhead",
         "spell_id": 152108,
@@ -17372,6 +17340,16 @@ window.WOW_PVP_DATA = {
         "source": "wowhead",
         "spell_id": 196408,
         "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=196408'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      },
+      {
+        "source": "wowhead",
+        "spell_id": 196447,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=196447'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      },
+      {
+        "source": "wowhead",
+        "spell_id": 205148,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=205148'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       }
     ],
     "unresolved_examples": [],
@@ -17379,12 +17357,12 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "069da3119601cbe2b494af6bf61f0e927e00642f93a0ed0080bfb3b3b5d4c4c3",
-    "captured_at": "2026-12-02T03:26:18.244355+00:00",
-    "parser_hash": "7115a5f72cda032b68bc259a8c5e51da35b406d86d7e0a04092cb5338bd2bedb",
-    "captured_parser_hash": "7115a5f72cda032b68bc259a8c5e51da35b406d86d7e0a04092cb5338bd2bedb",
+    "snapshot_hash": "b07e05ca58a9c82e208d598cdacc67813514aa9bc2cc6b9d196b03c4db684fff",
+    "captured_at": "2026-12-03T10:38:29.505737+00:00",
+    "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
+    "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
-    "evidence_hash": "837832bdb786866b4e307cd05e56dfd2009e1bffd6806056e22497635ff23bba"
+    "evidence_hash": "a90d20918acca5bcdaeeeecb3a4bd995e1c686a780f93f3ccd6af0fbcb53fd08"
   },
   "coverage": {
     "schema": 1,

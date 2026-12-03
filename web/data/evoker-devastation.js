@@ -1,8 +1,8 @@
 window.WOW_PVP_DATA = {
   "class_name": "Evoker",
   "spec_name": "Devastation",
-  "tree_build": "12.1.7.71238",
-  "simc_build": "12.1.7.71238",
+  "tree_build": "12.1.7.71240",
+  "simc_build": "12.1.7.71240",
   "drustvar_builds": [
     "12.1.5.70783"
   ],
@@ -17,9 +17,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -76,9 +76,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -135,9 +135,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -194,9 +194,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -257,9 +257,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -320,9 +320,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -445,9 +445,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -504,9 +504,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -563,7 +563,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         },
         {
           "rank": 2,
@@ -572,7 +572,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -587,9 +587,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -646,9 +646,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -705,7 +705,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         },
         {
           "rank": 2,
@@ -714,7 +714,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -729,9 +729,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -788,9 +788,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -851,9 +851,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -912,9 +912,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -972,9 +972,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -1033,9 +1033,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -1096,9 +1096,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -1155,9 +1155,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -1211,7 +1211,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         },
         {
           "rank": 2,
@@ -1220,7 +1220,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -1235,9 +1235,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -1296,9 +1296,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -1352,7 +1352,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         },
         {
           "rank": 2,
@@ -1361,7 +1361,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -1376,9 +1376,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -1435,9 +1435,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -1497,9 +1497,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -1555,7 +1555,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         },
         {
           "rank": 2,
@@ -1564,7 +1564,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -1579,9 +1579,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -1640,9 +1640,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -1698,7 +1698,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         },
         {
           "rank": 2,
@@ -1707,7 +1707,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -1722,9 +1722,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -1783,9 +1783,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -1842,9 +1842,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -1906,9 +1906,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -1967,9 +1967,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -2030,9 +2030,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -2091,9 +2091,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -2155,9 +2155,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -2217,9 +2217,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -2351,9 +2351,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -3058,9 +3058,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -3119,9 +3119,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -3183,9 +3183,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -3239,7 +3239,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         },
         {
           "rank": 2,
@@ -3248,7 +3248,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3263,9 +3263,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -3324,9 +3324,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -3385,9 +3385,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -3448,9 +3448,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -3507,9 +3507,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -3570,9 +3570,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -3631,9 +3631,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -3692,9 +3692,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -3752,9 +3752,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -3811,9 +3811,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -3870,9 +3870,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -3931,9 +3931,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -4064,9 +4064,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -4126,9 +4126,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -4188,9 +4188,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -4250,9 +4250,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -4312,9 +4312,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -4447,9 +4447,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -4503,7 +4503,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         },
         {
           "rank": 2,
@@ -4512,7 +4512,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -4527,9 +4527,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -4588,9 +4588,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -4649,9 +4649,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -4783,9 +4783,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -4839,7 +4839,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         },
         {
           "rank": 2,
@@ -4848,7 +4848,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -4863,9 +4863,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -5069,9 +5069,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -5131,9 +5131,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -5195,9 +5195,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -5257,9 +5257,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -5315,7 +5315,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         },
         {
           "rank": 2,
@@ -5324,7 +5324,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -5339,9 +5339,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -5397,7 +5397,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         },
         {
           "rank": 2,
@@ -5406,7 +5406,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -5421,9 +5421,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -5480,9 +5480,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -5542,9 +5542,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -5604,9 +5604,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -5666,9 +5666,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -5730,9 +5730,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -5859,9 +5859,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -5993,9 +5993,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -6129,9 +6129,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -6193,9 +6193,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -6252,9 +6252,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -6363,9 +6363,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -6424,9 +6424,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -6486,9 +6486,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -6547,9 +6547,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -6609,9 +6609,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -6670,9 +6670,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -6732,9 +6732,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -6852,7 +6852,7 @@ window.WOW_PVP_DATA = {
             {
               "reason": "SUPERSEDED_DRUSTVAR_EFFECT",
               "source_build": "12.1.5.70783",
-              "current_build": "12.1.7.71238",
+              "current_build": "12.1.7.71240",
               "game_effect_id": 1278387,
               "previous_multiplier": 0.0,
               "current_multiplier": -1.0,
@@ -6879,9 +6879,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -6938,9 +6938,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -6997,9 +6997,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -7056,9 +7056,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -7115,9 +7115,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -7172,9 +7172,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -7224,7 +7224,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         },
         {
           "rank": 2,
@@ -7233,7 +7233,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -7248,9 +7248,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -7380,9 +7380,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Scalecommander",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -7442,9 +7442,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -7504,9 +7504,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Scalecommander",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -7565,9 +7565,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Scalecommander",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -7626,9 +7626,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Scalecommander",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -7687,9 +7687,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Scalecommander",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -7886,9 +7886,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -7947,9 +7947,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -8008,9 +8008,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -8069,9 +8069,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -8197,9 +8197,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -8325,9 +8325,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -8386,9 +8386,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Scalecommander",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -8499,9 +8499,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Scalecommander",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -8560,9 +8560,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Scalecommander",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -8621,9 +8621,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Scalecommander",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -8682,9 +8682,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -8743,9 +8743,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -8804,9 +8804,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -8865,9 +8865,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -8999,9 +8999,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Scalecommander",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -9060,9 +9060,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Scalecommander",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -9121,9 +9121,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Scalecommander",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -9182,9 +9182,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Scalecommander",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -9243,9 +9243,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Scalecommander",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -9304,9 +9304,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Scalecommander",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -9365,9 +9365,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Scalecommander",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -9426,9 +9426,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -9487,9 +9487,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -9548,9 +9548,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -9609,9 +9609,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -9670,9 +9670,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -9731,9 +9731,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Scalecommander",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -9845,9 +9845,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Devastation",
@@ -10019,7 +10019,7 @@ window.WOW_PVP_DATA = {
         "class_id": 13,
         "spec_id": 1467,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71238",
+        "wow_build": "12.1.7.71240",
         "icon": "ability_evoker_disintegrate",
         "icon_candidates": [
           "ability_evoker_disintegrate"
@@ -10182,7 +10182,7 @@ window.WOW_PVP_DATA = {
         "class_id": 13,
         "spec_id": 1467,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71238",
+        "wow_build": "12.1.7.71240",
         "icon": "ability_evoker_firebreath",
         "icon_candidates": [
           "ability_evoker_firebreath"
@@ -10321,7 +10321,7 @@ window.WOW_PVP_DATA = {
         "class_id": 13,
         "spec_id": 1467,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71238",
+        "wow_build": "12.1.7.71240",
         "icon": "ability_evoker_livingflame",
         "icon_candidates": [
           "ability_evoker_livingflame"
@@ -10540,7 +10540,7 @@ window.WOW_PVP_DATA = {
         "class_id": 13,
         "spec_id": 1467,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71238",
+        "wow_build": "12.1.7.71240",
         "icon": "ability_evoker_azurestrike",
         "icon_candidates": [
           "ability_evoker_azurestrike"
@@ -10644,7 +10644,7 @@ window.WOW_PVP_DATA = {
         "class_id": 13,
         "spec_id": 1467,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71238",
+        "wow_build": "12.1.7.71240",
         "icon": "spell_frost_coldhearted",
         "icon_candidates": [
           "spell_frost_coldhearted"
@@ -12646,8 +12646,8 @@ window.WOW_PVP_DATA = {
     "external": []
   },
   "spellbook_inventory": {
-    "build": "12.1.7.71238",
-    "source_ref": "5b2ebab81bc8f701c0e7850ce4eb37d43b7445a9",
+    "build": "12.1.7.71240",
+    "source_ref": "115a8b7cb4f5852454eff8fc18383cad5507e6ca",
     "baseline_spell_ids": [
       355913,
       356995,
@@ -15142,7 +15142,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "evoker-devastation",
-  "generated_at": "2026-12-02T03:38:45.277142+00:00",
+  "generated_at": "2026-12-03T10:49:30.546646+00:00",
   "validation": {
     "abilities": 5,
     "abilities_with_pvp_mechanics": 5,
@@ -15150,8 +15150,8 @@ window.WOW_PVP_DATA = {
     "changed_tooltips": 15,
     "talents_with_pvp_mechanics": 20,
     "unique_nodes": 115,
-    "tree_build": "12.1.7.71238",
-    "simc_build": "12.1.7.71238",
+    "tree_build": "12.1.7.71240",
+    "simc_build": "12.1.7.71240",
     "drustvar_builds": [
       "12.1.5.70783"
     ],
@@ -15193,12 +15193,12 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "069da3119601cbe2b494af6bf61f0e927e00642f93a0ed0080bfb3b3b5d4c4c3",
-    "captured_at": "2026-12-02T03:26:18.244355+00:00",
-    "parser_hash": "7115a5f72cda032b68bc259a8c5e51da35b406d86d7e0a04092cb5338bd2bedb",
-    "captured_parser_hash": "7115a5f72cda032b68bc259a8c5e51da35b406d86d7e0a04092cb5338bd2bedb",
+    "snapshot_hash": "b07e05ca58a9c82e208d598cdacc67813514aa9bc2cc6b9d196b03c4db684fff",
+    "captured_at": "2026-12-03T10:38:29.505737+00:00",
+    "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
+    "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
-    "evidence_hash": "9945f0a3aa4304d05f56e80cd4ccaf537f1d8db59a0f3737ef762d0d6d16dcc5"
+    "evidence_hash": "3d05b37570641ec6ff848deb00a3ea48226b531f823137c2a83ade81a6a60bec"
   },
   "coverage": {
     "schema": 1,

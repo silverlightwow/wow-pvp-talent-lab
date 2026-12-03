@@ -1,8 +1,8 @@
 {
   "class_name": "Paladin",
   "spec_name": "Holy",
-  "tree_build": "12.1.7.71238",
-  "simc_build": "12.1.7.71238",
+  "tree_build": "12.1.7.71240",
+  "simc_build": "12.1.7.71240",
   "drustvar_builds": [
     "12.1.5.70783"
   ],
@@ -17,9 +17,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -220,9 +220,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -442,9 +442,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -586,9 +586,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -648,9 +648,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -771,9 +771,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -835,9 +835,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -899,9 +899,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -960,9 +960,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -1100,7 +1100,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         },
         {
           "rank": 2,
@@ -1120,7 +1120,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -1135,9 +1135,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -1198,9 +1198,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -1257,9 +1257,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -1322,9 +1322,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -1381,9 +1381,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -1501,9 +1501,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -1562,9 +1562,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -1623,9 +1623,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -1686,9 +1686,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -1749,9 +1749,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -1808,9 +1808,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -1871,9 +1871,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -1934,9 +1934,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -1996,9 +1996,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -2055,7 +2055,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         },
         {
           "rank": 2,
@@ -2064,7 +2064,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -2079,9 +2079,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -2143,9 +2143,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -2207,9 +2207,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -2268,9 +2268,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -2329,9 +2329,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -2615,7 +2615,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         },
         {
           "rank": 2,
@@ -2655,7 +2655,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -2670,9 +2670,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -2733,9 +2733,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -2794,9 +2794,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -2859,9 +2859,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -2918,9 +2918,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -2977,9 +2977,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -3042,9 +3042,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -3295,9 +3295,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -3422,9 +3422,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -3486,9 +3486,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -3549,9 +3549,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -3612,9 +3612,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -3675,9 +3675,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -3800,9 +3800,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -3862,9 +3862,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -3926,9 +3926,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -4061,9 +4061,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -4125,9 +4125,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -4186,9 +4186,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -4247,9 +4247,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -4383,9 +4383,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -4445,9 +4445,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -4509,9 +4509,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -4571,9 +4571,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -4633,9 +4633,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -4751,9 +4751,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -4810,7 +4810,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         },
         {
           "rank": 2,
@@ -4819,7 +4819,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -4834,9 +4834,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -4961,7 +4961,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         },
         {
           "rank": 2,
@@ -4981,7 +4981,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -4996,9 +4996,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -5119,9 +5119,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -5307,9 +5307,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -5369,9 +5369,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -5430,9 +5430,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -5490,9 +5490,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -5551,9 +5551,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -5685,9 +5685,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -5747,9 +5747,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -5877,9 +5877,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -5939,9 +5939,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -6050,9 +6050,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -6112,9 +6112,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -6174,9 +6174,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -6236,9 +6236,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -6297,9 +6297,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -6359,9 +6359,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -6478,9 +6478,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -6540,9 +6540,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -6669,9 +6669,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -6731,9 +6731,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -6793,9 +6793,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -6857,9 +6857,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -6918,9 +6918,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -6983,9 +6983,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -7061,7 +7061,7 @@
           "talent_spell_id": 157047,
           "source_spell_id": 157128,
           "effect_index": 1,
-          "effect_text": "Apply Aura (6) | Absorb Damage (69) (SP mod: 0.225)",
+          "effect_text": "Apply Aura: Absorb Damage (Arcane, Fire, Frost, Holy, Nature, Physical, Shadow) (SP mod: 0.225)",
           "base_value": null,
           "spell_pvp_multiplier": 0.67,
           "amount_kind": "absorb",
@@ -7078,8 +7078,9 @@
           ],
           "aura_rules": [],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -7100,9 +7101,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -7164,9 +7165,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -7225,9 +7226,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -7287,9 +7288,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -7349,9 +7350,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -7411,9 +7412,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -7472,9 +7473,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -7537,9 +7538,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -7649,9 +7650,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -7707,7 +7708,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         },
         {
           "rank": 2,
@@ -7716,7 +7717,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -7731,9 +7732,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -7792,9 +7793,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -7856,9 +7857,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -7918,9 +7919,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -8092,9 +8093,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -8210,9 +8211,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -8271,9 +8272,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -8334,9 +8335,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -8499,9 +8500,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -8678,9 +8679,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -8741,9 +8742,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -8942,9 +8943,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -9005,9 +9006,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -9164,9 +9165,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -9227,9 +9228,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -9284,7 +9285,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         },
         {
           "rank": 2,
@@ -9293,7 +9294,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -9308,9 +9309,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -9442,9 +9443,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -9504,9 +9505,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -9563,9 +9564,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -9623,9 +9624,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -9682,9 +9683,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -9743,9 +9744,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -9804,9 +9805,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -9865,9 +9866,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -9922,9 +9923,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -9974,7 +9975,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         },
         {
           "rank": 2,
@@ -9983,7 +9984,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71238"
+          "build": "12.1.7.71240"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -9998,9 +9999,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -10055,9 +10056,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -10158,9 +10159,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -10219,9 +10220,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -10281,9 +10282,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -10594,9 +10595,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -10655,9 +10656,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -10716,9 +10717,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -10890,9 +10891,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -10951,9 +10952,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -11012,9 +11013,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -11073,9 +11074,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -11230,9 +11231,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -11291,9 +11292,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -11352,9 +11353,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -11413,9 +11414,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -11474,9 +11475,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -11535,9 +11536,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -11670,9 +11671,9 @@
       "hero_tree": "Lightsmith",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -11817,9 +11818,9 @@
       "hero_tree": "Lightsmith",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -11878,9 +11879,9 @@
       "hero_tree": "Lightsmith",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -11939,9 +11940,9 @@
       "hero_tree": "Lightsmith",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -12000,9 +12001,9 @@
       "hero_tree": "Lightsmith",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -12101,9 +12102,9 @@
       "hero_tree": "Lightsmith",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -12162,9 +12163,9 @@
       "hero_tree": "Lightsmith",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -12223,9 +12224,9 @@
       "hero_tree": "Lightsmith",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -12284,9 +12285,9 @@
       "hero_tree": "Lightsmith",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -12345,9 +12346,9 @@
       "hero_tree": "Lightsmith",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -12406,9 +12407,9 @@
       "hero_tree": "Lightsmith",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -12467,9 +12468,9 @@
       "hero_tree": "Lightsmith",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -12528,9 +12529,9 @@
       "hero_tree": "Lightsmith",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -12662,9 +12663,9 @@
       "hero_tree": "Lightsmith",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -12723,9 +12724,9 @@
       "hero_tree": "Lightsmith",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -12865,9 +12866,9 @@
       "hero_tree": "Lightsmith",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -12926,9 +12927,9 @@
       "hero_tree": "Lightsmith",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -12987,9 +12988,9 @@
       "hero_tree": "Lightsmith",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71238",
-        "generated_at": "2026-12-02T01:11:29.911Z",
-        "content_hash": "70511abd6f9655809bbcf962a6ec2d52",
+        "wow_build": "12.1.7.71240",
+        "generated_at": "2026-12-02T18:47:55.659Z",
+        "content_hash": "765dc836cba7d2156de4a122f917edec",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -13059,7 +13060,7 @@
         "class_id": 2,
         "spec_id": 65,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71238",
+        "wow_build": "12.1.7.71240",
         "icon": "spell_holy_divineprotection",
         "icon_candidates": [
           "spell_holy_divineprotection"
@@ -13102,7 +13103,7 @@
               "kind": "percent_value",
               "expression": "$s1",
               "source": "simc_exact_build",
-              "build": "12.1.7.71238"
+              "build": "12.1.7.71240"
             },
             {
               "old": 20.0,
@@ -13110,7 +13111,7 @@
               "kind": "percent_value",
               "expression": "$w1",
               "source": "simc_exact_build",
-              "build": "12.1.7.71238"
+              "build": "12.1.7.71240"
             }
           ],
           "conditional_display_formulas": [],
@@ -13170,7 +13171,7 @@
         "class_id": 2,
         "spec_id": 65,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71238",
+        "wow_build": "12.1.7.71240",
         "icon": "spell_holy_flashheal",
         "icon_candidates": [
           "spell_holy_flashheal"
@@ -13292,7 +13293,7 @@
         "class_id": 2,
         "spec_id": 65,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71238",
+        "wow_build": "12.1.7.71240",
         "icon": "spell_holy_innerfire",
         "icon_candidates": [
           "spell_holy_innerfire"
@@ -13469,7 +13470,7 @@
         "class_id": 2,
         "spec_id": 65,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71238",
+        "wow_build": "12.1.7.71240",
         "icon": "spell_holy_crusaderstrike",
         "icon_candidates": [
           "spell_holy_crusaderstrike"
@@ -13572,7 +13573,7 @@
         "class_id": 2,
         "spec_id": 65,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71238",
+        "wow_build": "12.1.7.71240",
         "icon": "ability_paladin_beaconoflight",
         "icon_candidates": [
           "ability_paladin_beaconoflight"
@@ -13665,7 +13666,7 @@
         "class_id": 2,
         "spec_id": 65,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71238",
+        "wow_build": "12.1.7.71240",
         "icon": "ability_paladin_beaconoflight",
         "icon_candidates": [
           "ability_paladin_beaconoflight"
@@ -13763,7 +13764,7 @@
         "class_id": 2,
         "spec_id": 65,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71238",
+        "wow_build": "12.1.7.71240",
         "icon": "spell_holy_surgeoflight",
         "icon_candidates": [
           "spell_holy_surgeoflight"
@@ -13866,7 +13867,7 @@
         "class_id": 2,
         "spec_id": 65,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71238",
+        "wow_build": "12.1.7.71240",
         "icon": "inv_helmet_96",
         "icon_candidates": [
           "inv_helmet_96"
@@ -14020,7 +14021,7 @@
         "class_id": 2,
         "spec_id": 65,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71238",
+        "wow_build": "12.1.7.71240",
         "icon": "spell_holy_righteousfury",
         "icon_candidates": [
           "spell_holy_righteousfury"
@@ -14289,7 +14290,7 @@
         "class_id": 2,
         "spec_id": 65,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71238",
+        "wow_build": "12.1.7.71240",
         "icon": "spell_holy_righteousfury",
         "icon_candidates": [
           "spell_holy_righteousfury"
@@ -14432,7 +14433,7 @@
         "class_id": 2,
         "spec_id": 65,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71238",
+        "wow_build": "12.1.7.71240",
         "icon": "ability_paladin_shieldofvengeance",
         "icon_candidates": [
           "ability_paladin_shieldofvengeance"
@@ -14858,16 +14859,6 @@
     ]
   },
   "source_warnings": [
-    {
-      "source": "wowhead",
-      "spell_id": 114154,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=114154'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 115750,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115750'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
     {
       "source": "wowhead",
       "spell_id": 146956,
@@ -15550,28 +15541,8 @@
     },
     {
       "source": "wowhead",
-      "spell_id": 115675,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115675'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 123830,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=123830'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 137026,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=137026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
       "spell_id": 137028,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=137028'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 157128,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=157128'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -16627,8 +16598,8 @@
     "external": []
   },
   "spellbook_inventory": {
-    "build": "12.1.7.71238",
-    "source_ref": "5b2ebab81bc8f701c0e7850ce4eb37d43b7445a9",
+    "build": "12.1.7.71240",
+    "source_ref": "115a8b7cb4f5852454eff8fc18383cad5507e6ca",
     "baseline_spell_ids": [
       498,
       642,
@@ -20281,7 +20252,7 @@
     }
   },
   "slug": "paladin-holy",
-  "generated_at": "2026-12-02T03:40:36.045455+00:00",
+  "generated_at": "2026-12-03T10:51:37.032788+00:00",
   "validation": {
     "abilities": 11,
     "abilities_with_pvp_mechanics": 11,
@@ -20289,28 +20260,18 @@
     "changed_tooltips": 26,
     "talents_with_pvp_mechanics": 39,
     "unique_nodes": 125,
-    "tree_build": "12.1.7.71238",
-    "simc_build": "12.1.7.71238",
+    "tree_build": "12.1.7.71240",
+    "simc_build": "12.1.7.71240",
     "drustvar_builds": [
       "12.1.5.70783"
     ],
     "verification_status": "VERIFIED",
     "fetch_error_count": 0,
-    "source_warning_count": 179,
+    "source_warning_count": 173,
     "unresolved_count": 0,
     "review_required_count": 0,
     "fetch_error_examples": [],
     "source_warning_examples": [
-      {
-        "source": "wowhead",
-        "spell_id": 114154,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=114154'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-      },
-      {
-        "source": "wowhead",
-        "spell_id": 115750,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115750'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-      },
       {
         "source": "wowhead",
         "spell_id": 146956,
@@ -20325,6 +20286,16 @@
         "source": "wowhead",
         "spell_id": 156910,
         "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=156910'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      },
+      {
+        "source": "wowhead",
+        "spell_id": 157047,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=157047'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      },
+      {
+        "source": "wowhead",
+        "spell_id": 183416,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=183416'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       }
     ],
     "unresolved_examples": [],
@@ -20332,12 +20303,12 @@
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "069da3119601cbe2b494af6bf61f0e927e00642f93a0ed0080bfb3b3b5d4c4c3",
-    "captured_at": "2026-12-02T03:26:18.244355+00:00",
-    "parser_hash": "7115a5f72cda032b68bc259a8c5e51da35b406d86d7e0a04092cb5338bd2bedb",
-    "captured_parser_hash": "7115a5f72cda032b68bc259a8c5e51da35b406d86d7e0a04092cb5338bd2bedb",
+    "snapshot_hash": "b07e05ca58a9c82e208d598cdacc67813514aa9bc2cc6b9d196b03c4db684fff",
+    "captured_at": "2026-12-03T10:38:29.505737+00:00",
+    "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
+    "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
-    "evidence_hash": "68aad84356a37f3d66877abb0021498fe52d2b50ed1c97512f97fe6989f150f0"
+    "evidence_hash": "8f36d74a1767245b7d591b3a1b1c4b9b406c8fb6bcce0d1e0eaa0be5bb202a8f"
   },
   "coverage": {
     "schema": 1,
