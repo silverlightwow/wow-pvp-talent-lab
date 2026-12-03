@@ -455,6 +455,21 @@ def tooltip_for_specialization(page: WowheadSpellPage, aura_ids, *, simc_dump=No
                     continue
                 raise ValueError(f'Unverified {kind} metadata override for spell {page.spell_id}: {value!r}')
             lines = [value if re.fullmatch(patterns[kind], line, re.I) else line for line in lines]
+    spell = simc_dump.spells.get(page.spell_id) if simc_dump else None
+    if spell is not None and aura_ids:
+        # A provider may show the cost for an un-specialized character.
+        # A matching class-specialization power record owns this cost.
+        resources = re.findall(
+            r"^Resource[ \t]*:[ \t]*(\d+(?:\.\d+)?)% Base Mana \(0\) \(id=\d+\) w/ [^\n]+? \(id=(\d+)\)[ \t]*$",
+            "\n".join(spell.raw.splitlines()), re.M,
+        )
+        scoped_costs = [float(cost) for cost, aura in resources if int(aura) in aura_ids]
+        header_costs = [(index, float(match[1])) for index, line in enumerate(lines)
+                        if (match := re.fullmatch(r"(\d+(?:\.\d+)?)% of base mana", line, re.I))]
+        if len(scoped_costs) == len(header_costs) == 1:
+            index, observed = header_costs[0]
+            if observed in {float(cost) for cost, _ in resources}:
+                lines[index] = f"{scoped_costs[0]:g}% of base mana"
     return "\n".join(lines)
 
 
