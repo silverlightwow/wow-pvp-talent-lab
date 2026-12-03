@@ -54,8 +54,9 @@ async def collect(args):
             for item in class_specs:
                 _, rows = await raidbots.fetch_spec_tree(client, class_name=class_name, spec_name=item['spec_name'])
                 roots = {int(row['spell_id']) for row in rows if row.get('spell_id')}
+                display_ids = {int(row['visible_spell_id']) for row in rows if row.get('visible_spell_id')}
                 ids.update(roots)
-                ids.update(int(row['visible_spell_id']) for row in rows if row.get('visible_spell_id'))
+                ids.update(display_ids)
                 abilities = spellbook.ability_roots(spellbook_tables, dump,
                     class_id=item['class_id'], spec_id=item['spec_id'], talent_spell_ids=roots,
                     class_name=class_name, spec_name=item['spec_name'])
@@ -67,6 +68,8 @@ async def collect(args):
                     ability_spell_ids=ability_ids,
                 )
                 ids.update(d.target_spell_id for d in dependencies)
+                for spell_id in roots | ability_ids | display_ids:
+                    ids.update(simc.named_embedded_descriptions(scoped, spell_id))
                 # A harmless superset of in-scope off-tree candidates allows
                 # future official ability notes without per-spell exceptions.
                 names = {blizzard_hotfixes._normalize_name(h.talent_name) for h in official

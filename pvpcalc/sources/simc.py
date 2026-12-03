@@ -2144,6 +2144,24 @@ def _player_text_sections(
     return result
 
 
+def player_description_lines(spell: SimcSpell) -> list[str]:
+    description = re.search(r"^Description\s*:", spell.raw, re.M)
+    if description is None:
+        return []
+    block = re.split(r"\n(?:Tooltip|Variables)\s*:", spell.raw[description.start():], maxsplit=1)[0]
+    return _player_text_sections(block)
+
+
+def named_embedded_descriptions(dump: SimcDump, spell_id: int) -> set[int]:
+    spell = dump.spells.get(spell_id)
+    if spell is None:
+        return set()
+    text = "\n".join(player_description_lines(spell))
+    return {int(match[1]) for match in re.finditer(
+        r"\$@spellname(\d+)\s*:\s*\$@spelldesc\1\b", text)
+        if int(match[1]) in dump.spells and int(match[1]) != spell_id}
+
+
 def simple_player_description(dump, spell_id, *, class_name, spec_name, spec_names):
     """Resolve only literal base values and proven class-specialization branches.
 
