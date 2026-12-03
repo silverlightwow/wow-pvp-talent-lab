@@ -72,6 +72,39 @@ def test_unknown_index_and_unparsed_current_directive_fail_closed():
             NEW: article("November 24, 2026", "Strange interaction changes by 37% in PvP combat.")})))
 
 
+def test_new_retail_bulletin_without_pvp_tuning_keeps_previous_directives():
+    client = Client({INDEX: index(NEXT),
+                     NEW: article("October 27, 2026", OLD_TEXT) + article("November 10, 2026", NEW_TEXT),
+                     NEXT: '''<article><h1>Hotfixes: December 2, 2026</h1><section class="blog">
+                        <h2>Hotfixes</h2><p><strong>December 2, 2026</strong></p>
+                        <p><strong>Classes</strong></p>
+                        <ul><li>Fixed an issue with parry and dodge.</li></ul></section></article>'''})
+    results = asyncio.run(h.fetch_official_pvp_hotfixes(client,
+        previous_keys={("2026-10-27", OLD_TEXT)}, previous_sources={NEW}))
+    assert [item.text for item in results] == [OLD_TEXT, NEW_TEXT]
+    assert h.snapshot_for_hotfixes(results)["latest_date"] == "2026-11-10"
+
+
+@pytest.mark.parametrize("body", [
+    "<p><strong>December 2, 2026</strong></p><p><strong>Classes</strong></p><ul></ul>",
+    "<p><strong>December 1, 2026</strong></p><ul><li>Fixed a quest.</li></ul>",
+    "<ul><li>December 2, 2026</li><li>Fixed a quest.</li></ul>",
+])
+def test_empty_or_mismatched_article_cannot_be_treated_as_no_pvp_tuning(body):
+    client = Client({INDEX: index(NEXT), NEXT: f'<section class="blog">{body}</section>'})
+    with pytest.raises(RuntimeError, match="yielded no parseable PvP"):
+        asyncio.run(h.fetch_official_pvp_hotfixes(client))
+
+
+def test_a_dated_bulletin_still_rejects_unparsed_numeric_pvp_tuning():
+    html = '''<section class="blog"><p><strong>December 2, 2026</strong></p>
+              <p><strong>Player versus Player</strong></p>
+              <ul><li>New Ability now grants 3 charges.</li></ul></section>'''
+    client = Client({INDEX: index(NEXT), NEXT: html})
+    with pytest.raises(RuntimeError, match="Unparsed numeric PvP hotfix.*New Ability"):
+        asyncio.run(h.fetch_official_pvp_hotfixes(client))
+
+
 def test_same_directive_words_under_different_classes_remain_distinct():
     client = Client({INDEX: index(NEW), NEW:
         article("November 24, 2026", NEW_TEXT, "Priest") +

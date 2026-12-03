@@ -15,7 +15,7 @@ from ..http import CachedClient
 
 
 # Legacy article is an archive seed, not the current feed.
-# Discover current Retail articles from Blizzard?s official game index.
+# Discover current Retail articles from Blizzard's official game index.
 OFFICIAL_HOTFIX_INDEX = "https://news.blizzard.com/en-us/world-of-warcraft"
 OFFICIAL_HOTFIX_URL = (
     "https://news.blizzard.com/en-us/article/24296142"
@@ -25,6 +25,7 @@ _DATE_RE = re.compile(
     r"^(January|February|March|April|May|June|July|August|"
     r"September|October|November|December)\s+\d{1,2},\s+\d{4}$"
 )
+_ARTICLE_DATE_RE = re.compile(r"hotfixes-([a-z]+)-(\d{1,2})-(20\d{2})")
 
 _PERCENT_RE = re.compile(
     r"(?<![\d.])(?P<value>\d+(?:\.\d+)?)\s*%"
@@ -659,23 +660,27 @@ def parse_official_pvp_hotfixes(
     html: str,
     *,
     recent_days: int | None = 14,
+    article_date: date | None = None,
 ) -> list[OfficialPvpHotfix]:
     soup = BeautifulSoup(html, "lxml")
+    article_body = soup.select_one("section.blog")
+    content = article_body if article_body is not None else soup
 
     current_date = None
     active_section = None
     parsed: list[OfficialPvpHotfix] = []
+    dates_with_entries: set[date] = set()
     numeric_pvp_dates: set[date] = set()
     unparsed_numeric_pvp: list[tuple[date, str]] = []
 
-    for node in soup.find_all(
+    for node in content.find_all(
         ["h1", "h2", "h3", "h4", "p", "li"]
     ):
         text = _clean_text(
             node.get_text(" ", strip=True)
         )
 
-        maybe_date = _parse_date(text)
+        maybe_date = _parse_date(text) if node.name != "li" and node.find_parent("li") is None else None
         if maybe_date is not None:
             current_date = maybe_date
             active_section = None
@@ -723,6 +728,9 @@ def parse_official_pvp_hotfixes(
         # are actual hotfix statements.
         if node.find("li") is not None:
             continue
+
+        if current_date is not None and text:
+            dates_with_entries.add(current_date)
 
         context_path = (
             _list_context_path(
@@ -840,6 +848,10 @@ def parse_official_pvp_hotfixes(
             )
 
     if not parsed:
+        # A newly rolled article may contain no PvP tuning. Accept that only
+        # when the actual article body has entries for the date in its URL.
+        if article_body is not None and article_date in dates_with_entries:
+            return []
         raise RuntimeError(
             "Official Blizzard hotfix page yielded no parseable PvP "
             "percentage changes; refusing to claim fresh verification."
@@ -958,6 +970,17 @@ def _official_article_id(url: str) -> str:
     return match[1]
 
 
+def _official_article_date(url: str) -> date | None:
+    slug = urlsplit(url).path.rstrip("/").rsplit("/", 1)[-1]
+    match = _ARTICLE_DATE_RE.fullmatch(slug)
+    if match is None:
+        return None
+    try:
+        return datetime.strptime("-".join(match.groups()), "%B-%d-%Y").date()
+    except ValueError:
+        return None
+
+
 def discover_official_hotfix_articles(html: str) -> list[str]:
     """Find Retail rolling articles, excluding Classic/Forever and other games."""
     candidates = {}
@@ -967,18 +990,13 @@ def discover_official_hotfix_articles(html: str) -> list[str]:
             identity = _official_article_id(url)
         except ValueError:
             continue
-        slug = urlsplit(url).path.rstrip("/").rsplit("/", 1)[-1]
-        match = re.fullmatch(r"hotfixes-([a-z]+)-(\d{1,2})-(20\d{2})", slug)
-        if match is None:
-            continue
-        try:
-            published = datetime.strptime("-".join(match.groups()), "%B-%d-%Y").date()
-        except ValueError:
+        published = _official_article_date(url)
+        if published is None:
             continue
         if identity not in candidates or published > candidates[identity][0]:
             candidates[identity] = (published, url)
     if not candidates:
-        raise RuntimeError("No Retail hotfix article found on Blizzard?s official game index")
+        raise RuntimeError("No Retail hotfix article found on Blizzard's official game index")
     return [url for _, url in sorted(candidates.values(), reverse=True)]
 
 
@@ -1013,14 +1031,19 @@ async def fetch_official_pvp_hotfixes(
 
     previous_keys = previous_keys or set()
     all_items = {}
-    current_items = []
     current_ids = {_official_article_id(url) for url in current_urls}
+    current_dates: set[date] = set()
     for identity, url in urls.items():
         html = await client.get_text(url)
+        article_date = _official_article_date(url)
         try:
-            items = parse_official_pvp_hotfixes(html, recent_days=None)
+            items = parse_official_pvp_hotfixes(html, recent_days=None, article_date=article_date)
         except RuntimeError as exc:
             raise RuntimeError(f"Blizzard article {url}: {exc}") from exc
+        if identity in current_ids:
+            current_dates.update(item.hotfix_date for item in items if item.hotfix_date)
+            if not items and article_date is not None:
+                current_dates.add(article_date)
         for item in items:
             key = (item.hotfix_date.isoformat() if item.hotfix_date else "", item.text)
             item = replace(item, source_url=url)
@@ -1030,18 +1053,21 @@ async def fetch_official_pvp_hotfixes(
             if identity_key in all_items and replace(all_items[identity_key], source_url=url) != item:
                 raise RuntimeError(f"Conflicting Blizzard directive across articles: {identity_key}")
             all_items[identity_key] = item
-            if identity in current_ids:
-                current_items.append(item)
     missing = previous_keys - {key[0] for key in all_items}
     if missing:
         raise RuntimeError(f"Previously verified Blizzard PvP hotfix missing from source articles: {sorted(missing)[0]}")
-    newest = max(item.hotfix_date for item in current_items if item.hotfix_date)
+    newest = max(current_dates)
     previous_dates = [date.fromisoformat(day) for day, _ in previous_keys]
     if previous_dates and newest < max(previous_dates):
         raise RuntimeError("Blizzard current article is older than the verified directive history")
     # Include every parsed directive since the previous publication, not just
     # the last 14 days: a prolonged outage must not discard intervening tuning.
-    cutoff = min(max(previous_dates), newest - timedelta(days=13)) if previous_dates else newest - timedelta(days=13)
+    # Anchor the tuning window to actual changes. A bulletin with no tuning
+    # should not age out earlier directives that still affect the client.
+    latest_change = max((item.hotfix_date for item in all_items.values() if item.hotfix_date), default=newest)
+    cutoff = latest_change - timedelta(days=13)
+    if previous_dates:
+        cutoff = min(max(previous_dates), cutoff)
     selected = {item for key, item in all_items.items()
                 if key[0] in previous_keys or (item.hotfix_date and item.hotfix_date >= cutoff)}
     context_keys = {(item.hotfix_date, item.context_path, item.talent_name) for item in selected
