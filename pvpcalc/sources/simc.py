@@ -3,12 +3,16 @@ from __future__ import annotations
 import ast
 import asyncio
 import subprocess
+import tempfile
 
 import httpx
 import os
 import re
 from collections import defaultdict, deque
 from dataclasses import dataclass, replace
+from functools import lru_cache
+
+from ..snapshot import SnapshotError, active_snapshot
 
 
 SIMC_REPO = "simulationcraft/simc"
@@ -773,17 +777,21 @@ async def _find_build_commit(
         .split(".")[-1]
     )
 
+    ref = os.environ.get('WOW_PVP_SIMC_REF', SIMC_BRANCH)
     for page in range(1, 6):
 
-        commits = await client.get_json(
-            SIMC_COMMITS_URL,
-            params={
-                "sha": os.environ.get('WOW_PVP_SIMC_REF', SIMC_BRANCH),
-                "path": path,
-                "per_page": 100,
-                "page": page,
-            },
-        )
+        try:
+            commits = await client.get_json(
+                SIMC_COMMITS_URL,
+                params={"sha": ref, "path": path, "per_page": 100, "page": page},
+            )
+        except httpx.HTTPStatusError as exc:
+            if exc.response.status_code not in (403, 429):
+                raise
+            if ref == SIMC_BRANCH:
+                ref = (await resolve_branch_revision(client))["sha"]
+            candidates = await asyncio.to_thread(_git_build_candidates, ref, build_tail)
+            return await _exact_dump_ref(client, path, target_build, candidates)
 
         if not commits:
             break
@@ -813,32 +821,43 @@ async def _find_build_commit(
                         str(sha)
                     )
 
-        for sha in candidates:
-
-            url = (
-                "https://raw.githubusercontent.com/"
-                f"{SIMC_REPO}/{sha}/{path}"
-            )
-
-            text = await client.get_text(
-                url
-            )
-
-            dump = parse_dump(
-                text,
-                class_slug=(
-                    path.rsplit("/", 1)[-1]
-                    .removesuffix(".txt")
-                ),
-            )
-
-            if dump.build == target_build:
-                return sha
+        exact = await _exact_dump_ref(client, path, target_build, candidates)
+        if exact is not None:
+            return exact
 
         if len(commits) < 100:
             break
 
     return None
+
+
+async def _exact_dump_ref(client, path, target_build, candidates):
+    for sha in candidates:
+        text = await client.get_text(f"https://raw.githubusercontent.com/{SIMC_REPO}/{sha}/{path}")
+        match = _BUILD_RE.search(text)
+        if match and match[1] == target_build:
+            return sha
+    return None
+
+
+@lru_cache(maxsize=8)
+def _git_build_candidates(ref: str, build_tail: str) -> tuple[str, ...]:
+    """Use the pinned upstream commit graph when the REST history is unavailable."""
+    if not re.fullmatch(r"[0-9a-f]{40}", ref) or not re.fullmatch(r"\d+", build_tail):
+        raise ValueError("Invalid immutable SimC revision or build")
+    git = ["git", "-c", "credential.helper=", "-c", "http.extraHeader="]
+    with tempfile.TemporaryDirectory(prefix="simc-history-") as directory:
+        options = dict(cwd=directory, check=True, capture_output=True, text=True, timeout=60,
+                       env={**os.environ, "GIT_TERMINAL_PROMPT": "0"})
+        subprocess.run([*git, "init", "--bare", "--quiet"], **options)
+        subprocess.run([*git, "fetch", "--quiet", "--no-tags", "--depth=500", "--filter=tree:0",
+                        f"https://github.com/{SIMC_REPO}.git", ref], **options)
+        result = subprocess.run([*git, "log", "--format=%H", "--extended-regexp",
+                                 f"--grep=Build {build_tail}([^0-9]|$)", ref], **options)
+    candidates = tuple(result.stdout.split())
+    if any(not re.fullmatch(r"[0-9a-f]{40}", candidate) for candidate in candidates):
+        raise ValueError("Unrecognized immutable SimC history response")
+    return candidates
 
 
 async def fetch_dump(
@@ -860,6 +879,15 @@ async def fetch_dump(
     )
 
     ref = os.environ.get('WOW_PVP_SIMC_REF', SIMC_BRANCH)
+    snapshot = active_snapshot()
+    if snapshot is not None:
+        context = snapshot.manifest["context"]
+        pinned = next((info.get("simc_ref") for name, info in context["classes"].items()
+                       if name.replace(" ", "").casefold() == slug), None)
+        if (not pinned or not re.fullmatch(r"[0-9a-f]{40}", pinned)
+                or target_build not in (None, context["tree_build"])):
+            raise SnapshotError(f"Snapshot has no exact SimC revision for {class_slug} {target_build}")
+        ref = pinned
     url = f"https://raw.githubusercontent.com/{SIMC_REPO}/{ref}/{path}"
 
     text = await client.get_text(
@@ -871,6 +899,9 @@ async def fetch_dump(
         class_slug=slug,
         source_ref=ref,
     )
+
+    if snapshot is not None and dump.build != context["tree_build"]:
+        raise SnapshotError(f"Pinned SimC dump build differs from the snapshot for {class_slug}")
 
     if (
         target_build is None
@@ -2142,6 +2173,24 @@ def _player_text_sections(
             result.append(re.sub(r"^\s+:\s*", "", line))
 
     return result
+
+
+def player_description_lines(spell: SimcSpell) -> list[str]:
+    description = re.search(r"^Description\s*:", spell.raw, re.M)
+    if description is None:
+        return []
+    block = re.split(r"\n(?:Tooltip|Variables)\s*:", spell.raw[description.start():], maxsplit=1)[0]
+    return _player_text_sections(block)
+
+
+def named_embedded_descriptions(dump: SimcDump, spell_id: int) -> set[int]:
+    spell = dump.spells.get(spell_id)
+    if spell is None:
+        return set()
+    text = "\n".join(player_description_lines(spell))
+    return {int(match[1]) for match in re.finditer(
+        r"\$@spellname(\d+)\s*:\s*\$@spelldesc\1\b", text)
+        if int(match[1]) in dump.spells and int(match[1]) != spell_id}
 
 
 def simple_player_description(dump, spell_id, *, class_name, spec_name, spec_names):

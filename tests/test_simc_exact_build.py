@@ -1,4 +1,8 @@
 import asyncio
+from types import SimpleNamespace
+
+import httpx
+import pytest
 
 from pvpcalc.sources import simc
 
@@ -64,6 +68,49 @@ def test_fetch_dump_pins_previous_exact_build():
     _, params = client.json_calls[0]
     assert params["sha"] == "midnight"
     assert params["path"] == "SpellDataDump/priest.txt"
+
+
+def test_rate_limited_build_history_uses_git_and_checks_exact_build(monkeypatch):
+    pinned, wrong, exact = "1" * 40, "2" * 40, "3" * 40
+    target = "12.1.0.69814"
+    monkeypatch.setenv("WOW_PVP_SIMC_REF", pinned)
+
+    class RateLimited(FakeClient):
+        async def get_json(self, url, params=None):
+            assert params["sha"] == pinned
+            httpx.Response(403, request=httpx.Request("GET", url)).raise_for_status()
+
+        async def get_text(self, url):
+            self.text_urls.append(url)
+            build = target if exact in url else "12.1.0.69875"
+            return f"SimulationCraft test for World of Warcraft {build} Live\n"
+
+    def candidates(ref, suffix):
+        assert (ref, suffix) == (pinned, "69814")
+        return (wrong, exact)
+
+    monkeypatch.setattr(simc, "_git_build_candidates", candidates)
+    client = RateLimited()
+    result = asyncio.run(simc.fetch_dump(client, "Priest", target_build=target))
+    assert result.source_ref == exact
+    assert [url.split('/')[-3] for url in client.text_urls] == [pinned, wrong, exact, exact]
+
+
+def test_snapshot_replays_the_exact_class_revision_without_history_lookup(monkeypatch):
+    exact = "3" * 40
+    target = "12.1.0.69814"
+    context = {"tree_build": target, "classes": {"Death Knight": {"simc_ref": exact}}}
+    monkeypatch.setattr(simc, "active_snapshot", lambda: SimpleNamespace(manifest={"context": context}))
+
+    class Sealed:
+        async def get_text(self, url):
+            assert url.endswith(f"/{exact}/SpellDataDump/deathknight.txt")
+            return f"SimulationCraft test for World of Warcraft {target} Live\n"
+
+    result = asyncio.run(simc.fetch_dump(Sealed(), "Death Knight", target_build=target))
+    assert result.source_ref == exact
+    with pytest.raises(simc.SnapshotError, match="no exact SimC revision"):
+        asyncio.run(simc.fetch_dump(Sealed(), "Death Knight", target_build="12.1.0.69875"))
 
 
 def test_dependency_effect_context_and_percent_unit():

@@ -257,3 +257,24 @@ def test_full_page_without_owned_card_does_not_claim_related_metadata():
     html = '<h1>Example</h1><p>Player description.</p><script>"<!--cooldown:10:until canceled-->"</script>'
     with pytest.raises(WowheadParseError,match='metadata ownership'):
         parse_spell_page(html,20)
+
+def test_base_mana_header_uses_the_exact_specialization_power_record():
+    from pvpcalc.sources import simc, wowhead
+
+    dump = simc.parse_dump(
+        "World of Warcraft 12.1.7.71263 Live\r\n"
+        "Name : Example (id=100)\r\n"
+        "Resource : 1.5% Base Mana (0) (id=192724) w/ First (id=1)\r\n"
+        "Resource : 0.25% Base Mana (0) (id=232138) w/ Second (id=2)\r\n"
+        "Resource : 4% Base Mana (0) (id=305231) w/ Initial (id=3)\r\n",
+        class_slug="test",
+    )
+    def tooltip(cost, auras):
+        page = wowhead.WowheadSpellPage(100, "Example", f"{cost}\nDeals 5% damage.", (), "")
+        return wowhead.tooltip_for_specialization(page, auras, simc_dump=dump)
+
+    assert tooltip("4% of base mana", [1]) == "1.5% of base mana\nDeals 5% damage."
+    assert tooltip("4% of base mana", [2]) == "0.25% of base mana\nDeals 5% damage."
+    assert tooltip("4% of base mana", [1, 2]).startswith("4% of base mana\n")
+    assert tooltip("3% of base mana", [1]).startswith("3% of base mana\n")
+    assert tooltip("4% of base mana / 3 Holy Power", [1]).startswith("4% of base mana / 3 Holy Power\n")

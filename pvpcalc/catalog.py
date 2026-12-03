@@ -788,6 +788,49 @@ def unrepresented_nonabsolute_base_hotfixes(audit, spec_catalog, hotfixes) -> li
 # Builder
 # ============================================================
 
+def _restore_embedded_spec_description(tooltip, *, dump, embedded_ids, pages, spec_name, spec_names):
+    """Repair an owned child description when the provider chose another spec."""
+    if not spec_names or spec_name not in spec_names:
+        return None
+    labels = "|".join(re.escape(name) for name in spec_names)
+    for child_id in sorted(embedded_ids):
+        child = dump.spells[child_id]
+        heading = re.compile(r"^[ \t]*" + re.escape(child.name) + r":[ \t]*\n(\[)\s*(" + labels + r")\s*:", re.M)
+        matches = list(heading.finditer(tooltip))
+        if len(matches) != 1:
+            continue
+        match = matches[0]
+        foreign = match[2]
+        if foreign == spec_name:
+            continue
+        end = simc._matching_bracket_end(tooltip, match.start(1))
+        if end is None:
+            continue
+        # Both the provider's wrong branch and its proposed replacement must
+        # come from the owned child page. Check the latter against the first
+        # paragraph of the exact client description scoped to this spec.
+        page = pages.get(child_id)
+        foreign_text = tooltip[match.end():end].strip().rstrip('.')
+        if page is None or page.spell_id != child_id:
+            raise ValueError(f"Missing scoped tooltip for embedded spell {child_id}")
+        segments = tooltip_renderer.parse_tooltip_segments(page.player_tooltip, spec_names)
+        if not any(seg.specs and foreign in seg.specs and seg.text.rstrip('.') == foreign_text for seg in segments):
+            continue  # The brackets could be a conditional alternative in the parent.
+        exact = simc.player_description_lines(child)
+        template = re.sub(r"\|c[0-9A-Fa-f]{8}|\|r", "", exact[0]) if exact else ""
+        tokens = re.compile(r"\$\{[^{}]+\}|\$\d*[A-Za-z]+\d*")
+        parts = tokens.split(" ".join(template.split()).rstrip('.'))
+        pattern = r"[^\n]+?".join(re.escape(part) for part in parts)
+        owned = {seg.text for seg in segments if seg.specs and spec_name in seg.specs
+                 and len(parts) > 1 and re.fullmatch(pattern, seg.text.rstrip('.'))}
+        if len(owned) != 1:
+            raise ValueError(f"Cannot verify the {spec_name} description for embedded spell {child_id}")
+        text = tooltip[:match.start(1)] + owned.pop() + tooltip[end + 1:]
+        return dict(text=text, status="EXACT_CLIENT_EMBEDDED_SPECIALIZATION", source="simc_and_wowhead",
+                    build=dump.build, source_spell_id=child_id, source_url=page.url)
+    return None
+
+
 async def build_spec_catalog(
     audit,
     *,
@@ -815,6 +858,9 @@ async def build_spec_catalog(
     spell_ids = sorted(set(spell_ids) | {
         int(row["visible_spell_id"]) for row in audit.talents if row.get("visible_spell_id")
     })
+    dump = getattr(audit, "simc_dump", None)
+    embedded_by_spell = {sid: simc.named_embedded_descriptions(dump, sid) for sid in spell_ids} if dump else {}
+    spell_ids = sorted(set(spell_ids).union(*embedded_by_spell.values()))
     client = CachedClient(
         concurrency=concurrency
     )
@@ -1048,6 +1094,12 @@ async def build_spec_catalog(
 
 
         if audit.simc_dump is not None:
+            embedded = _restore_embedded_spec_description(
+                pve_tooltip, dump=dump, embedded_ids=embedded_by_spell.get(page.spell_id if page else spell_id, ()),
+                pages=pages, spec_name=audit.spec_name, spec_names=audit.metadata.get("classSpecNames"))
+            if embedded:
+                pve_tooltip = embedded["text"]
+                fallback_note = {key: value for key, value in embedded.items() if key != "text"}
             from .baseline_tooltips import restore_statless_zero
             selected_text = tooltip_renderer.tooltip_for_spec(
                 pve_tooltip, audit.spec_name, audit.metadata.get("classSpecNames"))
