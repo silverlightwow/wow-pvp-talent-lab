@@ -13588,7 +13588,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "demon-hunter-vengeance",
-  "generated_at": "2026-12-03T10:48:33.907783+00:00",
+  "generated_at": "2026-12-03T11:11:40.465146+00:00",
   "validation": {
     "abilities": 1,
     "abilities_with_pvp_mechanics": 1,
@@ -13639,8 +13639,8 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "b07e05ca58a9c82e208d598cdacc67813514aa9bc2cc6b9d196b03c4db684fff",
-    "captured_at": "2026-12-03T10:38:29.505737+00:00",
+    "snapshot_hash": "f49d19e78c530dcca116328b914c271a9da9a31dd49218c038fc455aaac818f3",
+    "captured_at": "2026-12-03T11:01:04.277351+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
