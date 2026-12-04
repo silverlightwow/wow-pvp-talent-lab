@@ -1,8 +1,8 @@
 {
   "class_name": "Demon Hunter",
   "spec_name": "Havoc",
-  "tree_build": "12.1.7.71240",
-  "simc_build": "12.1.7.71240",
+  "tree_build": "12.1.7.71263",
+  "simc_build": "12.1.7.71263",
   "drustvar_builds": [
     "12.1.5.70783"
   ],
@@ -17,9 +17,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -209,9 +209,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -321,9 +321,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -381,9 +381,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -555,9 +555,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -618,9 +618,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -681,9 +681,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -742,9 +742,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -805,9 +805,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -868,9 +868,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -931,9 +931,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -1060,9 +1060,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -1124,9 +1124,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -1188,9 +1188,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -1250,9 +1250,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -1368,9 +1368,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -1493,9 +1493,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -1556,9 +1556,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -1617,9 +1617,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -1681,9 +1681,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -1740,9 +1740,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -1804,9 +1804,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -1865,9 +1865,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -1927,9 +1927,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -2124,7 +2124,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -2156,7 +2156,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -2171,9 +2171,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -2232,9 +2232,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -2374,7 +2374,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -2394,7 +2394,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -2409,9 +2409,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -2470,9 +2470,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -2531,9 +2531,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -2593,9 +2593,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -2719,7 +2719,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -2739,7 +2739,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -2754,9 +2754,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -2818,9 +2818,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -2945,7 +2945,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -2965,7 +2965,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -2980,9 +2980,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -3041,9 +3041,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -3104,9 +3104,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -3167,9 +3167,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -3228,9 +3228,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -3284,7 +3284,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -3293,7 +3293,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3308,9 +3308,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -3367,9 +3367,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -3491,9 +3491,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -3612,9 +3612,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -3668,7 +3668,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -3677,7 +3677,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3692,9 +3692,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -3751,9 +3751,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -3810,9 +3810,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -3869,9 +3869,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -3928,9 +3928,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -4080,9 +4080,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -4275,9 +4275,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -4474,9 +4474,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -4535,9 +4535,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -4596,9 +4596,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -4659,9 +4659,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -4720,9 +4720,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -4838,9 +4838,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -4960,9 +4960,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -5025,9 +5025,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -5194,9 +5194,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -5256,9 +5256,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -5374,9 +5374,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -5438,9 +5438,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -5499,9 +5499,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -5634,9 +5634,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -5696,9 +5696,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -5755,7 +5755,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -5764,7 +5764,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -5779,9 +5779,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -5840,9 +5840,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -5899,7 +5899,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -5908,7 +5908,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -5923,9 +5923,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -5985,9 +5985,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -6047,9 +6047,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -6251,9 +6251,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -6370,9 +6370,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -6613,9 +6613,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -6675,9 +6675,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -6789,9 +6789,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -6850,9 +6850,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -7049,9 +7049,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -7185,9 +7185,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -7248,9 +7248,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -7311,9 +7311,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -7374,9 +7374,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -7435,9 +7435,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -7494,7 +7494,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -7503,7 +7503,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -7518,9 +7518,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -7581,9 +7581,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -7772,7 +7772,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -7802,7 +7802,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -7817,9 +7817,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -8013,9 +8013,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -8146,9 +8146,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -8205,9 +8205,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -8465,9 +8465,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -8525,9 +8525,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -8584,9 +8584,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -8641,9 +8641,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -8693,7 +8693,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -8702,7 +8702,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -8717,9 +8717,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -8774,9 +8774,9 @@
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -8919,9 +8919,9 @@
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -9107,9 +9107,9 @@
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -9168,9 +9168,9 @@
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -9229,9 +9229,9 @@
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -9299,9 +9299,9 @@
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -9360,9 +9360,9 @@
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -9421,9 +9421,9 @@
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -9482,9 +9482,9 @@
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -9543,9 +9543,9 @@
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -9604,9 +9604,9 @@
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -9722,9 +9722,9 @@
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -9783,9 +9783,9 @@
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -9844,9 +9844,9 @@
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -9988,9 +9988,9 @@
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -10180,9 +10180,9 @@
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -10324,9 +10324,9 @@
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -10386,9 +10386,9 @@
       "hero_tree": "Fel-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -10630,9 +10630,9 @@
       "hero_tree": "Fel-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -10793,9 +10793,9 @@
       "hero_tree": "Fel-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -10854,9 +10854,9 @@
       "hero_tree": "Fel-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -11026,9 +11026,9 @@
       "hero_tree": "Fel-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -11087,9 +11087,9 @@
       "hero_tree": "Fel-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -11148,9 +11148,9 @@
       "hero_tree": "Fel-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -11209,9 +11209,9 @@
       "hero_tree": "Fel-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -11322,9 +11322,9 @@
       "hero_tree": "Fel-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -11383,9 +11383,9 @@
       "hero_tree": "Fel-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -11444,9 +11444,9 @@
       "hero_tree": "Fel-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -11505,9 +11505,9 @@
       "hero_tree": "Fel-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -11566,9 +11566,9 @@
       "hero_tree": "Fel-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -11627,9 +11627,9 @@
       "hero_tree": "Fel-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -11724,9 +11724,9 @@
       "hero_tree": "Fel-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -11785,9 +11785,9 @@
       "hero_tree": "Fel-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -11846,9 +11846,9 @@
       "hero_tree": "Fel-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Havoc",
@@ -12088,7 +12088,7 @@
         "class_id": 12,
         "spec_id": 577,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71240",
+        "wow_build": "12.1.7.71263",
         "icon": "inv_weapon_glave_01",
         "icon_candidates": [
           "inv_weapon_glave_01"
@@ -12192,7 +12192,7 @@
         "class_id": 12,
         "spec_id": 577,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71240",
+        "wow_build": "12.1.7.71263",
         "icon": "ability_demonhunter_chaosstrike",
         "icon_candidates": [
           "ability_demonhunter_chaosstrike"
@@ -12371,7 +12371,7 @@
         "class_id": 12,
         "spec_id": 577,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71240",
+        "wow_build": "12.1.7.71263",
         "icon": "ability_demonhunter_throwglaive",
         "icon_candidates": [
           "ability_demonhunter_throwglaive"
@@ -12480,7 +12480,7 @@
         "class_id": 12,
         "spec_id": 577,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71240",
+        "wow_build": "12.1.7.71263",
         "icon": "ability_demonhunter_bladedance",
         "icon_candidates": [
           "ability_demonhunter_bladedance"
@@ -12619,7 +12619,7 @@
         "class_id": 12,
         "spec_id": 577,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71240",
+        "wow_build": "12.1.7.71263",
         "icon": "ability_demonhunter_metamorphasisdps",
         "icon_candidates": [
           "ability_demonhunter_metamorphasisdps"
@@ -12768,7 +12768,7 @@
         "class_id": 12,
         "spec_id": 577,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71240",
+        "wow_build": "12.1.7.71263",
         "icon": "ability_demonhunter_felrush",
         "icon_candidates": [
           "ability_demonhunter_felrush"
@@ -12877,7 +12877,7 @@
         "class_id": 12,
         "spec_id": 577,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71240",
+        "wow_build": "12.1.7.71263",
         "icon": "ability_demonhunter_chaosstrike",
         "icon_candidates": [
           "ability_demonhunter_chaosstrike"
@@ -13060,7 +13060,7 @@
         "class_id": 12,
         "spec_id": 577,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71240",
+        "wow_build": "12.1.7.71263",
         "icon": "ability_demonhunter_blur",
         "icon_candidates": [
           "ability_demonhunter_blur"
@@ -13134,7 +13134,7 @@
               "value_pct": 10.0,
               "factor": 0.6,
               "label_id": null,
-              "build": "12.1.7.71240",
+              "build": "12.1.7.71263",
               "source": "simc_exact_flat_pvp_aura",
               "operation": "add_flat_value",
               "flat_delta": 10.0,
@@ -13174,7 +13174,7 @@
         "class_id": 12,
         "spec_id": 577,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71240",
+        "wow_build": "12.1.7.71263",
         "icon": "inv_weapon_shortblade_92",
         "icon_candidates": [
           "inv_weapon_shortblade_92"
@@ -13283,7 +13283,7 @@
         "class_id": 12,
         "spec_id": 577,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71240",
+        "wow_build": "12.1.7.71263",
         "icon": "ability_demonhunter_immolation",
         "icon_candidates": [
           "ability_demonhunter_immolation"
@@ -13473,7 +13473,7 @@
         "class_id": 12,
         "spec_id": 577,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71240",
+        "wow_build": "12.1.7.71263",
         "icon": "inv_belt_leather_demonhunter_a_01",
         "icon_candidates": [
           "inv_belt_leather_demonhunter_a_01"
@@ -13516,7 +13516,7 @@
               "kind": "percent_value",
               "expression": "$s1",
               "source": "simc_exact_build",
-              "build": "12.1.7.71240"
+              "build": "12.1.7.71263"
             }
           ],
           "conditional_display_formulas": [],
@@ -13575,7 +13575,7 @@
         "class_id": 12,
         "spec_id": 577,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71240",
+        "wow_build": "12.1.7.71263",
         "icon": "ability_demonhunter_immolation",
         "icon_candidates": [
           "ability_demonhunter_immolation"
@@ -14673,11 +14673,6 @@
       "source": "wowhead",
       "spell_id": 1272453,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=1272453'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 131347,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=131347'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -15891,8 +15886,8 @@
     "external": []
   },
   "spellbook_inventory": {
-    "build": "12.1.7.71240",
-    "source_ref": "115a8b7cb4f5852454eff8fc18383cad5507e6ca",
+    "build": "12.1.7.71263",
+    "source_ref": "e6800e2f200a00a2dfd00934c1fae96d61d22d71",
     "baseline_spell_ids": [
       131347,
       162243,
@@ -19025,7 +19020,7 @@
     }
   },
   "slug": "demon-hunter-havoc",
-  "generated_at": "2026-12-03T11:11:25.584396+00:00",
+  "generated_at": "2026-12-04T08:18:48.960419+00:00",
   "validation": {
     "abilities": 12,
     "abilities_with_pvp_mechanics": 12,
@@ -19033,14 +19028,14 @@
     "changed_tooltips": 32,
     "talents_with_pvp_mechanics": 42,
     "unique_nodes": 109,
-    "tree_build": "12.1.7.71240",
-    "simc_build": "12.1.7.71240",
+    "tree_build": "12.1.7.71263",
+    "simc_build": "12.1.7.71263",
     "drustvar_builds": [
       "12.1.5.70783"
     ],
     "verification_status": "VERIFIED",
     "fetch_error_count": 0,
-    "source_warning_count": 200,
+    "source_warning_count": 199,
     "unresolved_count": 0,
     "review_required_count": 0,
     "fetch_error_examples": [],
@@ -19076,12 +19071,12 @@
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "f49d19e78c530dcca116328b914c271a9da9a31dd49218c038fc455aaac818f3",
-    "captured_at": "2026-12-03T11:01:04.277351+00:00",
+    "snapshot_hash": "9c96a55675282b837a500cf49e446ad1150b31743b0fae5fe5b08a62451569a4",
+    "captured_at": "2026-12-04T08:07:54.962861+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
-    "evidence_hash": "c4f8927d475adb4ed6ffda7cf1940c273d00ca594ee75f9b670712628df10408"
+    "evidence_hash": "a12d20d9de8396bfd7a846862259cc65062b9ad0a54cc8710cf82ba51a4ad3ed"
   },
   "coverage": {
     "schema": 1,

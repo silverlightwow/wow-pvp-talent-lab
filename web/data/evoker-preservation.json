@@ -1,8 +1,8 @@
 {
   "class_name": "Evoker",
   "spec_name": "Preservation",
-  "tree_build": "12.1.7.71240",
-  "simc_build": "12.1.7.71240",
+  "tree_build": "12.1.7.71263",
+  "simc_build": "12.1.7.71263",
   "drustvar_builds": [
     "12.1.5.70783"
   ],
@@ -17,9 +17,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -76,9 +76,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -135,9 +135,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -194,9 +194,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -257,9 +257,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -320,9 +320,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -445,9 +445,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -504,9 +504,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -563,7 +563,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -572,7 +572,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -587,9 +587,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -646,9 +646,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -705,7 +705,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -714,7 +714,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -729,9 +729,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -788,9 +788,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -851,9 +851,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -912,9 +912,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -972,9 +972,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -1033,9 +1033,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -1096,9 +1096,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -1155,9 +1155,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -1211,7 +1211,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -1220,7 +1220,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -1235,9 +1235,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -1296,9 +1296,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -1352,7 +1352,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -1361,7 +1361,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -1376,9 +1376,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -1435,9 +1435,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -1497,9 +1497,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -1555,7 +1555,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -1564,7 +1564,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -1579,9 +1579,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -1640,9 +1640,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -1698,7 +1698,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -1707,7 +1707,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -1722,9 +1722,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -1783,9 +1783,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -1842,9 +1842,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -1906,9 +1906,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -1967,9 +1967,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -2030,9 +2030,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -2091,9 +2091,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -2155,9 +2155,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -2217,9 +2217,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -2340,9 +2340,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -3047,9 +3047,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -3108,9 +3108,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -3172,9 +3172,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -3228,7 +3228,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -3237,7 +3237,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3252,9 +3252,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -3313,9 +3313,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -3374,9 +3374,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -3437,9 +3437,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -3496,9 +3496,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -3559,9 +3559,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -3620,9 +3620,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -3681,9 +3681,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -3741,9 +3741,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -3800,9 +3800,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -3859,9 +3859,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -3920,9 +3920,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -3980,9 +3980,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -4199,9 +4199,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -4261,9 +4261,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -4322,9 +4322,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -4384,9 +4384,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -4445,9 +4445,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -4507,9 +4507,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -4570,9 +4570,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -4633,9 +4633,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -4695,9 +4695,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -4753,7 +4753,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -4762,7 +4762,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -4777,9 +4777,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -4838,9 +4838,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -4901,9 +4901,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -4960,9 +4960,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -5019,9 +5019,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -5081,9 +5081,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -5142,9 +5142,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -5203,9 +5203,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -5258,7 +5258,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -5267,7 +5267,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -5282,9 +5282,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -5344,9 +5344,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -5405,9 +5405,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -5462,7 +5462,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -5471,7 +5471,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -5486,9 +5486,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -5541,7 +5541,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -5550,7 +5550,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -5565,9 +5565,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -5626,9 +5626,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -5687,9 +5687,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -5751,9 +5751,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -5816,9 +5816,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -5881,9 +5881,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -5945,9 +5945,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -6006,9 +6006,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -6067,9 +6067,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -6130,9 +6130,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -6191,9 +6191,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -6254,9 +6254,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -6315,9 +6315,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -6438,9 +6438,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -6497,7 +6497,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -6506,7 +6506,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -6521,9 +6521,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -6579,7 +6579,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -6588,7 +6588,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -6603,9 +6603,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -6662,7 +6662,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -6671,7 +6671,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -6686,9 +6686,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -6745,9 +6745,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -6804,9 +6804,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -6863,9 +6863,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -7005,9 +7005,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -7064,9 +7064,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -7123,9 +7123,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -7242,9 +7242,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -7294,7 +7294,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -7303,7 +7303,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -7318,9 +7318,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -7375,9 +7375,9 @@
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -7437,9 +7437,9 @@
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -7498,9 +7498,9 @@
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -7559,9 +7559,9 @@
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -7620,9 +7620,9 @@
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -7681,9 +7681,9 @@
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -7742,9 +7742,9 @@
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -7803,9 +7803,9 @@
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -7864,9 +7864,9 @@
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -7925,9 +7925,9 @@
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -7986,9 +7986,9 @@
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -8047,9 +8047,9 @@
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -8108,9 +8108,9 @@
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -8169,9 +8169,9 @@
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -8230,9 +8230,9 @@
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -8291,9 +8291,9 @@
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -8352,9 +8352,9 @@
       "hero_tree": "Flameshaper",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -8550,9 +8550,9 @@
       "hero_tree": "Chronowarden",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -8612,9 +8612,9 @@
       "hero_tree": "Chronowarden",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -8673,9 +8673,9 @@
       "hero_tree": "Chronowarden",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -9347,9 +9347,9 @@
       "hero_tree": "Chronowarden",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -9408,9 +9408,9 @@
       "hero_tree": "Chronowarden",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -9534,9 +9534,9 @@
       "hero_tree": "Chronowarden",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -9595,9 +9595,9 @@
       "hero_tree": "Chronowarden",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -9656,9 +9656,9 @@
       "hero_tree": "Chronowarden",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -9717,9 +9717,9 @@
       "hero_tree": "Chronowarden",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -9853,9 +9853,9 @@
       "hero_tree": "Chronowarden",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -9914,9 +9914,9 @@
       "hero_tree": "Chronowarden",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -9975,9 +9975,9 @@
       "hero_tree": "Chronowarden",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -10036,9 +10036,9 @@
       "hero_tree": "Chronowarden",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -10097,9 +10097,9 @@
       "hero_tree": "Chronowarden",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -10158,9 +10158,9 @@
       "hero_tree": "Chronowarden",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -10219,9 +10219,9 @@
       "hero_tree": "Chronowarden",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Evoker",
         "class_id": 13,
         "spec_name": "Preservation",
@@ -10291,7 +10291,7 @@
         "class_id": 13,
         "spec_id": 1468,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71240",
+        "wow_build": "12.1.7.71263",
         "icon": "ability_evoker_disintegrate",
         "icon_candidates": [
           "ability_evoker_disintegrate"
@@ -10389,7 +10389,7 @@
         "class_id": 13,
         "spec_id": 1468,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71240",
+        "wow_build": "12.1.7.71263",
         "icon": "ability_evoker_firebreath",
         "icon_candidates": [
           "ability_evoker_firebreath"
@@ -10466,7 +10466,7 @@
         "class_id": 13,
         "spec_id": 1468,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71240",
+        "wow_build": "12.1.7.71263",
         "icon": "ability_evoker_livingflame",
         "icon_candidates": [
           "ability_evoker_livingflame"
@@ -10634,7 +10634,7 @@
         "class_id": 13,
         "spec_id": 1468,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71240",
+        "wow_build": "12.1.7.71263",
         "icon": "ability_evoker_azurestrike",
         "icon_candidates": [
           "ability_evoker_azurestrike"
@@ -10727,7 +10727,7 @@
         "class_id": 13,
         "spec_id": 1468,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71240",
+        "wow_build": "12.1.7.71263",
         "icon": "spell_frost_coldhearted",
         "icon_candidates": [
           "spell_frost_coldhearted"
@@ -12736,8 +12736,8 @@
     "external": []
   },
   "spellbook_inventory": {
-    "build": "12.1.7.71240",
-    "source_ref": "115a8b7cb4f5852454eff8fc18383cad5507e6ca",
+    "build": "12.1.7.71263",
+    "source_ref": "e6800e2f200a00a2dfd00934c1fae96d61d22d71",
     "baseline_spell_ids": [
       355913,
       356995,
@@ -15178,7 +15178,7 @@
     }
   },
   "slug": "evoker-preservation",
-  "generated_at": "2026-12-03T11:13:00.108745+00:00",
+  "generated_at": "2026-12-04T08:20:04.218072+00:00",
   "validation": {
     "abilities": 5,
     "abilities_with_pvp_mechanics": 5,
@@ -15186,8 +15186,8 @@
     "changed_tooltips": 9,
     "talents_with_pvp_mechanics": 11,
     "unique_nodes": 117,
-    "tree_build": "12.1.7.71240",
-    "simc_build": "12.1.7.71240",
+    "tree_build": "12.1.7.71263",
+    "simc_build": "12.1.7.71263",
     "drustvar_builds": [
       "12.1.5.70783"
     ],
@@ -15229,12 +15229,12 @@
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "f49d19e78c530dcca116328b914c271a9da9a31dd49218c038fc455aaac818f3",
-    "captured_at": "2026-12-03T11:01:04.277351+00:00",
+    "snapshot_hash": "9c96a55675282b837a500cf49e446ad1150b31743b0fae5fe5b08a62451569a4",
+    "captured_at": "2026-12-04T08:07:54.962861+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
-    "evidence_hash": "3d05b37570641ec6ff848deb00a3ea48226b531f823137c2a83ade81a6a60bec"
+    "evidence_hash": "3ab5d3b8fdec6f638cbd419e1bf8bd58b0f90f5c68b7d786d941353f28e3bb02"
   },
   "coverage": {
     "schema": 1,

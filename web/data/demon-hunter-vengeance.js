@@ -1,8 +1,8 @@
 window.WOW_PVP_DATA = {
   "class_name": "Demon Hunter",
   "spec_name": "Vengeance",
-  "tree_build": "12.1.7.71240",
-  "simc_build": "12.1.7.71240",
+  "tree_build": "12.1.7.71263",
+  "simc_build": "12.1.7.71263",
   "drustvar_builds": [
     "12.1.5.70783"
   ],
@@ -17,9 +17,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -139,9 +139,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -240,9 +240,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -300,9 +300,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -423,9 +423,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -486,9 +486,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -549,9 +549,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -610,9 +610,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -673,9 +673,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -736,9 +736,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -799,9 +799,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -860,9 +860,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -924,9 +924,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -988,9 +988,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -1050,9 +1050,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -1168,9 +1168,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -1292,9 +1292,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -1354,9 +1354,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -1415,9 +1415,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -1479,9 +1479,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -1538,9 +1538,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -1602,9 +1602,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -1663,9 +1663,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -1725,9 +1725,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -1922,7 +1922,7 @@ window.WOW_PVP_DATA = {
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -1954,7 +1954,7 @@ window.WOW_PVP_DATA = {
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -1969,9 +1969,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -2030,9 +2030,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -2088,7 +2088,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -2097,7 +2097,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -2112,9 +2112,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -2173,9 +2173,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -2234,9 +2234,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -2296,9 +2296,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -2422,7 +2422,7 @@ window.WOW_PVP_DATA = {
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -2442,7 +2442,7 @@ window.WOW_PVP_DATA = {
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -2457,9 +2457,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -2521,9 +2521,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -2648,7 +2648,7 @@ window.WOW_PVP_DATA = {
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -2668,7 +2668,7 @@ window.WOW_PVP_DATA = {
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -2683,9 +2683,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -2744,9 +2744,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -2807,9 +2807,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -2870,9 +2870,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -2931,9 +2931,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -2987,7 +2987,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -2996,7 +2996,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3011,9 +3011,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -3070,9 +3070,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -3194,9 +3194,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -3315,9 +3315,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -3371,7 +3371,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -3380,7 +3380,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3395,9 +3395,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -3454,9 +3454,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -3513,9 +3513,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -3572,9 +3572,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -3631,9 +3631,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -3691,9 +3691,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -3753,9 +3753,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -3815,9 +3815,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -3877,9 +3877,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -3939,9 +3939,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -4001,9 +4001,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -4063,9 +4063,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -4124,9 +4124,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -4187,9 +4187,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -4248,9 +4248,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -4310,9 +4310,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -4371,9 +4371,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -4436,9 +4436,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -4499,9 +4499,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -4564,9 +4564,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -4625,9 +4625,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -4688,9 +4688,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -4749,9 +4749,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -4812,9 +4812,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -4873,9 +4873,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -4936,9 +4936,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -4997,9 +4997,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -5058,9 +5058,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -5121,9 +5121,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -5182,9 +5182,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -5242,7 +5242,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -5251,7 +5251,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -5266,9 +5266,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -5329,9 +5329,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -5389,7 +5389,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -5398,7 +5398,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -5413,9 +5413,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -5531,9 +5531,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -5593,9 +5593,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -5655,9 +5655,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -5718,9 +5718,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -5780,9 +5780,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -5842,9 +5842,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -5900,7 +5900,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -5909,7 +5909,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -5924,9 +5924,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -5989,9 +5989,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -6047,7 +6047,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -6056,7 +6056,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -6071,9 +6071,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -6130,9 +6130,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -6190,9 +6190,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -6249,9 +6249,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -6309,9 +6309,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -6368,9 +6368,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -6426,9 +6426,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -6479,7 +6479,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         },
         {
           "rank": 2,
@@ -6488,7 +6488,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71240"
+          "build": "12.1.7.71263"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -6503,9 +6503,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -6561,9 +6561,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -6623,9 +6623,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -6684,9 +6684,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -6745,9 +6745,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -6806,9 +6806,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -6867,9 +6867,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -6928,9 +6928,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -6989,9 +6989,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -7050,9 +7050,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -7111,9 +7111,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -7172,9 +7172,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -7290,9 +7290,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -7351,9 +7351,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -7412,9 +7412,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -7473,9 +7473,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -7534,9 +7534,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -7595,9 +7595,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Aldrachi Reaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -7657,9 +7657,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Annihilator",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -7770,9 +7770,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Annihilator",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -7831,9 +7831,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Annihilator",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -7892,9 +7892,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Annihilator",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -7953,9 +7953,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Annihilator",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -8014,9 +8014,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Annihilator",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -8075,9 +8075,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Annihilator",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -8136,9 +8136,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Annihilator",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -8197,9 +8197,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Annihilator",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -8258,9 +8258,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Annihilator",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -8319,9 +8319,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Annihilator",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -8380,9 +8380,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Annihilator",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -8496,9 +8496,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Annihilator",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -8557,9 +8557,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Annihilator",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -8618,9 +8618,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Annihilator",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -8679,9 +8679,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Annihilator",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71240",
-        "generated_at": "2026-12-02T18:47:55.659Z",
-        "content_hash": "765dc836cba7d2156de4a122f917edec",
+        "wow_build": "12.1.7.71263",
+        "generated_at": "2026-12-03T03:06:43.651Z",
+        "content_hash": "bf4089e60267acb28341dc15437e3c6e",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Vengeance",
@@ -8751,7 +8751,7 @@ window.WOW_PVP_DATA = {
         "class_id": 12,
         "spec_id": 581,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71240",
+        "wow_build": "12.1.7.71263",
         "icon": "ability_demonhunter_sigilofchains",
         "icon_candidates": [
           "ability_demonhunter_sigilofchains"
@@ -9743,11 +9743,6 @@ window.WOW_PVP_DATA = {
       "source": "wowhead",
       "spell_id": 1279247,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=1279247'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 131347,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=131347'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -10809,8 +10804,8 @@ window.WOW_PVP_DATA = {
     "external": []
   },
   "spellbook_inventory": {
-    "build": "12.1.7.71240",
-    "source_ref": "115a8b7cb4f5852454eff8fc18383cad5507e6ca",
+    "build": "12.1.7.71263",
+    "source_ref": "e6800e2f200a00a2dfd00934c1fae96d61d22d71",
     "baseline_spell_ids": [
       131347,
       183752,
@@ -13588,7 +13583,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "demon-hunter-vengeance",
-  "generated_at": "2026-12-03T11:11:40.465146+00:00",
+  "generated_at": "2026-12-04T08:18:55.023648+00:00",
   "validation": {
     "abilities": 1,
     "abilities_with_pvp_mechanics": 1,
@@ -13596,14 +13591,14 @@ window.WOW_PVP_DATA = {
     "changed_tooltips": 11,
     "talents_with_pvp_mechanics": 14,
     "unique_nodes": 112,
-    "tree_build": "12.1.7.71240",
-    "simc_build": "12.1.7.71240",
+    "tree_build": "12.1.7.71263",
+    "simc_build": "12.1.7.71263",
     "drustvar_builds": [
       "12.1.5.70783"
     ],
     "verification_status": "VERIFIED",
     "fetch_error_count": 0,
-    "source_warning_count": 168,
+    "source_warning_count": 167,
     "unresolved_count": 0,
     "review_required_count": 0,
     "fetch_error_examples": [],
@@ -13639,12 +13634,12 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "f49d19e78c530dcca116328b914c271a9da9a31dd49218c038fc455aaac818f3",
-    "captured_at": "2026-12-03T11:01:04.277351+00:00",
+    "snapshot_hash": "9c96a55675282b837a500cf49e446ad1150b31743b0fae5fe5b08a62451569a4",
+    "captured_at": "2026-12-04T08:07:54.962861+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
-    "evidence_hash": "c4f8927d475adb4ed6ffda7cf1940c273d00ca594ee75f9b670712628df10408"
+    "evidence_hash": "a12d20d9de8396bfd7a846862259cc65062b9ad0a54cc8710cf82ba51a4ad3ed"
   },
   "coverage": {
     "schema": 1,
