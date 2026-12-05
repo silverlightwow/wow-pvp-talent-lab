@@ -9596,7 +9596,7 @@ window.WOW_PVP_DATA = {
             "source_line": "Fazed enemies take $441224s1% more damage from you and cannot parry your attacks.",
             "rendered_line": "Fazed enemies take 5% more damage from you and cannot parry your attacks.",
             "source_build": "12.1.7.71263",
-            "source_ref": "118e2aa5ebb24a288c85d828fa0496827e43052c"
+            "source_ref": "97d849844a057a9b8ae7ce947f7cfde994ebd313"
           }
         }
       ],
@@ -11325,7 +11325,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 114014,
           "source_spell_id": 114014,
           "effect_index": 1,
-          "effect_text": "School Damage (Physical) (AP mod: 0.237838 )",
+          "effect_text": "School Damage (2): physical (AP mod: 0.237838)",
           "base_value": null,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": "direct",
@@ -11348,11 +11348,12 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "wowhead",
+            "simc",
+            "drustvar",
             "simc_generated"
           ],
           "source_notes": [],
-          "confidence": "medium"
+          "confidence": "high"
         }
       ],
       "render_effect_count": 1,
@@ -12996,8 +12997,8 @@ window.WOW_PVP_DATA = {
     },
     {
       "source": "wowhead",
-      "spell_id": 114018,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=114018'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      "spell_id": 114014,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=114014'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -13206,7 +13207,7 @@ window.WOW_PVP_DATA = {
           "source_line": "Fazed enemies take $441224s1% more damage from you and cannot parry your attacks.",
           "rendered_line": "Fazed enemies take 5% more damage from you and cannot parry your attacks.",
           "source_build": "12.1.7.71263",
-          "source_ref": "118e2aa5ebb24a288c85d828fa0496827e43052c"
+          "source_ref": "97d849844a057a9b8ae7ce947f7cfde994ebd313"
         }
       }
     ],
@@ -14028,7 +14029,7 @@ window.WOW_PVP_DATA = {
   },
   "spellbook_inventory": {
     "build": "12.1.7.71263",
-    "source_ref": "118e2aa5ebb24a288c85d828fa0496827e43052c",
+    "source_ref": "97d849844a057a9b8ae7ce947f7cfde994ebd313",
     "baseline_spell_ids": [
       53,
       408,
@@ -17207,7 +17208,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "rogue-subtlety",
-  "generated_at": "2026-12-04T21:25:39.318343+00:00",
+  "generated_at": "2026-12-05T08:36:44.277386+00:00",
   "validation": {
     "abilities": 10,
     "abilities_with_pvp_mechanics": 10,
@@ -17258,8 +17259,8 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "503596ebaddd384106e5b1eafb4c375ea71eb5f0ea8348fe3e99bc16f65cb08f",
-    "captured_at": "2026-12-04T21:09:12.831077+00:00",
+    "snapshot_hash": "dfe7c41812b7a210a2b08ba68b9bd8f8b1c9317ee4525af82f647f84abe0dae8",
+    "captured_at": "2026-12-05T08:20:55.390055+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,

@@ -13293,11 +13293,6 @@ window.WOW_PVP_DATA = {
     },
     {
       "source": "wowhead",
-      "spell_id": 114018,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=114018'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
       "spell_id": 137034,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=137034'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
@@ -14348,7 +14343,7 @@ window.WOW_PVP_DATA = {
   },
   "spellbook_inventory": {
     "build": "12.1.7.71263",
-    "source_ref": "118e2aa5ebb24a288c85d828fa0496827e43052c",
+    "source_ref": "97d849844a057a9b8ae7ce947f7cfde994ebd313",
     "baseline_spell_ids": [
       408,
       703,
@@ -17582,7 +17577,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "rogue-assassination",
-  "generated_at": "2026-12-04T21:24:49.966111+00:00",
+  "generated_at": "2026-12-05T08:36:20.227446+00:00",
   "validation": {
     "abilities": 11,
     "abilities_with_pvp_mechanics": 11,
@@ -17597,7 +17592,7 @@ window.WOW_PVP_DATA = {
     ],
     "verification_status": "VERIFIED",
     "fetch_error_count": 0,
-    "source_warning_count": 148,
+    "source_warning_count": 147,
     "unresolved_count": 0,
     "review_required_count": 0,
     "fetch_error_examples": [],
@@ -17633,8 +17628,8 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "503596ebaddd384106e5b1eafb4c375ea71eb5f0ea8348fe3e99bc16f65cb08f",
-    "captured_at": "2026-12-04T21:09:12.831077+00:00",
+    "snapshot_hash": "dfe7c41812b7a210a2b08ba68b9bd8f8b1c9317ee4525af82f647f84abe0dae8",
+    "captured_at": "2026-12-05T08:20:55.390055+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
