@@ -1,8 +1,8 @@
 {
   "class_name": "Demon Hunter",
   "spec_name": "Devourer",
-  "tree_build": "12.1.7.71263",
-  "simc_build": "12.1.7.71263",
+  "tree_build": "12.1.7.71319",
+  "simc_build": "12.1.7.71319",
   "drustvar_builds": [
     "12.1.5.70783"
   ],
@@ -17,9 +17,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -139,9 +139,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -272,9 +272,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -332,9 +332,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -455,9 +455,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -518,9 +518,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -581,9 +581,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -642,9 +642,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -705,9 +705,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -768,9 +768,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -831,9 +831,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -893,9 +893,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -957,9 +957,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -1021,9 +1021,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -1083,9 +1083,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -1201,9 +1201,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -1326,9 +1326,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -1389,9 +1389,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -1450,9 +1450,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -1514,9 +1514,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -1573,9 +1573,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -1637,9 +1637,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -1698,9 +1698,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -1760,9 +1760,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -1957,7 +1957,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -1989,7 +1989,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -2004,9 +2004,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -2065,9 +2065,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -2123,7 +2123,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -2132,7 +2132,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -2147,9 +2147,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -2208,9 +2208,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -2269,9 +2269,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -2331,9 +2331,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -2468,7 +2468,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -2488,7 +2488,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -2503,9 +2503,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -2567,9 +2567,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -2694,7 +2694,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -2714,7 +2714,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -2729,9 +2729,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -2790,9 +2790,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -2853,9 +2853,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -2916,9 +2916,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -2977,9 +2977,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -3033,7 +3033,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -3042,7 +3042,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3057,9 +3057,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -3116,9 +3116,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -3240,9 +3240,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -3361,9 +3361,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -3417,7 +3417,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -3426,7 +3426,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3441,9 +3441,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -3500,9 +3500,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -3559,9 +3559,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -3618,9 +3618,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -3677,9 +3677,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -3810,9 +3810,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -3872,9 +3872,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -3934,9 +3934,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -3995,9 +3995,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -4056,9 +4056,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -4118,9 +4118,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -4179,9 +4179,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -4242,9 +4242,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -4305,9 +4305,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -4479,9 +4479,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -4542,9 +4542,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -4604,9 +4604,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -4843,9 +4843,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -4907,9 +4907,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -4971,9 +4971,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -5234,9 +5234,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -5296,9 +5296,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -5357,9 +5357,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -5415,7 +5415,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -5424,7 +5424,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -5439,9 +5439,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -5501,9 +5501,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -5563,9 +5563,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -5625,9 +5625,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -5683,7 +5683,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -5692,7 +5692,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -5707,9 +5707,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -5768,9 +5768,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -5907,9 +5907,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -5966,7 +5966,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -5975,7 +5975,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -5990,9 +5990,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -6111,9 +6111,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -6172,9 +6172,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -6231,7 +6231,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -6240,7 +6240,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -6255,9 +6255,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -6314,7 +6314,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -6323,7 +6323,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -6338,9 +6338,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -6399,9 +6399,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -6461,9 +6461,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -6520,9 +6520,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -6644,9 +6644,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -6703,9 +6703,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -6765,9 +6765,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -6886,9 +6886,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -6945,9 +6945,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -7004,9 +7004,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -7063,9 +7063,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -7120,9 +7120,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -7172,7 +7172,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -7181,7 +7181,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -7196,9 +7196,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -7253,9 +7253,9 @@
       "hero_tree": "Void-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -7428,9 +7428,9 @@
       "hero_tree": "Void-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -7591,9 +7591,9 @@
       "hero_tree": "Void-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -7652,9 +7652,9 @@
       "hero_tree": "Void-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -7824,9 +7824,9 @@
       "hero_tree": "Void-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -7885,9 +7885,9 @@
       "hero_tree": "Void-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -7946,9 +7946,9 @@
       "hero_tree": "Void-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -8007,9 +8007,9 @@
       "hero_tree": "Void-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -8068,9 +8068,9 @@
       "hero_tree": "Void-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -8129,9 +8129,9 @@
       "hero_tree": "Void-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -8190,9 +8190,9 @@
       "hero_tree": "Void-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -8251,9 +8251,9 @@
       "hero_tree": "Void-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -8312,9 +8312,9 @@
       "hero_tree": "Void-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -8373,9 +8373,9 @@
       "hero_tree": "Void-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -8470,9 +8470,9 @@
       "hero_tree": "Void-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -8531,9 +8531,9 @@
       "hero_tree": "Void-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -8592,9 +8592,9 @@
       "hero_tree": "Void-Scarred",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -8750,9 +8750,9 @@
       "hero_tree": "Annihilator",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -8884,9 +8884,9 @@
       "hero_tree": "Annihilator",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -8945,9 +8945,9 @@
       "hero_tree": "Annihilator",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -9006,9 +9006,9 @@
       "hero_tree": "Annihilator",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -9067,9 +9067,9 @@
       "hero_tree": "Annihilator",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -9128,9 +9128,9 @@
       "hero_tree": "Annihilator",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -9189,9 +9189,9 @@
       "hero_tree": "Annihilator",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -9250,9 +9250,9 @@
       "hero_tree": "Annihilator",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -9311,9 +9311,9 @@
       "hero_tree": "Annihilator",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -9372,9 +9372,9 @@
       "hero_tree": "Annihilator",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -9433,9 +9433,9 @@
       "hero_tree": "Annihilator",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -9494,9 +9494,9 @@
       "hero_tree": "Annihilator",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -9621,9 +9621,9 @@
       "hero_tree": "Annihilator",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -9682,9 +9682,9 @@
       "hero_tree": "Annihilator",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -9816,9 +9816,9 @@
       "hero_tree": "Annihilator",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -9877,9 +9877,9 @@
       "hero_tree": "Annihilator",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Demon Hunter",
         "class_id": 12,
         "spec_name": "Devourer",
@@ -9949,7 +9949,7 @@
         "class_id": 12,
         "spec_id": 1480,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "ability_demonhunter_blur",
         "icon_candidates": [
           "ability_demonhunter_blur"
@@ -10023,7 +10023,7 @@
               "value_pct": 10.0,
               "factor": 0.6,
               "label_id": null,
-              "build": "12.1.7.71263",
+              "build": "12.1.7.71319",
               "source": "simc_exact_flat_pvp_aura",
               "operation": "add_flat_value",
               "flat_delta": 10.0,
@@ -10063,7 +10063,7 @@
         "class_id": 12,
         "spec_id": 1480,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "inv_12_dh_void_ability_consume",
         "icon_candidates": [
           "inv_12_dh_void_ability_consume"
@@ -10220,7 +10220,7 @@
         "class_id": 12,
         "spec_id": 1480,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "inv_12_dh_void_ability_reap",
         "icon_candidates": [
           "inv_12_dh_void_ability_reap"
@@ -10447,7 +10447,7 @@
         "class_id": 12,
         "spec_id": 1480,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "inv_12_dh_void_ability_soulfragments",
         "icon_candidates": [
           "inv_12_dh_void_ability_soulfragments"
@@ -10525,7 +10525,7 @@
         "class_id": 12,
         "spec_id": 1480,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "inv_belt_leather_demonhunter_a_01",
         "icon_candidates": [
           "inv_belt_leather_demonhunter_a_01"
@@ -10568,7 +10568,7 @@
               "kind": "percent_value",
               "expression": "$s1",
               "source": "simc_exact_build",
-              "build": "12.1.7.71263"
+              "build": "12.1.7.71319"
             }
           ],
           "conditional_display_formulas": [],
@@ -12590,8 +12590,8 @@
     "external": []
   },
   "spellbook_inventory": {
-    "build": "12.1.7.71263",
-    "source_ref": "97d849844a057a9b8ae7ce947f7cfde994ebd313",
+    "build": "12.1.7.71319",
+    "source_ref": "b277614611f5dae2fdbe6ade47d86318267a6daf",
     "baseline_spell_ids": [
       131347,
       183752,
@@ -15490,7 +15490,7 @@
     }
   },
   "slug": "demon-hunter-devourer",
-  "generated_at": "2026-12-05T08:31:26.759353+00:00",
+  "generated_at": "2026-12-05T21:00:41.858302+00:00",
   "validation": {
     "abilities": 5,
     "abilities_with_pvp_mechanics": 5,
@@ -15498,8 +15498,8 @@
     "changed_tooltips": 23,
     "talents_with_pvp_mechanics": 26,
     "unique_nodes": 108,
-    "tree_build": "12.1.7.71263",
-    "simc_build": "12.1.7.71263",
+    "tree_build": "12.1.7.71319",
+    "simc_build": "12.1.7.71319",
     "drustvar_builds": [
       "12.1.5.70783"
     ],
@@ -15541,12 +15541,12 @@
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "dfe7c41812b7a210a2b08ba68b9bd8f8b1c9317ee4525af82f647f84abe0dae8",
-    "captured_at": "2026-12-05T08:20:55.390055+00:00",
+    "snapshot_hash": "b68cca9593c13ae2c2b13ceafa3050777464e516545fc9efc84ed2b389d7fcd1",
+    "captured_at": "2026-12-05T20:50:49.376312+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
-    "evidence_hash": "378c8b59715f8e1621a0d737c7219d860e11595f13314b7f08abe6186f3039df"
+    "evidence_hash": "c77991e50f3307dcae6241b0e0b9da8e452b4da6a21d003466d7a08d892fa55a"
   },
   "coverage": {
     "schema": 1,

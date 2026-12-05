@@ -1,8 +1,8 @@
 window.WOW_PVP_DATA = {
   "class_name": "Rogue",
   "spec_name": "Outlaw",
-  "tree_build": "12.1.7.71263",
-  "simc_build": "12.1.7.71263",
+  "tree_build": "12.1.7.71319",
+  "simc_build": "12.1.7.71319",
   "drustvar_builds": [
     "12.1.5.70783"
   ],
@@ -17,9 +17,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -391,9 +391,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -452,9 +452,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -512,9 +512,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -573,9 +573,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -636,9 +636,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -697,9 +697,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -815,9 +815,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -878,9 +878,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -939,9 +939,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -1056,9 +1056,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -1119,9 +1119,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -1182,9 +1182,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -1245,9 +1245,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -1308,9 +1308,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -1370,9 +1370,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -1433,9 +1433,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -1494,9 +1494,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -1557,9 +1557,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -1619,9 +1619,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -1737,9 +1737,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -1800,9 +1800,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -1861,9 +1861,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -1926,9 +1926,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -1987,9 +1987,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -2050,9 +2050,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -2111,9 +2111,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -2277,9 +2277,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -2339,9 +2339,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -2403,9 +2403,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -2464,9 +2464,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -2528,9 +2528,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -2590,9 +2590,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -2653,9 +2653,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -2718,9 +2718,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -2781,9 +2781,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -2844,9 +2844,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -2905,9 +2905,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -2962,7 +2962,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -2971,7 +2971,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -2986,9 +2986,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -3047,9 +3047,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -3104,7 +3104,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -3113,7 +3113,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3128,9 +3128,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -3241,9 +3241,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -3297,7 +3297,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -3306,7 +3306,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3321,9 +3321,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -3377,7 +3377,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -3386,7 +3386,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3401,9 +3401,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -3457,7 +3457,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -3466,7 +3466,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3481,9 +3481,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -3540,9 +3540,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -3599,9 +3599,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -3658,9 +3658,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -3790,9 +3790,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -3849,9 +3849,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -3908,9 +3908,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -3967,9 +3967,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -4124,9 +4124,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -4185,9 +4185,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -4303,9 +4303,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -4366,9 +4366,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -4427,9 +4427,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -4488,9 +4488,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -4551,9 +4551,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -4614,9 +4614,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -4675,9 +4675,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -4736,9 +4736,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -4797,9 +4797,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -4858,9 +4858,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -4922,9 +4922,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -4985,9 +4985,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -5049,9 +5049,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -5112,9 +5112,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -5225,9 +5225,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -5287,9 +5287,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -5349,9 +5349,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -5457,9 +5457,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -5520,9 +5520,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -5583,9 +5583,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -5744,9 +5744,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -5803,7 +5803,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -5812,7 +5812,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -5827,9 +5827,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -5890,9 +5890,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -5949,7 +5949,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -5958,7 +5958,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -5973,9 +5973,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -6034,9 +6034,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -6097,9 +6097,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -6160,9 +6160,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -6221,9 +6221,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -6374,9 +6374,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -6437,9 +6437,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -6500,9 +6500,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -6610,7 +6610,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -6619,7 +6619,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -6634,9 +6634,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -6699,9 +6699,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -6757,7 +6757,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -6766,7 +6766,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -6781,9 +6781,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -6840,9 +6840,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -7318,9 +7318,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -7377,9 +7377,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -7437,9 +7437,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -7496,9 +7496,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -7553,9 +7553,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -7683,7 +7683,7 @@ window.WOW_PVP_DATA = {
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -7703,7 +7703,7 @@ window.WOW_PVP_DATA = {
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -7718,9 +7718,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -7775,9 +7775,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -7910,9 +7910,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -7971,9 +7971,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -8032,9 +8032,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -8093,9 +8093,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -8154,9 +8154,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -8310,9 +8310,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -8371,9 +8371,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -8432,9 +8432,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -8493,9 +8493,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -8554,9 +8554,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -8615,9 +8615,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -8676,9 +8676,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -8737,9 +8737,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -8798,9 +8798,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -8859,9 +8859,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -8920,9 +8920,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -8982,9 +8982,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -9117,9 +9117,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -9178,9 +9178,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -9239,9 +9239,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -9300,9 +9300,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -9361,9 +9361,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -9422,9 +9422,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -9483,9 +9483,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -9601,9 +9601,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -9662,9 +9662,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -9723,9 +9723,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -9784,9 +9784,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -9845,9 +9845,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -9906,9 +9906,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -9967,9 +9967,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -10028,9 +10028,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -10089,9 +10089,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -10150,9 +10150,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Outlaw",
@@ -10222,7 +10222,7 @@ window.WOW_PVP_DATA = {
         "class_id": 4,
         "spec_id": 260,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "ability_rogue_kidneyshot",
         "icon_candidates": [
           "ability_rogue_kidneyshot"
@@ -10265,7 +10265,7 @@ window.WOW_PVP_DATA = {
               "kind": "duration_seconds",
               "expression": "$s2-3",
               "source": "simc_exact_build",
-              "build": "12.1.7.71263"
+              "build": "12.1.7.71319"
             },
             {
               "old": 6.0,
@@ -10273,7 +10273,7 @@ window.WOW_PVP_DATA = {
               "kind": "duration_seconds",
               "expression": "$s2-2",
               "source": "simc_exact_build",
-              "build": "12.1.7.71263"
+              "build": "12.1.7.71319"
             },
             {
               "old": 7.0,
@@ -10281,7 +10281,7 @@ window.WOW_PVP_DATA = {
               "kind": "duration_seconds",
               "expression": "$s2-1",
               "source": "simc_exact_build",
-              "build": "12.1.7.71263"
+              "build": "12.1.7.71319"
             }
           ],
           "conditional_display_formulas": [],
@@ -10341,7 +10341,7 @@ window.WOW_PVP_DATA = {
         "class_id": 4,
         "spec_id": 260,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "ability_rogue_waylay",
         "icon_candidates": [
           "ability_rogue_waylay"
@@ -10560,7 +10560,7 @@ window.WOW_PVP_DATA = {
         "class_id": 4,
         "spec_id": 260,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "ability_poisonsting",
         "icon_candidates": [
           "ability_poisonsting"
@@ -10659,7 +10659,7 @@ window.WOW_PVP_DATA = {
         "class_id": 4,
         "spec_id": 260,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "ability_rogue_ambush",
         "icon_candidates": [
           "ability_rogue_ambush"
@@ -10861,7 +10861,7 @@ window.WOW_PVP_DATA = {
         "class_id": 4,
         "spec_id": 260,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "inv_misc_herb_16",
         "icon_candidates": [
           "inv_misc_herb_16"
@@ -11029,7 +11029,7 @@ window.WOW_PVP_DATA = {
         "class_id": 4,
         "spec_id": 260,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "ability_warrior_punishingblow",
         "icon_candidates": [
           "ability_warrior_punishingblow"
@@ -11138,7 +11138,7 @@ window.WOW_PVP_DATA = {
         "class_id": 4,
         "spec_id": 260,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "inv_weapon_shortblade_15",
         "icon_candidates": [
           "inv_weapon_shortblade_15"
@@ -11246,7 +11246,7 @@ window.WOW_PVP_DATA = {
         "class_id": 4,
         "spec_id": 260,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "ability_rogue_restlessblades",
         "icon_candidates": [
           "ability_rogue_restlessblades"
@@ -11289,7 +11289,7 @@ window.WOW_PVP_DATA = {
               "kind": "duration_seconds",
               "expression": "$s1/10",
               "source": "simc_exact_build",
-              "build": "12.1.7.71263"
+              "build": "12.1.7.71319"
             }
           ],
           "conditional_display_formulas": [],
@@ -11349,7 +11349,7 @@ window.WOW_PVP_DATA = {
         "class_id": 4,
         "spec_id": 260,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "ability_rogue_pistolshot",
         "icon_candidates": [
           "ability_rogue_pistolshot"
@@ -11457,7 +11457,7 @@ window.WOW_PVP_DATA = {
               "kind": "percent_value",
               "expression": "$s3",
               "source": "simc_exact_build",
-              "build": "12.1.7.71263"
+              "build": "12.1.7.71319"
             }
           ],
           "conditional_display_formulas": [],
@@ -11516,7 +11516,7 @@ window.WOW_PVP_DATA = {
         "class_id": 4,
         "spec_id": 260,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "spell_shadow_ritualofsacrifice",
         "icon_candidates": [
           "spell_shadow_ritualofsacrifice"
@@ -11719,7 +11719,7 @@ window.WOW_PVP_DATA = {
         "class_id": 4,
         "spec_id": 260,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "inv_weapon_rifle_01",
         "icon_candidates": [
           "inv_weapon_rifle_01"
@@ -11937,7 +11937,7 @@ window.WOW_PVP_DATA = {
         "class_id": 4,
         "spec_id": 260,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "ability_poisons",
         "icon_candidates": [
           "ability_poisons"
@@ -13934,8 +13934,8 @@ window.WOW_PVP_DATA = {
     "external": []
   },
   "spellbook_inventory": {
-    "build": "12.1.7.71263",
-    "source_ref": "97d849844a057a9b8ae7ce947f7cfde994ebd313",
+    "build": "12.1.7.71319",
+    "source_ref": "b277614611f5dae2fdbe6ade47d86318267a6daf",
     "baseline_spell_ids": [
       408,
       1725,
@@ -17329,7 +17329,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "rogue-outlaw",
-  "generated_at": "2026-12-05T08:36:41.527165+00:00",
+  "generated_at": "2026-12-05T21:05:47.475370+00:00",
   "validation": {
     "abilities": 12,
     "abilities_with_pvp_mechanics": 12,
@@ -17337,8 +17337,8 @@ window.WOW_PVP_DATA = {
     "changed_tooltips": 13,
     "talents_with_pvp_mechanics": 20,
     "unique_nodes": 110,
-    "tree_build": "12.1.7.71263",
-    "simc_build": "12.1.7.71263",
+    "tree_build": "12.1.7.71319",
+    "simc_build": "12.1.7.71319",
     "drustvar_builds": [
       "12.1.5.70783"
     ],
@@ -17380,12 +17380,12 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "dfe7c41812b7a210a2b08ba68b9bd8f8b1c9317ee4525af82f647f84abe0dae8",
-    "captured_at": "2026-12-05T08:20:55.390055+00:00",
+    "snapshot_hash": "b68cca9593c13ae2c2b13ceafa3050777464e516545fc9efc84ed2b389d7fcd1",
+    "captured_at": "2026-12-05T20:50:49.376312+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
-    "evidence_hash": "806c061227a36da356daac7792ae903230fe4a8843f6b0fdb78c28c2bcb02e23"
+    "evidence_hash": "c21c20005cccef32e79c5f37e7b4eb209eb8ec0708b34da3248a3eedce0d0128"
   },
   "coverage": {
     "schema": 1,

@@ -1,8 +1,8 @@
 {
   "class_name": "Rogue",
   "spec_name": "Subtlety",
-  "tree_build": "12.1.7.71263",
-  "simc_build": "12.1.7.71263",
+  "tree_build": "12.1.7.71319",
+  "simc_build": "12.1.7.71319",
   "drustvar_builds": [
     "12.1.5.70783"
   ],
@@ -17,9 +17,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -391,9 +391,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -452,9 +452,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -512,9 +512,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -573,9 +573,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -636,9 +636,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -697,9 +697,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -815,9 +815,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -878,9 +878,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -939,9 +939,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -1056,9 +1056,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -1119,9 +1119,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -1182,9 +1182,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -1245,9 +1245,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -1308,9 +1308,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -1370,9 +1370,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -1433,9 +1433,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -1494,9 +1494,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -1557,9 +1557,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -1619,9 +1619,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -1737,9 +1737,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -1800,9 +1800,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -1861,9 +1861,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -1926,9 +1926,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -1987,9 +1987,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -2050,9 +2050,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -2111,9 +2111,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -2277,9 +2277,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -2339,9 +2339,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -2403,9 +2403,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -2464,9 +2464,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -2528,9 +2528,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -2590,9 +2590,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -2653,9 +2653,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -2718,9 +2718,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -2781,9 +2781,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -2844,9 +2844,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -2905,9 +2905,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -2962,7 +2962,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -2971,7 +2971,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -2986,9 +2986,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -3047,9 +3047,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -3104,7 +3104,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -3113,7 +3113,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3128,9 +3128,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -3241,9 +3241,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -3297,7 +3297,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -3306,7 +3306,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3321,9 +3321,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -3377,7 +3377,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -3386,7 +3386,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3401,9 +3401,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -3457,7 +3457,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -3466,7 +3466,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3481,9 +3481,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -3540,9 +3540,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -3599,9 +3599,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -3658,9 +3658,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -3790,9 +3790,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -3849,9 +3849,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -3908,9 +3908,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -3967,9 +3967,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -4028,9 +4028,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -4089,9 +4089,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -4207,9 +4207,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -4269,9 +4269,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -4331,9 +4331,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -4393,9 +4393,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -4455,9 +4455,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -4518,9 +4518,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -4579,9 +4579,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -4643,9 +4643,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -4707,9 +4707,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -4814,9 +4814,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -4878,9 +4878,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -4939,9 +4939,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -5000,9 +5000,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -5064,9 +5064,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -5193,9 +5193,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -5256,9 +5256,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -5317,9 +5317,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -5381,9 +5381,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -5442,9 +5442,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -5504,9 +5504,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -5566,9 +5566,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -5630,9 +5630,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -5694,9 +5694,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -5756,9 +5756,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -5817,9 +5817,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -5879,9 +5879,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -5942,9 +5942,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -6170,9 +6170,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -6233,9 +6233,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -6352,9 +6352,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -6414,9 +6414,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -6477,9 +6477,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -6538,9 +6538,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -6601,9 +6601,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -6663,9 +6663,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -6865,7 +6865,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -6887,7 +6887,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -6902,9 +6902,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -7068,7 +7068,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -7089,7 +7089,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -7104,9 +7104,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -7276,7 +7276,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -7296,7 +7296,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -7311,9 +7311,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -7432,9 +7432,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -7492,9 +7492,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -7624,9 +7624,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -7746,9 +7746,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -7805,9 +7805,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -7862,9 +7862,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -7914,7 +7914,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -7923,7 +7923,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -7938,9 +7938,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -7995,9 +7995,9 @@
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -8130,9 +8130,9 @@
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -8191,9 +8191,9 @@
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -8325,9 +8325,9 @@
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -8386,9 +8386,9 @@
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -8447,9 +8447,9 @@
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -8629,9 +8629,9 @@
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -8690,9 +8690,9 @@
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -8751,9 +8751,9 @@
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -8914,9 +8914,9 @@
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -8975,9 +8975,9 @@
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -9036,9 +9036,9 @@
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -9097,9 +9097,9 @@
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -9158,9 +9158,9 @@
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -9219,9 +9219,9 @@
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -9280,9 +9280,9 @@
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -9341,9 +9341,9 @@
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -9402,9 +9402,9 @@
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -9516,9 +9516,9 @@
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -9595,8 +9595,8 @@
             "base_value": 5.0,
             "source_line": "Fazed enemies take $441224s1% more damage from you and cannot parry your attacks.",
             "rendered_line": "Fazed enemies take 5% more damage from you and cannot parry your attacks.",
-            "source_build": "12.1.7.71263",
-            "source_ref": "97d849844a057a9b8ae7ce947f7cfde994ebd313"
+            "source_build": "12.1.7.71319",
+            "source_ref": "b277614611f5dae2fdbe6ade47d86318267a6daf"
           }
         }
       ],
@@ -9678,9 +9678,9 @@
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -9739,9 +9739,9 @@
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -9800,9 +9800,9 @@
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -9861,9 +9861,9 @@
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -9922,9 +9922,9 @@
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -9983,9 +9983,9 @@
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -10044,9 +10044,9 @@
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -10162,9 +10162,9 @@
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -10223,9 +10223,9 @@
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -10284,9 +10284,9 @@
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -10345,9 +10345,9 @@
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -10406,9 +10406,9 @@
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -10467,9 +10467,9 @@
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -10528,9 +10528,9 @@
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -10589,9 +10589,9 @@
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -10650,9 +10650,9 @@
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -10711,9 +10711,9 @@
       "hero_tree": "Trickster",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Subtlety",
@@ -10783,7 +10783,7 @@
         "class_id": 4,
         "spec_id": 261,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "ability_backstab",
         "icon_candidates": [
           "ability_backstab"
@@ -10888,7 +10888,7 @@
         "class_id": 4,
         "spec_id": 261,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "ability_rogue_kidneyshot",
         "icon_candidates": [
           "ability_rogue_kidneyshot"
@@ -10931,7 +10931,7 @@
               "kind": "duration_seconds",
               "expression": "$s2-3",
               "source": "simc_exact_build",
-              "build": "12.1.7.71263"
+              "build": "12.1.7.71319"
             },
             {
               "old": 6.0,
@@ -10939,7 +10939,7 @@
               "kind": "duration_seconds",
               "expression": "$s2-2",
               "source": "simc_exact_build",
-              "build": "12.1.7.71263"
+              "build": "12.1.7.71319"
             },
             {
               "old": 7.0,
@@ -10947,7 +10947,7 @@
               "kind": "duration_seconds",
               "expression": "$s2-1",
               "source": "simc_exact_build",
-              "build": "12.1.7.71263"
+              "build": "12.1.7.71319"
             }
           ],
           "conditional_display_formulas": [],
@@ -11007,7 +11007,7 @@
         "class_id": 4,
         "spec_id": 261,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "ability_poisonsting",
         "icon_candidates": [
           "ability_poisonsting"
@@ -11106,7 +11106,7 @@
         "class_id": 4,
         "spec_id": 261,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "inv_misc_herb_16",
         "icon_candidates": [
           "inv_misc_herb_16"
@@ -11274,7 +11274,7 @@
         "class_id": 4,
         "spec_id": 261,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "inv_throwingknife_07",
         "icon_candidates": [
           "inv_throwingknife_07"
@@ -11325,7 +11325,7 @@
           "talent_spell_id": 114014,
           "source_spell_id": 114014,
           "effect_index": 1,
-          "effect_text": "School Damage (2): physical (AP mod: 0.237838)",
+          "effect_text": "School Damage (Physical) (AP mod: 0.237838 )",
           "base_value": null,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": "direct",
@@ -11348,12 +11348,11 @@
             }
           ],
           "sources": [
-            "simc",
-            "drustvar",
+            "wowhead",
             "simc_generated"
           ],
           "source_notes": [],
-          "confidence": "high"
+          "confidence": "medium"
         }
       ],
       "render_effect_count": 1,
@@ -11378,7 +11377,7 @@
         "class_id": 4,
         "spec_id": 261,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "ability_rogue_shadowstrike",
         "icon_candidates": [
           "ability_rogue_shadowstrike"
@@ -11482,7 +11481,7 @@
         "class_id": 4,
         "spec_id": 261,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "ability_rogue_eviscerate",
         "icon_candidates": [
           "ability_rogue_eviscerate"
@@ -11700,7 +11699,7 @@
         "class_id": 4,
         "spec_id": 261,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "ability_rogue_shurikenstorm",
         "icon_candidates": [
           "ability_rogue_shurikenstorm"
@@ -11804,7 +11803,7 @@
         "class_id": 4,
         "spec_id": 261,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "ability_poisons",
         "icon_candidates": [
           "ability_poisons"
@@ -11913,7 +11912,7 @@
         "class_id": 4,
         "spec_id": 261,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "spell_priest_divinestar_shadow",
         "icon_candidates": [
           "spell_priest_divinestar_shadow"
@@ -12997,11 +12996,6 @@
     },
     {
       "source": "wowhead",
-      "spell_id": 114014,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=114014'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
       "spell_id": 137034,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=137034'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
@@ -13206,8 +13200,8 @@
           "base_value": 5.0,
           "source_line": "Fazed enemies take $441224s1% more damage from you and cannot parry your attacks.",
           "rendered_line": "Fazed enemies take 5% more damage from you and cannot parry your attacks.",
-          "source_build": "12.1.7.71263",
-          "source_ref": "97d849844a057a9b8ae7ce947f7cfde994ebd313"
+          "source_build": "12.1.7.71319",
+          "source_ref": "b277614611f5dae2fdbe6ade47d86318267a6daf"
         }
       }
     ],
@@ -14028,8 +14022,8 @@
     "external": []
   },
   "spellbook_inventory": {
-    "build": "12.1.7.71263",
-    "source_ref": "97d849844a057a9b8ae7ce947f7cfde994ebd313",
+    "build": "12.1.7.71319",
+    "source_ref": "b277614611f5dae2fdbe6ade47d86318267a6daf",
     "baseline_spell_ids": [
       53,
       408,
@@ -17208,7 +17202,7 @@
     }
   },
   "slug": "rogue-subtlety",
-  "generated_at": "2026-12-05T08:36:44.277386+00:00",
+  "generated_at": "2026-12-05T21:05:56.187533+00:00",
   "validation": {
     "abilities": 10,
     "abilities_with_pvp_mechanics": 10,
@@ -17216,14 +17210,14 @@
     "changed_tooltips": 21,
     "talents_with_pvp_mechanics": 25,
     "unique_nodes": 113,
-    "tree_build": "12.1.7.71263",
-    "simc_build": "12.1.7.71263",
+    "tree_build": "12.1.7.71319",
+    "simc_build": "12.1.7.71319",
     "drustvar_builds": [
       "12.1.5.70783"
     ],
     "verification_status": "VERIFIED",
     "fetch_error_count": 0,
-    "source_warning_count": 158,
+    "source_warning_count": 157,
     "unresolved_count": 0,
     "review_required_count": 0,
     "fetch_error_examples": [],
@@ -17259,12 +17253,12 @@
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "dfe7c41812b7a210a2b08ba68b9bd8f8b1c9317ee4525af82f647f84abe0dae8",
-    "captured_at": "2026-12-05T08:20:55.390055+00:00",
+    "snapshot_hash": "b68cca9593c13ae2c2b13ceafa3050777464e516545fc9efc84ed2b389d7fcd1",
+    "captured_at": "2026-12-05T20:50:49.376312+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
-    "evidence_hash": "806c061227a36da356daac7792ae903230fe4a8843f6b0fdb78c28c2bcb02e23"
+    "evidence_hash": "c21c20005cccef32e79c5f37e7b4eb209eb8ec0708b34da3248a3eedce0d0128"
   },
   "coverage": {
     "schema": 1,

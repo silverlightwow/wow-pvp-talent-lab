@@ -1,8 +1,8 @@
 {
   "class_name": "Death Knight",
   "spec_name": "Frost",
-  "tree_build": "12.1.7.71263",
-  "simc_build": "12.1.7.71263",
+  "tree_build": "12.1.7.71319",
+  "simc_build": "12.1.7.71319",
   "drustvar_builds": [
     "12.1.5.70783"
   ],
@@ -17,9 +17,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -76,9 +76,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -270,9 +270,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -329,9 +329,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -392,9 +392,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -455,9 +455,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -518,9 +518,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -580,9 +580,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -748,9 +748,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -807,7 +807,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -816,7 +816,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -831,9 +831,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -892,9 +892,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -953,9 +953,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -1012,7 +1012,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -1021,7 +1021,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -1036,9 +1036,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -1097,9 +1097,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -1280,9 +1280,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -1341,9 +1341,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -1404,9 +1404,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -1467,9 +1467,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -1577,9 +1577,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -1640,9 +1640,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -1703,9 +1703,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -1764,9 +1764,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -1828,9 +1828,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -1889,9 +1889,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -1954,9 +1954,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -2015,9 +2015,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -2079,9 +2079,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -2140,9 +2140,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -2204,9 +2204,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -2268,9 +2268,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -2329,9 +2329,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -2450,9 +2450,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -2511,9 +2511,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -2574,9 +2574,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -2638,9 +2638,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -2701,9 +2701,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -2762,9 +2762,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -2825,9 +2825,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -2888,9 +2888,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -3022,9 +3022,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -3080,7 +3080,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -3089,7 +3089,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3104,9 +3104,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -3167,9 +3167,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -3293,7 +3293,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -3313,7 +3313,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3328,9 +3328,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -3489,9 +3489,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -3549,9 +3549,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -3609,9 +3609,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -3730,9 +3730,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -3975,9 +3975,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -4405,9 +4405,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -4606,9 +4606,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -4668,9 +4668,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -4789,9 +4789,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -4919,9 +4919,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -4982,9 +4982,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -5039,7 +5039,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -5048,7 +5048,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -5063,9 +5063,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -5126,9 +5126,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -5183,7 +5183,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -5192,7 +5192,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -5207,9 +5207,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -5270,9 +5270,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -5405,9 +5405,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -5541,9 +5541,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -5706,9 +5706,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -5769,9 +5769,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -5894,9 +5894,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -5958,9 +5958,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -6021,9 +6021,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -6082,9 +6082,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -6265,9 +6265,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -6329,9 +6329,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -6464,9 +6464,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -6527,9 +6527,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -6664,9 +6664,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -6784,9 +6784,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -6846,9 +6846,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -6972,7 +6972,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -6992,7 +6992,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -7007,9 +7007,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -7071,9 +7071,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -7207,9 +7207,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -7265,7 +7265,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -7274,7 +7274,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -7289,9 +7289,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -7350,9 +7350,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -7474,9 +7474,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -7647,9 +7647,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -7708,9 +7708,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -7767,9 +7767,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -7826,9 +7826,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -7970,9 +7970,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -8102,9 +8102,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -8159,9 +8159,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -8211,7 +8211,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         },
         {
           "rank": 2,
@@ -8220,7 +8220,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71263"
+          "build": "12.1.7.71319"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -8235,9 +8235,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -8292,9 +8292,9 @@
       "hero_tree": "Deathbringer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -8599,9 +8599,9 @@
       "hero_tree": "Deathbringer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -8784,9 +8784,9 @@
       "hero_tree": "Deathbringer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -9007,9 +9007,9 @@
       "hero_tree": "Deathbringer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -9068,9 +9068,9 @@
       "hero_tree": "Deathbringer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -9129,9 +9129,9 @@
       "hero_tree": "Deathbringer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -9190,9 +9190,9 @@
       "hero_tree": "Deathbringer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -9251,9 +9251,9 @@
       "hero_tree": "Deathbringer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -9369,9 +9369,9 @@
       "hero_tree": "Deathbringer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -9523,9 +9523,9 @@
       "hero_tree": "Deathbringer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -9584,9 +9584,9 @@
       "hero_tree": "Deathbringer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -9645,9 +9645,9 @@
       "hero_tree": "Deathbringer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -9706,9 +9706,9 @@
       "hero_tree": "Deathbringer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -9767,9 +9767,9 @@
       "hero_tree": "Deathbringer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -9828,9 +9828,9 @@
       "hero_tree": "Deathbringer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -9951,9 +9951,9 @@
       "hero_tree": "Deathbringer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -10012,9 +10012,9 @@
       "hero_tree": "Deathbringer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -10319,9 +10319,9 @@
       "hero_tree": "Rider of the Apocalypse",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -10564,9 +10564,9 @@
       "hero_tree": "Rider of the Apocalypse",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -10625,9 +10625,9 @@
       "hero_tree": "Rider of the Apocalypse",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -10748,9 +10748,9 @@
       "hero_tree": "Rider of the Apocalypse",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -10809,9 +10809,9 @@
       "hero_tree": "Rider of the Apocalypse",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -10910,9 +10910,9 @@
       "hero_tree": "Rider of the Apocalypse",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -10971,9 +10971,9 @@
       "hero_tree": "Rider of the Apocalypse",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -11126,9 +11126,9 @@
       "hero_tree": "Rider of the Apocalypse",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -11187,9 +11187,9 @@
       "hero_tree": "Rider of the Apocalypse",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -11248,9 +11248,9 @@
       "hero_tree": "Rider of the Apocalypse",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -11441,9 +11441,9 @@
       "hero_tree": "Rider of the Apocalypse",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -11604,9 +11604,9 @@
       "hero_tree": "Rider of the Apocalypse",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -11665,9 +11665,9 @@
       "hero_tree": "Rider of the Apocalypse",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -11726,9 +11726,9 @@
       "hero_tree": "Rider of the Apocalypse",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -11787,9 +11787,9 @@
       "hero_tree": "Rider of the Apocalypse",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -11848,9 +11848,9 @@
       "hero_tree": "Rider of the Apocalypse",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -11909,9 +11909,9 @@
       "hero_tree": "Rider of the Apocalypse",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71263",
-        "generated_at": "2026-12-04T13:02:00.200Z",
-        "content_hash": "2ec90f9f4408143bbe8400874b49ca75",
+        "wow_build": "12.1.7.71319",
+        "generated_at": "2026-12-05T05:44:30.248Z",
+        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Frost",
@@ -11981,7 +11981,7 @@
         "class_id": 6,
         "spec_id": 251,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "spell_frost_chainsofice",
         "icon_candidates": [
           "spell_frost_chainsofice"
@@ -12024,7 +12024,7 @@
               "kind": "percent_value",
               "expression": "$s1",
               "source": "simc_exact_build",
-              "build": "12.1.7.71263"
+              "build": "12.1.7.71319"
             },
             {
               "old": 70.0,
@@ -12032,7 +12032,7 @@
               "kind": "percent_value",
               "expression": "$w1",
               "source": "simc_exact_build",
-              "build": "12.1.7.71263"
+              "build": "12.1.7.71319"
             }
           ],
           "conditional_display_formulas": [],
@@ -12092,7 +12092,7 @@
         "class_id": 6,
         "spec_id": 251,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "spell_shadow_deathcoil",
         "icon_candidates": [
           "spell_shadow_deathcoil"
@@ -12373,7 +12373,7 @@
         "class_id": 6,
         "spec_id": 251,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "spell_shadow_antimagicshell",
         "icon_candidates": [
           "spell_shadow_antimagicshell"
@@ -12446,7 +12446,7 @@
         "class_id": 6,
         "spec_id": 251,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "ability_hunter_glacialtrap",
         "icon_candidates": [
           "ability_hunter_glacialtrap"
@@ -12555,7 +12555,7 @@
         "class_id": 6,
         "spec_id": 251,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "ability_deathknight_remorselesswinters2",
         "icon_candidates": [
           "ability_deathknight_remorselesswinters2"
@@ -12664,7 +12664,7 @@
         "class_id": 6,
         "spec_id": 251,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "spell_yorsahj_bloodboil_purpleoil",
         "icon_candidates": [
           "spell_yorsahj_bloodboil_purpleoil"
@@ -12773,7 +12773,7 @@
         "class_id": 6,
         "spec_id": 251,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71263",
+        "wow_build": "12.1.7.71319",
         "icon": "spell_deathknight_darkconviction",
         "icon_candidates": [
           "spell_deathknight_darkconviction"
@@ -14757,8 +14757,8 @@
     "external": []
   },
   "spellbook_inventory": {
-    "build": "12.1.7.71263",
-    "source_ref": "97d849844a057a9b8ae7ce947f7cfde994ebd313",
+    "build": "12.1.7.71319",
+    "source_ref": "b277614611f5dae2fdbe6ade47d86318267a6daf",
     "baseline_spell_ids": [
       674,
       3714,
@@ -17739,7 +17739,7 @@
     }
   },
   "slug": "death-knight-frost",
-  "generated_at": "2026-12-05T08:31:40.046392+00:00",
+  "generated_at": "2026-12-05T21:00:39.252711+00:00",
   "validation": {
     "abilities": 7,
     "abilities_with_pvp_mechanics": 7,
@@ -17747,8 +17747,8 @@
     "changed_tooltips": 35,
     "talents_with_pvp_mechanics": 41,
     "unique_nodes": 111,
-    "tree_build": "12.1.7.71263",
-    "simc_build": "12.1.7.71263",
+    "tree_build": "12.1.7.71319",
+    "simc_build": "12.1.7.71319",
     "drustvar_builds": [
       "12.1.5.70783"
     ],
@@ -17790,12 +17790,12 @@
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "dfe7c41812b7a210a2b08ba68b9bd8f8b1c9317ee4525af82f647f84abe0dae8",
-    "captured_at": "2026-12-05T08:20:55.390055+00:00",
+    "snapshot_hash": "b68cca9593c13ae2c2b13ceafa3050777464e516545fc9efc84ed2b389d7fcd1",
+    "captured_at": "2026-12-05T20:50:49.376312+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
-    "evidence_hash": "27c143e8244c968edeaf0947881a1c741d09c6f387433e37f11f1ddd72f1a88d"
+    "evidence_hash": "781d9f7bb0a5779cbb27dc8035710ed15390489f181692076e2bd4ed76771cc5"
   },
   "coverage": {
     "schema": 1,
