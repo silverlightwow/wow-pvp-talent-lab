@@ -11317,6 +11317,11 @@ window.WOW_PVP_DATA = {
     },
     {
       "source": "wowhead",
+      "spell_id": 119898,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=119898'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "source": "wowhead",
       "spell_id": 137042,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=137042'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
@@ -12312,7 +12317,7 @@ window.WOW_PVP_DATA = {
   },
   "spellbook_inventory": {
     "build": "12.1.7.71319",
-    "source_ref": "4671ac683ddf6a09a7f9a09026af518fa826391c",
+    "source_ref": "98b7c5e0d0598af4299c36b9dca1d89b25095914",
     "baseline_spell_ids": [
       126,
       172,
@@ -15560,7 +15565,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "warlock-demonology",
-  "generated_at": "2026-12-06T08:22:03.659109+00:00",
+  "generated_at": "2026-12-06T21:10:26.865822+00:00",
   "validation": {
     "abilities": 4,
     "abilities_with_pvp_mechanics": 4,
@@ -15575,7 +15580,7 @@ window.WOW_PVP_DATA = {
     ],
     "verification_status": "VERIFIED",
     "fetch_error_count": 0,
-    "source_warning_count": 144,
+    "source_warning_count": 145,
     "unresolved_count": 0,
     "review_required_count": 0,
     "fetch_error_examples": [],
@@ -15611,8 +15616,8 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "30c77221781b237545b5cb4f98af6293d09b97a6ce30d4c28e9a5291b16d5067",
-    "captured_at": "2026-12-06T08:05:29.899180+00:00",
+    "snapshot_hash": "051f8f195d7e2e1d9825213d0a529538e170bb293053c544a374eb62cd22969c",
+    "captured_at": "2026-12-06T20:53:11.992783+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
