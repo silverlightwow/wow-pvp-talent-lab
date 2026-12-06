@@ -8812,7 +8812,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 444483,
           "source_spell_id": 114923,
           "effect_index": 1,
-          "effect_text": "Apply Aura: Periodic Damage",
+          "effect_text": "Apply Aura (6) | Periodic Damage (3): arcane every 1 seconds (SP mod: 0.018803)",
           "base_value": null,
           "spell_pvp_multiplier": 2.5,
           "amount_kind": "periodic",
@@ -8840,9 +8840,8 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "wowhead",
-            "drustvar",
             "simc",
+            "drustvar",
             "simc_generated"
           ],
           "source_notes": [],
@@ -12529,6 +12528,11 @@ window.WOW_PVP_DATA = {
     },
     {
       "source": "wowhead",
+      "spell_id": 114923,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=114923'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "source": "wowhead",
       "spell_id": 121039,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=121039'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
@@ -13509,7 +13513,7 @@ window.WOW_PVP_DATA = {
   },
   "spellbook_inventory": {
     "build": "12.1.7.71319",
-    "source_ref": "b277614611f5dae2fdbe6ade47d86318267a6daf",
+    "source_ref": "4671ac683ddf6a09a7f9a09026af518fa826391c",
     "baseline_spell_ids": [
       66,
       120,
@@ -16247,7 +16251,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "mage-arcane",
-  "generated_at": "2026-12-05T21:03:28.271653+00:00",
+  "generated_at": "2026-12-06T08:18:49.564288+00:00",
   "validation": {
     "abilities": 7,
     "abilities_with_pvp_mechanics": 7,
@@ -16262,7 +16266,7 @@ window.WOW_PVP_DATA = {
     ],
     "verification_status": "VERIFIED",
     "fetch_error_count": 0,
-    "source_warning_count": 147,
+    "source_warning_count": 148,
     "unresolved_count": 0,
     "review_required_count": 0,
     "fetch_error_examples": [],
@@ -16298,8 +16302,8 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "b68cca9593c13ae2c2b13ceafa3050777464e516545fc9efc84ed2b389d7fcd1",
-    "captured_at": "2026-12-05T20:50:49.376312+00:00",
+    "snapshot_hash": "30c77221781b237545b5cb4f98af6293d09b97a6ce30d4c28e9a5291b16d5067",
+    "captured_at": "2026-12-06T08:05:29.899180+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
