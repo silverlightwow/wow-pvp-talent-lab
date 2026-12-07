@@ -5153,7 +5153,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 328725,
           "source_spell_id": 115804,
           "effect_index": 1,
-          "effect_text": "Apply Aura (6) | Modify Healing Received% (118)",
+          "effect_text": "Apply Aura: Mod Healing Taken - % (Arcane, Fire, Frost, Holy, Nature, Physical, Shadow)",
           "base_value": -50.0,
           "spell_pvp_multiplier": 0.5,
           "amount_kind": null,
@@ -5172,11 +5172,12 @@ window.WOW_PVP_DATA = {
           ],
           "aura_rules": [],
           "sources": [
+            "wowhead",
             "simc",
             "simc_generated"
           ],
           "source_notes": [],
-          "confidence": "medium"
+          "confidence": "high"
         }
       ],
       "render_effect_count": 1,
@@ -14675,16 +14676,6 @@ window.WOW_PVP_DATA = {
     },
     {
       "source": "wowhead",
-      "spell_id": 115804,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115804'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 131347,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=131347'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
       "spell_id": 162243,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=162243'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
@@ -15896,7 +15887,7 @@ window.WOW_PVP_DATA = {
   },
   "spellbook_inventory": {
     "build": "12.1.7.71319",
-    "source_ref": "98b7c5e0d0598af4299c36b9dca1d89b25095914",
+    "source_ref": "b89849b9d6e8607f2e46528d11315661ddec1890",
     "baseline_spell_ids": [
       131347,
       162243,
@@ -19029,7 +19020,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "demon-hunter-havoc",
-  "generated_at": "2026-12-06T21:04:25.094780+00:00",
+  "generated_at": "2026-12-07T09:03:28.677316+00:00",
   "validation": {
     "abilities": 12,
     "abilities_with_pvp_mechanics": 12,
@@ -19044,7 +19035,7 @@ window.WOW_PVP_DATA = {
     ],
     "verification_status": "VERIFIED",
     "fetch_error_count": 0,
-    "source_warning_count": 201,
+    "source_warning_count": 199,
     "unresolved_count": 0,
     "review_required_count": 0,
     "fetch_error_examples": [],
@@ -19080,8 +19071,8 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "051f8f195d7e2e1d9825213d0a529538e170bb293053c544a374eb62cd22969c",
-    "captured_at": "2026-12-06T20:53:11.992783+00:00",
+    "snapshot_hash": "9bfef9ab080390cf0bc3d33a0e631f81a82b25b7ea659880cd038064faeac5bc",
+    "captured_at": "2026-12-07T08:52:43.134909+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,

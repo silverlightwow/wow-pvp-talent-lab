@@ -13764,7 +13764,7 @@ window.WOW_PVP_DATA = {
   },
   "spellbook_inventory": {
     "build": "12.1.7.71319",
-    "source_ref": "98b7c5e0d0598af4299c36b9dca1d89b25095914",
+    "source_ref": "b89849b9d6e8607f2e46528d11315661ddec1890",
     "baseline_spell_ids": [
       3714,
       43265,
@@ -16965,7 +16965,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "death-knight-unholy",
-  "generated_at": "2026-12-06T21:03:57.152523+00:00",
+  "generated_at": "2026-12-07T09:02:59.860125+00:00",
   "validation": {
     "abilities": 6,
     "abilities_with_pvp_mechanics": 6,
@@ -17016,8 +17016,8 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "051f8f195d7e2e1d9825213d0a529538e170bb293053c544a374eb62cd22969c",
-    "captured_at": "2026-12-06T20:53:11.992783+00:00",
+    "snapshot_hash": "9bfef9ab080390cf0bc3d33a0e631f81a82b25b7ea659880cd038064faeac5bc",
+    "captured_at": "2026-12-07T08:52:43.134909+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
