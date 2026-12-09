@@ -236,7 +236,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 51505,
           "source_spell_id": 285452,
           "effect_index": 1,
-          "effect_text": "School Damage (Fire) (SP mod: 1.81)",
+          "effect_text": "School Damage (2): fire (SP mod: 1.81)",
           "base_value": null,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": "direct",
@@ -274,11 +274,12 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "wowhead",
+            "simc",
+            "drustvar",
             "simc_generated"
           ],
           "source_notes": [],
-          "confidence": "medium"
+          "confidence": "high"
         }
       ],
       "render_effect_count": 1,
@@ -4344,7 +4345,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 117014,
           "source_spell_id": 117014,
           "effect_index": 1,
-          "effect_text": "School Damage (2): elemental (SP mod: 2.0125)",
+          "effect_text": "School Damage (Fire, Nature, Frost) (SP mod: 2.0125)",
           "base_value": null,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": "direct",
@@ -4377,11 +4378,10 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "simc",
-            "drustvar"
+            "wowhead"
           ],
           "source_notes": [],
-          "confidence": "high"
+          "confidence": "medium"
         }
       ],
       "render_effect_count": 1,
@@ -5243,7 +5243,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 191634,
           "source_spell_id": 191634,
           "effect_index": 2,
-          "effect_text": "Apply Aura: Modifies Damage/Healing Done",
+          "effect_text": "Apply Aura (6) | Add Percent Modifier (108): Spell Direct Amount (0) | Attributes: Suppress Points Stacking (6)",
           "base_value": 150.0,
           "spell_pvp_multiplier": 0.35,
           "amount_kind": null,
@@ -5255,9 +5255,9 @@ window.WOW_PVP_DATA = {
           "dependency_relations": [],
           "aura_rules": [],
           "sources": [
-            "wowhead",
+            "simc",
             "drustvar",
-            "simc"
+            "simc_generated"
           ],
           "source_notes": [],
           "confidence": "high"
@@ -5796,8 +5796,8 @@ window.WOW_PVP_DATA = {
           "dependency_kind": null,
           "talent_spell_id": 378266,
           "source_spell_id": 378266,
-          "effect_index": 2,
-          "effect_text": "Apply Aura: Modifies Cooldown (11)",
+          "effect_index": 3,
+          "effect_text": "Apply Aura (6) | Apply Flat Modifier w/ Label (219): Spell Cooldown (11)",
           "base_value": -1500.0,
           "spell_pvp_multiplier": 2.0,
           "amount_kind": null,
@@ -5809,21 +5809,11 @@ window.WOW_PVP_DATA = {
           "dependency_relations": [],
           "aura_rules": [],
           "sources": [
-            "wowhead",
+            "simc",
             "drustvar",
-            "simc"
+            "simc_generated"
           ],
-          "source_notes": [
-            {
-              "reason": "TIME_UNIT_NORMALIZED",
-              "from_unit": "seconds",
-              "to_unit": "milliseconds",
-              "source_value": -1.5,
-              "exact_value": -1500.0,
-              "build": "12.1.7.71319",
-              "effect_index": 2
-            }
-          ],
+          "source_notes": [],
           "confidence": "high"
         },
         {
@@ -5841,8 +5831,8 @@ window.WOW_PVP_DATA = {
           "dependency_kind": null,
           "talent_spell_id": 378266,
           "source_spell_id": 378266,
-          "effect_index": 3,
-          "effect_text": "Apply Aura: Add Modifier - Flat (Label): Modifies Cooldown (11)",
+          "effect_index": 2,
+          "effect_text": "Apply Aura (6) | Add Flat Modifier (107): Spell Cooldown (11)",
           "base_value": -1500.0,
           "spell_pvp_multiplier": 2.0,
           "amount_kind": null,
@@ -5854,9 +5844,9 @@ window.WOW_PVP_DATA = {
           "dependency_relations": [],
           "aura_rules": [],
           "sources": [
-            "wowhead",
+            "simc",
             "drustvar",
-            "simc"
+            "simc_generated"
           ],
           "source_notes": [],
           "confidence": "high"
@@ -6726,7 +6716,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 170374,
           "source_spell_id": 170379,
           "effect_index": 1,
-          "effect_text": "School Damage (Nature) (SP mod: 0.42471)",
+          "effect_text": "School Damage (2): nature (SP mod: 0.42471)",
           "base_value": null,
           "spell_pvp_multiplier": 0.74,
           "amount_kind": "direct",
@@ -6754,9 +6744,8 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "wowhead",
-            "drustvar",
             "simc",
+            "drustvar",
             "simc_generated"
           ],
           "source_notes": [],
@@ -7382,9 +7371,9 @@ window.WOW_PVP_DATA = {
             2
           ],
           "status": "NOT_VISIBLE_IN_TOOLTIP",
-          "kind": "frequency_more_often",
-          "old": 33.33333333333333,
-          "new": 14.942528735632177,
+          "kind": "percent_value",
+          "old": 25.0,
+          "new": 13.0,
           "full_tooltip_match_count": 0
         }
       ],
@@ -7406,7 +7395,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 378255,
           "source_spell_id": 188592,
           "effect_index": 2,
-          "effect_text": "Apply Aura: Modifies Time Between Ticks (19)",
+          "effect_text": "Apply Aura (6) | Add Percent Modifier (108): Spell Tick Time (19)",
           "base_value": -25.0,
           "spell_pvp_multiplier": 0.52,
           "amount_kind": null,
@@ -7423,9 +7412,8 @@ window.WOW_PVP_DATA = {
           ],
           "aura_rules": [],
           "sources": [
-            "wowhead",
-            "drustvar",
             "simc",
+            "drustvar",
             "simc_generated"
           ],
           "source_notes": [],
@@ -11455,7 +11443,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 188196,
           "source_spell_id": 188196,
           "effect_index": 1,
-          "effect_text": "School Damage (Nature) (SP mod: 1.7)",
+          "effect_text": "School Damage (2): nature (SP mod: 1.7)",
           "base_value": null,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": "direct",
@@ -11488,7 +11476,8 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "wowhead",
+            "simc",
+            "drustvar",
             "simc_generated",
             "blizzard_hotfix"
           ],
@@ -11573,7 +11562,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 192106,
           "source_spell_id": 192109,
           "effect_index": 1,
-          "effect_text": "School Damage (Nature) (SP mod: 0.2175)",
+          "effect_text": "School Damage (2): nature | Attributes: Suppress Points Stacking (6) (SP mod: 0.2175)",
           "base_value": null,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": "direct",
@@ -11601,11 +11590,12 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "wowhead",
+            "simc",
+            "drustvar",
             "simc_generated"
           ],
           "source_notes": [],
-          "confidence": "medium"
+          "confidence": "high"
         }
       ],
       "render_effect_count": 1,
@@ -11700,7 +11690,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 470411,
           "source_spell_id": 188389,
           "effect_index": 1,
-          "effect_text": "School Damage (Fire, Nature) (SP mod: 0.22425)",
+          "effect_text": "School Damage (2): firestorm (SP mod: 0.22425)",
           "base_value": null,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": "direct",
@@ -11728,11 +11718,12 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "wowhead",
+            "simc",
+            "drustvar",
             "simc_generated"
           ],
           "source_notes": [],
-          "confidence": "medium"
+          "confidence": "high"
         },
         {
           "display_formulas": [],
@@ -11750,7 +11741,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 470411,
           "source_spell_id": 188389,
           "effect_index": 2,
-          "effect_text": "Apply Aura: Periodic Damage",
+          "effect_text": "Apply Aura (6) | Periodic Damage (3): firestorm every 2 seconds (SP mod: 0.1334)",
           "base_value": null,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": "periodic",
@@ -11778,11 +11769,12 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "wowhead",
+            "simc",
+            "drustvar",
             "simc_generated"
           ],
           "source_notes": [],
-          "confidence": "medium"
+          "confidence": "high"
         }
       ],
       "render_effect_count": 2,
@@ -12081,11 +12073,6 @@ window.WOW_PVP_DATA = {
     },
     {
       "source": "wowhead",
-      "spell_id": 117014,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=117014'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
       "spell_id": 170374,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=170374'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
@@ -12093,6 +12080,11 @@ window.WOW_PVP_DATA = {
       "source": "wowhead",
       "spell_id": 188443,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=188443'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "source": "wowhead",
+      "spell_id": 191634,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=191634'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -12106,6 +12098,11 @@ window.WOW_PVP_DATA = {
     },
     {
       "source": "wowhead",
+      "spell_id": 192058,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=192058'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "source": "wowhead",
       "spell_id": 192063,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=192063'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
@@ -12116,13 +12113,33 @@ window.WOW_PVP_DATA = {
     },
     {
       "source": "wowhead",
+      "spell_id": 192088,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=192088'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "source": "wowhead",
       "spell_id": 196840,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=196840'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
+      "spell_id": 198103,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=198103'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "source": "wowhead",
+      "spell_id": 204268,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=204268'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "source": "wowhead",
       "spell_id": 210689,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=210689'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "source": "wowhead",
+      "spell_id": 260878,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=260878'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -12166,6 +12183,11 @@ window.WOW_PVP_DATA = {
     },
     {
       "source": "wowhead",
+      "spell_id": 378081,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=378081'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "source": "wowhead",
       "spell_id": 378193,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=378193'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
@@ -12178,6 +12200,11 @@ window.WOW_PVP_DATA = {
       "source": "wowhead",
       "spell_id": 378255,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=378255'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "source": "wowhead",
+      "spell_id": 378266,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=378266'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -12656,8 +12683,48 @@ window.WOW_PVP_DATA = {
     },
     {
       "source": "wowhead",
+      "spell_id": 170379,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=170379'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "source": "wowhead",
+      "spell_id": 187828,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=187828'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "source": "wowhead",
+      "spell_id": 188196,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=188196'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "source": "wowhead",
+      "spell_id": 188389,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=188389'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "source": "wowhead",
+      "spell_id": 188592,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=188592'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "source": "wowhead",
       "spell_id": 192106,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=192106'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "source": "wowhead",
+      "spell_id": 192109,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=192109'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "source": "wowhead",
+      "spell_id": 285452,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=285452'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "source": "wowhead",
+      "spell_id": 318044,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=318044'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -12668,6 +12735,11 @@ window.WOW_PVP_DATA = {
       "source": "wowhead",
       "spell_id": 378080,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=378080'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "source": "wowhead",
+      "spell_id": 378776,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=378776'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -13569,7 +13641,7 @@ window.WOW_PVP_DATA = {
   },
   "spellbook_inventory": {
     "build": "12.1.7.71319",
-    "source_ref": "26b2ab9edd8770d764775ab9092ee164c9c28371",
+    "source_ref": "99d9e8f40f0a0baa8fe3494bd2661fdad32a07cb",
     "baseline_spell_ids": [
       2484,
       2645,
@@ -16416,7 +16488,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "shaman-elemental",
-  "generated_at": "2026-12-08T19:31:11.016279+00:00",
+  "generated_at": "2026-12-09T12:11:50.077889+00:00",
   "validation": {
     "abilities": 6,
     "abilities_with_pvp_mechanics": 6,
@@ -16431,7 +16503,7 @@ window.WOW_PVP_DATA = {
     ],
     "verification_status": "VERIFIED",
     "fetch_error_count": 0,
-    "source_warning_count": 128,
+    "source_warning_count": 144,
     "unresolved_count": 0,
     "review_required_count": 0,
     "fetch_error_examples": [],
@@ -16440,11 +16512,6 @@ window.WOW_PVP_DATA = {
         "source": "wowhead",
         "spell_id": 117013,
         "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=117013'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-      },
-      {
-        "source": "wowhead",
-        "spell_id": 117014,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=117014'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       },
       {
         "source": "wowhead",
@@ -16458,6 +16525,11 @@ window.WOW_PVP_DATA = {
       },
       {
         "source": "wowhead",
+        "spell_id": 191634,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=191634'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      },
+      {
+        "source": "wowhead",
         "spell_id": 191717,
         "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=191717'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       }
@@ -16467,8 +16539,8 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "a5ee0cb249a053d903f9a61ef1fc409a23b8142cbefa8a8a0f52702abea60937",
-    "captured_at": "2026-12-08T18:59:35.323151+00:00",
+    "snapshot_hash": "02e29f5b3e48832effaa0c57be840a93648a25524409f5120ecc2e55de421c70",
+    "captured_at": "2026-12-09T11:55:38.633518+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
@@ -18206,27 +18278,6 @@ window.WOW_PVP_DATA = {
       {
         "key": [
           "talents",
-          127924,
-          117014,
-          117014,
-          1
-        ],
-        "amount_kind": "direct",
-        "values": {
-          "base_value": 0,
-          "spell_pvp_multiplier": 1.0,
-          "aura_factor": 0.6335999999999999,
-          "final_pvp_multiplier": 0.6335999999999999,
-          "final_pvp_value": null,
-          "simc_sp_coefficient": 2.0125,
-          "simc_ap_coefficient": null,
-          "scaled_base_value": null,
-          "scaled_final_pvp_value": null
-        }
-      },
-      {
-        "key": [
-          "talents",
           127925,
           61882,
           77478,
@@ -18330,6 +18381,6 @@ window.WOW_PVP_DATA = {
         }
       }
     ],
-    "independent_hash": "040db4b847e5bcdad4ecd8d5262d42f12d982e19b44d62d010b627321cbe6d43"
+    "independent_hash": "bc42cf49c44bdf2d140c4a4dd341ef594ebca016d6b068c1bcfa14fa843489b4"
   }
 };
