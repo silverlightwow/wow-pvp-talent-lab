@@ -18,8 +18,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -170,8 +170,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -232,8 +232,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -294,8 +294,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -355,8 +355,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -416,8 +416,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -497,8 +497,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -668,8 +668,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -729,8 +729,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -811,8 +811,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -875,8 +875,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -938,8 +938,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -1000,8 +1000,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -1064,8 +1064,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -1191,8 +1191,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -1274,7 +1274,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 157980,
           "source_spell_id": 157980,
           "effect_index": 2,
-          "effect_text": "School Damage (2): arcane (SP mod: 0.345)",
+          "effect_text": "School Damage (Arcane) (SP mod: 0.345)",
           "base_value": null,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": "direct",
@@ -1297,11 +1297,10 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "simc",
-            "drustvar"
+            "wowhead"
           ],
           "source_notes": [],
-          "confidence": "high"
+          "confidence": "medium"
         }
       ],
       "render_effect_count": 1,
@@ -1319,8 +1318,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -1383,8 +1382,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -1542,8 +1541,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -1669,7 +1668,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 1270827,
           "source_spell_id": 217694,
           "effect_index": 1,
-          "effect_text": "Apply Aura (6) | Periodic Damage (3): fire every 1 seconds",
+          "effect_text": "Apply Aura: Periodic Damage",
           "base_value": 0.0,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": "periodic",
@@ -1701,12 +1700,11 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "simc",
-            "drustvar",
+            "wowhead",
             "simc_generated"
           ],
           "source_notes": [],
-          "confidence": "high"
+          "confidence": "medium"
         }
       ],
       "render_effect_count": 1,
@@ -1724,8 +1722,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -1839,8 +1837,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -1960,8 +1958,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -2021,8 +2019,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -2086,8 +2084,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -2147,8 +2145,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -2211,8 +2209,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -2273,8 +2271,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -2335,8 +2333,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -2396,8 +2394,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -2461,8 +2459,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -2522,8 +2520,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -2587,8 +2585,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -2746,8 +2744,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -2807,8 +2805,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -2872,8 +2870,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -2933,8 +2931,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -3092,8 +3090,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -3153,8 +3151,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -3218,8 +3216,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -3279,8 +3277,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -3402,8 +3400,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -3485,7 +3483,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 157997,
           "source_spell_id": 157997,
           "effect_index": 1,
-          "effect_text": "School Damage (2): frost (SP mod: 1.38)",
+          "effect_text": "School Damage (Frost) (SP mod: 1.38)",
           "base_value": null,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": "direct",
@@ -3508,11 +3506,10 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "simc",
-            "drustvar"
+            "wowhead"
           ],
           "source_notes": [],
-          "confidence": "high"
+          "confidence": "medium"
         }
       ],
       "render_effect_count": 1,
@@ -3530,8 +3527,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -3594,8 +3591,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -3678,7 +3675,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 113724,
           "source_spell_id": 321329,
           "effect_index": 1,
-          "effect_text": "Apply Aura (6) | Decrease Movement Speed% (33)",
+          "effect_text": "Apply Aura: Decrease Run Speed %",
           "base_value": -65.0,
           "spell_pvp_multiplier": 0.769231,
           "amount_kind": null,
@@ -3695,8 +3692,9 @@ window.WOW_PVP_DATA = {
           ],
           "aura_rules": [],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -3718,8 +3716,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -3779,8 +3777,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -3843,8 +3841,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -3904,8 +3902,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -4022,8 +4020,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -4083,8 +4081,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -4144,8 +4142,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -4205,8 +4203,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -4266,8 +4264,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -4358,7 +4356,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 30455,
           "source_spell_id": 228598,
           "effect_index": 1,
-          "effect_text": "School Damage (2): frost | Attributes: Area Effects Use Target Radius (17) (SP mod: 1.8375)",
+          "effect_text": "School Damage (Frost) (SP mod: 1.8375)",
           "base_value": null,
           "spell_pvp_multiplier": 1.25,
           "amount_kind": "direct",
@@ -4386,8 +4384,9 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -4515,8 +4514,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -4576,8 +4575,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -4637,8 +4636,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -4861,8 +4860,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -5047,8 +5046,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -5151,7 +5150,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 1246832,
           "source_spell_id": 228600,
           "effect_index": 1,
-          "effect_text": "School Damage (2): frost (SP mod: 13)",
+          "effect_text": "School Damage (Frost) (SP mod: 13)",
           "base_value": null,
           "spell_pvp_multiplier": 0.835,
           "amount_kind": "direct",
@@ -5181,8 +5180,9 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -5314,8 +5314,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -5408,7 +5408,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 44614,
           "source_spell_id": 228354,
           "effect_index": 1,
-          "effect_text": "School Damage (2): frost (SP mod: 1.2852)",
+          "effect_text": "School Damage (Frost) (SP mod: 1.2852)",
           "base_value": null,
           "spell_pvp_multiplier": 1.75,
           "amount_kind": "direct",
@@ -5436,8 +5436,9 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -5565,8 +5566,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -5627,8 +5628,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -5689,8 +5690,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -5825,8 +5826,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -5929,7 +5930,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 190447,
           "source_spell_id": 190446,
           "effect_index": 2,
-          "effect_text": "Apply Aura (6) | Add Percent Modifier (108): Spell Direct Amount (0)",
+          "effect_text": "Apply Aura: Modifies Damage/Healing Done",
           "base_value": 50.0,
           "spell_pvp_multiplier": 0.5,
           "amount_kind": null,
@@ -5946,8 +5947,9 @@ window.WOW_PVP_DATA = {
           ],
           "aura_rules": [],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -5969,7 +5971,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 190447,
           "source_spell_id": 228354,
           "effect_index": 1,
-          "effect_text": "School Damage (2): frost (SP mod: 1.2852)",
+          "effect_text": "School Damage (Frost) (SP mod: 1.2852)",
           "base_value": null,
           "spell_pvp_multiplier": 1.75,
           "amount_kind": "direct",
@@ -6001,8 +6003,9 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -6138,8 +6141,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -6222,7 +6225,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 378919,
           "source_spell_id": 378919,
           "effect_index": 1,
-          "effect_text": "Apply Aura (6) | Add Percent Modifier (108): Spell Critical Bonus Multiplier (15)",
+          "effect_text": "Apply Aura: Modifies Critical Strike Damage (15)",
           "base_value": 20.0,
           "spell_pvp_multiplier": 0.5,
           "amount_kind": null,
@@ -6234,9 +6237,9 @@ window.WOW_PVP_DATA = {
           "dependency_relations": [],
           "aura_rules": [],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
-            "simc_generated"
+            "simc"
           ],
           "source_notes": [],
           "confidence": "high"
@@ -6257,8 +6260,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -6388,8 +6391,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -6450,8 +6453,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -6621,8 +6624,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -6682,8 +6685,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -6802,8 +6805,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -6866,7 +6869,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 379993,
           "source_spell_id": 228598,
           "effect_index": 1,
-          "effect_text": "School Damage (2): frost | Attributes: Area Effects Use Target Radius (17) (SP mod: 1.8375)",
+          "effect_text": "School Damage (Frost) (SP mod: 1.8375)",
           "base_value": null,
           "spell_pvp_multiplier": 1.25,
           "amount_kind": "direct",
@@ -6898,8 +6901,9 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -7035,8 +7039,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -7097,8 +7101,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -7159,8 +7163,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -7279,8 +7283,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -7341,8 +7345,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -7402,8 +7406,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -7465,8 +7469,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -7528,8 +7532,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -7591,8 +7595,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -7654,8 +7658,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -7717,8 +7721,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -7800,8 +7804,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -7864,8 +7868,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -7947,8 +7951,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -8008,8 +8012,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -8069,8 +8073,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -8204,8 +8208,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -8265,8 +8269,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -8327,8 +8331,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -8389,8 +8393,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -8450,8 +8454,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -8511,8 +8515,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -8572,8 +8576,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -8750,8 +8754,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -8811,8 +8815,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -8903,7 +8907,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 1247777,
           "source_spell_id": 153596,
           "effect_index": 1,
-          "effect_text": "School Damage (2): frost (SP mod: 1.29)",
+          "effect_text": "School Damage (Frost) (SP mod: 1.29)",
           "base_value": null,
           "spell_pvp_multiplier": 0.93,
           "amount_kind": "direct",
@@ -8931,8 +8935,9 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -9060,8 +9065,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -9190,8 +9195,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -9267,8 +9272,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -9324,8 +9329,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -9626,8 +9631,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -9761,8 +9766,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -9916,8 +9921,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -9977,8 +9982,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -10258,8 +10263,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -10319,8 +10324,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -10381,8 +10386,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -10533,8 +10538,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -10594,8 +10599,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -10655,8 +10660,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -10716,8 +10721,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -10778,8 +10783,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -10839,8 +10844,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -10900,8 +10905,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -10961,8 +10966,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -11022,8 +11027,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -11083,8 +11088,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -11144,8 +11149,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -11262,8 +11267,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -11323,8 +11328,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -11438,8 +11443,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -11556,8 +11561,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -11617,8 +11622,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -11678,8 +11683,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -11739,8 +11744,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -11800,8 +11805,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -11861,8 +11866,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -11922,8 +11927,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -11983,8 +11988,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -12044,8 +12049,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -12105,8 +12110,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -12166,8 +12171,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -12571,7 +12576,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 431095,
           "source_spell_id": 153596,
           "effect_index": 1,
-          "effect_text": "School Damage (2): frost (SP mod: 1.29)",
+          "effect_text": "School Damage (Frost) (SP mod: 1.29)",
           "base_value": null,
           "spell_pvp_multiplier": 0.93,
           "amount_kind": "direct",
@@ -12603,8 +12608,9 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -12626,7 +12632,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 431095,
           "source_spell_id": 155158,
           "effect_index": 1,
-          "effect_text": "Apply Aura (6) | Periodic Damage (3): fire every 0.5 seconds (SP mod: 1.04)",
+          "effect_text": "Apply Aura: Periodic Damage",
           "base_value": null,
           "spell_pvp_multiplier": 0.65,
           "amount_kind": "periodic",
@@ -12658,8 +12664,9 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -12736,8 +12743,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Mage",
         "class_id": 8,
         "spec_name": "Frost",
@@ -14207,16 +14214,6 @@ window.WOW_PVP_DATA = {
   "source_warnings": [
     {
       "source": "wowhead",
-      "spell_id": 157980,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=157980'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 157997,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=157997'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
       "spell_id": 190356,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=190356'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
@@ -14232,43 +14229,8 @@ window.WOW_PVP_DATA = {
     },
     {
       "source": "wowhead",
-      "spell_id": 205024,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=205024'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 205030,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=205030'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
       "spell_id": 205036,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=205036'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 210476,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=210476'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 212653,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=212653'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 235219,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=235219'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 270233,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=270233'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 342245,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=342245'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -14282,18 +14244,8 @@ window.WOW_PVP_DATA = {
     },
     {
       "source": "wowhead",
-      "spell_id": 378406,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=378406'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
       "spell_id": 378448,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=378448'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 378919,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=378919'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -14787,73 +14739,13 @@ window.WOW_PVP_DATA = {
     },
     {
       "source": "wowhead",
-      "spell_id": 121039,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=121039'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 137018,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=137018'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 153596,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=153596'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 155158,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=155158'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 190336,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=190336'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 190446,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=190446'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 217694,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=217694'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 228354,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=228354'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
       "spell_id": 228597,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=228597'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
-      "spell_id": 228598,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=228598'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 228600,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=228600'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
       "spell_id": 319836,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=319836'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 321329,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=321329'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 343127,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=343127'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -15822,7 +15714,7 @@ window.WOW_PVP_DATA = {
   },
   "spellbook_inventory": {
     "build": "12.1.7.71319",
-    "source_ref": "99d9e8f40f0a0baa8fe3494bd2661fdad32a07cb",
+    "source_ref": "f4d8f8ceb422b6b82513fa0896cd38c9800a655f",
     "baseline_spell_ids": [
       66,
       116,
@@ -18542,7 +18434,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "mage-frost",
-  "generated_at": "2026-12-09T12:09:07.635799+00:00",
+  "generated_at": "2026-12-10T04:01:43.534626+00:00",
   "validation": {
     "abilities": 9,
     "abilities_with_pvp_mechanics": 9,
@@ -18557,21 +18449,11 @@ window.WOW_PVP_DATA = {
     ],
     "verification_status": "VERIFIED",
     "fetch_error_count": 0,
-    "source_warning_count": 152,
+    "source_warning_count": 129,
     "unresolved_count": 0,
     "review_required_count": 0,
     "fetch_error_examples": [],
     "source_warning_examples": [
-      {
-        "source": "wowhead",
-        "spell_id": 157980,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=157980'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-      },
-      {
-        "source": "wowhead",
-        "spell_id": 157997,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=157997'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-      },
       {
         "source": "wowhead",
         "spell_id": 190356,
@@ -18586,6 +18468,16 @@ window.WOW_PVP_DATA = {
         "source": "wowhead",
         "spell_id": 205021,
         "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=205021'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      },
+      {
+        "source": "wowhead",
+        "spell_id": 205036,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=205036'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      },
+      {
+        "source": "wowhead",
+        "spell_id": 342249,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=342249'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       }
     ],
     "unresolved_examples": [],
@@ -18593,12 +18485,12 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "02e29f5b3e48832effaa0c57be840a93648a25524409f5120ecc2e55de421c70",
-    "captured_at": "2026-12-09T11:55:38.633518+00:00",
+    "snapshot_hash": "62df96f590b3d591964e1fb9255f6b3c7f65a9b2438f90246d608c01925ba794",
+    "captured_at": "2026-12-10T03:33:08.189759+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
-    "evidence_hash": "c91fdd86bbedf3dd2f75867df759aee79d6f0c9cb93f11ec9426f6fa3ba6fd7d"
+    "evidence_hash": "aa1914a5677b98b720225ba06fca296f7405e2598ce1230c3aef526a5df94b56"
   },
   "coverage": {
     "schema": 1,
@@ -21193,27 +21085,6 @@ window.WOW_PVP_DATA = {
       {
         "key": [
           "talents",
-          125818,
-          157980,
-          157980,
-          2
-        ],
-        "amount_kind": "direct",
-        "values": {
-          "base_value": 0,
-          "spell_pvp_multiplier": 1.0,
-          "aura_factor": 1.03,
-          "final_pvp_multiplier": 1.03,
-          "final_pvp_value": null,
-          "simc_sp_coefficient": 0.345,
-          "simc_ap_coefficient": null,
-          "scaled_base_value": null,
-          "scaled_final_pvp_value": null
-        }
-      },
-      {
-        "key": [
-          "talents",
           134192,
           1244025,
           1244025,
@@ -21248,27 +21119,6 @@ window.WOW_PVP_DATA = {
           "final_pvp_multiplier": 0.5,
           "final_pvp_value": -1000.0,
           "simc_sp_coefficient": null,
-          "simc_ap_coefficient": null,
-          "scaled_base_value": null,
-          "scaled_final_pvp_value": null
-        }
-      },
-      {
-        "key": [
-          "talents",
-          134199,
-          157997,
-          157997,
-          1
-        ],
-        "amount_kind": "direct",
-        "values": {
-          "base_value": 0,
-          "spell_pvp_multiplier": 1.0,
-          "aura_factor": 1.03,
-          "final_pvp_multiplier": 1.03,
-          "final_pvp_value": null,
-          "simc_sp_coefficient": 1.38,
           "simc_ap_coefficient": null,
           "scaled_base_value": null,
           "scaled_final_pvp_value": null
@@ -22283,6 +22133,6 @@ window.WOW_PVP_DATA = {
         }
       }
     ],
-    "independent_hash": "89f6c463b6a2d2ec86b4148443a46b135ad3ba1b81c035088d98e60a5b1b4b29"
+    "independent_hash": "ea3387d3cd7633665d804a83f3daec2f0631efe81ec05ade3c88d794aef6c477"
   }
 };

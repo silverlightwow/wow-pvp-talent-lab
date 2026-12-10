@@ -18,8 +18,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -147,7 +147,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 1822,
           "source_spell_id": 155722,
           "effect_index": 1,
-          "effect_text": "Apply Aura (6) | Periodic Damage (3): physical every 3 seconds (AP mod: 0.294)",
+          "effect_text": "Apply Aura: Periodic Damage",
           "base_value": null,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": "periodic",
@@ -185,12 +185,11 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "simc",
-            "drustvar",
+            "wowhead",
             "simc_generated"
           ],
           "source_notes": [],
-          "confidence": "high"
+          "confidence": "medium"
         }
       ],
       "render_effect_count": 1,
@@ -208,8 +207,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -316,8 +315,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -434,8 +433,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -494,8 +493,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -553,8 +552,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -616,8 +615,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -680,8 +679,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -741,8 +740,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -800,8 +799,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -1016,8 +1015,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -1081,8 +1080,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -1145,8 +1144,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -1208,7 +1207,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 24858,
           "source_spell_id": 191037,
           "effect_index": 1,
-          "effect_text": "School Damage (2): astral (SP mod: 0.27)",
+          "effect_text": "School Damage (Nature, Arcane) (SP mod: 0.27)",
           "base_value": null,
           "spell_pvp_multiplier": 0.833,
           "amount_kind": "direct",
@@ -1231,8 +1230,9 @@ window.WOW_PVP_DATA = {
           ],
           "aura_rules": [],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -1254,8 +1254,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -1456,8 +1456,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -1540,8 +1540,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -1599,8 +1599,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -1664,8 +1664,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -1725,8 +1725,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -1809,8 +1809,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -1885,46 +1885,6 @@ window.WOW_PVP_DATA = {
           "baseline_modifiers": [],
           "unmodified_base_value": null,
           "coefficient_based": true,
-          "simc_sp_coefficient": 0.184,
-          "simc_ap_coefficient": null,
-          "effect_origin": "DEPENDENCY",
-          "dependency_kind": "REFERENCED",
-          "talent_spell_id": 93402,
-          "source_spell_id": 164815,
-          "effect_index": 2,
-          "effect_text": "Apply Aura (6) | Periodic Damage (3): nature every 2 seconds (SP mod: 0.184)",
-          "base_value": null,
-          "spell_pvp_multiplier": 1.33,
-          "amount_kind": "periodic",
-          "aura_factor": 1.0,
-          "final_pvp_multiplier": 1.33,
-          "final_pvp_value": null,
-          "is_final_pvp_modified": true,
-          "dependency_path": [
-            93402,
-            164815
-          ],
-          "dependency_relations": [
-            "tooltip_value_ref"
-          ],
-          "aura_rules": [],
-          "sources": [
-            "simc",
-            "drustvar",
-            "simc_generated"
-          ],
-          "source_notes": [],
-          "confidence": "high"
-        },
-        {
-          "display_formulas": [],
-          "conditional_display_formulas": [],
-          "scaled_base_value": null,
-          "scaled_final_pvp_value": null,
-          "baseline_effective_factor": null,
-          "baseline_modifiers": [],
-          "unmodified_base_value": null,
-          "coefficient_based": true,
           "simc_sp_coefficient": 0.212,
           "simc_ap_coefficient": null,
           "effect_origin": "DEPENDENCY",
@@ -1932,7 +1892,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 93402,
           "source_spell_id": 164815,
           "effect_index": 1,
-          "effect_text": "School Damage (2): nature (SP mod: 0.212)",
+          "effect_text": "School Damage (Nature) (SP mod: 0.212)",
           "base_value": null,
           "spell_pvp_multiplier": 1.33,
           "amount_kind": "direct",
@@ -1949,8 +1909,50 @@ window.WOW_PVP_DATA = {
           ],
           "aura_rules": [],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
+            "simc_generated"
+          ],
+          "source_notes": [],
+          "confidence": "high"
+        },
+        {
+          "display_formulas": [],
+          "conditional_display_formulas": [],
+          "scaled_base_value": null,
+          "scaled_final_pvp_value": null,
+          "baseline_effective_factor": null,
+          "baseline_modifiers": [],
+          "unmodified_base_value": null,
+          "coefficient_based": true,
+          "simc_sp_coefficient": 0.184,
+          "simc_ap_coefficient": null,
+          "effect_origin": "DEPENDENCY",
+          "dependency_kind": "REFERENCED",
+          "talent_spell_id": 93402,
+          "source_spell_id": 164815,
+          "effect_index": 2,
+          "effect_text": "Apply Aura: Periodic Damage",
+          "base_value": null,
+          "spell_pvp_multiplier": 1.33,
+          "amount_kind": "periodic",
+          "aura_factor": 1.0,
+          "final_pvp_multiplier": 1.33,
+          "final_pvp_value": null,
+          "is_final_pvp_modified": true,
+          "dependency_path": [
+            93402,
+            164815
+          ],
+          "dependency_relations": [
+            "tooltip_value_ref"
+          ],
+          "aura_rules": [],
+          "sources": [
+            "wowhead",
+            "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -1972,8 +1974,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -2031,8 +2033,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -2095,8 +2097,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -2154,8 +2156,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -2219,8 +2221,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -2280,8 +2282,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -2344,8 +2346,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -2408,8 +2410,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -2470,8 +2472,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -2532,8 +2534,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -2596,8 +2598,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -2656,8 +2658,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -2717,8 +2719,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -2779,8 +2781,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -2858,8 +2860,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -2921,8 +2923,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -2981,8 +2983,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -3106,8 +3108,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -3167,8 +3169,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -3228,8 +3230,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -3292,8 +3294,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -3351,8 +3353,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -3410,8 +3412,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -3492,8 +3494,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -3551,8 +3553,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -3610,8 +3612,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -3669,8 +3671,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -3733,8 +3735,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -3792,8 +3794,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -3851,8 +3853,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -3910,8 +3912,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -3971,8 +3973,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -4032,8 +4034,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -4093,8 +4095,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -4154,8 +4156,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -4213,8 +4215,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -4291,8 +4293,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -4350,8 +4352,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -4412,8 +4414,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -4518,8 +4520,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -4579,8 +4581,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -4642,8 +4644,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -4701,8 +4703,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -4862,7 +4864,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 285381,
           "source_spell_id": 285381,
           "effect_index": 1,
-          "effect_text": "School Damage (2): physical (AP mod: 0.155)",
+          "effect_text": "School Damage (Physical) (AP mod: 0.155 )",
           "base_value": null,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": "direct",
@@ -4885,11 +4887,10 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "simc",
-            "drustvar"
+            "wowhead"
           ],
           "source_notes": [],
-          "confidence": "high"
+          "confidence": "medium"
         }
       ],
       "render_effect_count": 1,
@@ -4907,8 +4908,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -5041,8 +5042,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -5105,8 +5106,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -5166,8 +5167,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -5271,7 +5272,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 202031,
           "source_spell_id": 202031,
           "effect_index": 1,
-          "effect_text": "Apply Aura (6) | Add Percent Modifier (108): Spell Direct Amount (0)",
+          "effect_text": "Apply Aura: Modifies Damage/Healing Done",
           "base_value": 15.0,
           "spell_pvp_multiplier": 0.67,
           "amount_kind": null,
@@ -5283,9 +5284,9 @@ window.WOW_PVP_DATA = {
           "dependency_relations": [],
           "aura_rules": [],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
-            "simc_generated"
+            "simc"
           ],
           "source_notes": [],
           "confidence": "high"
@@ -5306,7 +5307,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 202031,
           "source_spell_id": 202031,
           "effect_index": 2,
-          "effect_text": "Apply Aura (6) | Dummy (4)",
+          "effect_text": "Apply Aura: Dummy",
           "base_value": 6.0,
           "spell_pvp_multiplier": 0.6,
           "amount_kind": null,
@@ -5318,9 +5319,9 @@ window.WOW_PVP_DATA = {
           "dependency_relations": [],
           "aura_rules": [],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
-            "simc_generated"
+            "simc"
           ],
           "source_notes": [],
           "confidence": "high"
@@ -5341,8 +5342,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -5419,8 +5420,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -5534,7 +5535,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 390772,
           "source_spell_id": 155722,
           "effect_index": 1,
-          "effect_text": "Apply Aura (6) | Periodic Damage (3): physical every 3 seconds (AP mod: 0.294)",
+          "effect_text": "Apply Aura: Periodic Damage",
           "base_value": null,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": "periodic",
@@ -5574,12 +5575,11 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "simc",
-            "drustvar",
+            "wowhead",
             "simc_generated"
           ],
           "source_notes": [],
-          "confidence": "high"
+          "confidence": "medium"
         }
       ],
       "render_effect_count": 0,
@@ -5597,8 +5597,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -5771,8 +5771,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -5910,8 +5910,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -5973,8 +5973,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -6034,8 +6034,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -6097,8 +6097,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -6158,8 +6158,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -6345,8 +6345,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -6406,8 +6406,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -6469,8 +6469,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -6530,8 +6530,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -6593,8 +6593,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -6656,8 +6656,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -6719,8 +6719,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -6780,8 +6780,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -6843,8 +6843,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -6906,8 +6906,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -6990,8 +6990,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -7072,8 +7072,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -7235,8 +7235,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -7297,8 +7297,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -7401,7 +7401,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 274837,
           "source_spell_id": 274838,
           "effect_index": 1,
-          "effect_text": "School Damage (2): physical (AP mod: 0.163)",
+          "effect_text": "School Damage (Physical) (AP mod: 0.163 )",
           "base_value": null,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": "direct",
@@ -7429,12 +7429,11 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "simc",
-            "drustvar",
+            "wowhead",
             "simc_generated"
           ],
           "source_notes": [],
-          "confidence": "high"
+          "confidence": "medium"
         },
         {
           "display_formulas": [],
@@ -7452,7 +7451,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 274837,
           "source_spell_id": 274838,
           "effect_index": 2,
-          "effect_text": "Apply Aura (6) | Periodic Damage (3): physical every 2 seconds (AP mod: 0.3267)",
+          "effect_text": "Apply Aura: Periodic Damage",
           "base_value": null,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": "periodic",
@@ -7480,12 +7479,11 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "simc",
-            "drustvar",
+            "wowhead",
             "simc_generated"
           ],
           "source_notes": [],
-          "confidence": "high"
+          "confidence": "medium"
         },
         {
           "display_formulas": [],
@@ -7503,7 +7501,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 274837,
           "source_spell_id": 274838,
           "effect_index": 3,
-          "effect_text": "Apply Aura (6) | Periodic Damage (3): physical every 2 seconds | Attributes: Compute Points Only At Cast Time (15) (AP mod: 0.3267)",
+          "effect_text": "Apply Aura: Periodic Damage",
           "base_value": null,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": "periodic",
@@ -7531,12 +7529,11 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "simc",
-            "drustvar",
+            "wowhead",
             "simc_generated"
           ],
           "source_notes": [],
-          "confidence": "high"
+          "confidence": "medium"
         }
       ],
       "render_effect_count": 2,
@@ -7554,8 +7551,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -7870,8 +7867,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -7931,8 +7928,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -7994,8 +7991,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -8056,8 +8053,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -8118,8 +8115,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -8180,7 +8177,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 155580,
           "source_spell_id": 155625,
           "effect_index": 1,
-          "effect_text": "Apply Aura (6) | Periodic Damage (3): arcane every 2 seconds (AP mod: 0.24)",
+          "effect_text": "Apply Aura: Periodic Damage",
           "base_value": null,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": "periodic",
@@ -8208,12 +8205,11 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "simc",
-            "drustvar",
+            "wowhead",
             "simc_generated"
           ],
           "source_notes": [],
-          "confidence": "high"
+          "confidence": "medium"
         },
         {
           "display_formulas": [],
@@ -8231,7 +8227,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 155580,
           "source_spell_id": 155625,
           "effect_index": 2,
-          "effect_text": "School Damage (2): arcane (AP mod: 0.216)",
+          "effect_text": "School Damage (Arcane) (AP mod: 0.216 )",
           "base_value": null,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": "direct",
@@ -8259,12 +8255,11 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "simc",
-            "drustvar",
+            "wowhead",
             "simc_generated"
           ],
           "source_notes": [],
-          "confidence": "high"
+          "confidence": "medium"
         }
       ],
       "render_effect_count": 0,
@@ -8282,8 +8277,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -8410,8 +8405,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -8469,8 +8464,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -8722,8 +8717,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -8781,8 +8776,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -8840,8 +8835,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -8901,8 +8896,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -9419,8 +9414,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -9495,8 +9490,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -9552,8 +9547,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -9706,8 +9701,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -9767,8 +9762,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -9828,8 +9823,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -9889,8 +9884,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -9950,8 +9945,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -10011,8 +10006,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -10072,8 +10067,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -10133,8 +10128,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -10194,8 +10189,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -10255,8 +10250,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -10389,8 +10384,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -10450,8 +10445,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -10511,8 +10506,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -10664,8 +10659,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -10725,8 +10720,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -10786,8 +10781,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -10847,8 +10842,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -10909,8 +10904,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -11416,8 +11411,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -11477,8 +11472,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -11666,8 +11661,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -11727,8 +11722,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -11788,8 +11783,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -11849,8 +11844,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -11975,8 +11970,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -12036,8 +12031,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -12097,8 +12092,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -12158,8 +12153,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -12219,8 +12214,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -12280,8 +12275,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -12341,8 +12336,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -12402,8 +12397,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -12463,8 +12458,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -12597,8 +12592,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-05T05:44:30.248Z",
-        "content_hash": "2cb3d3cec1192e9af7d1f6730dac06c7",
+        "generated_at": "2026-12-09T18:42:58.442Z",
+        "content_hash": "d88458d58098bdb464dcf739334f9cac",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Feral",
@@ -12815,46 +12810,6 @@ window.WOW_PVP_DATA = {
           "baseline_modifiers": [],
           "unmodified_base_value": null,
           "coefficient_based": true,
-          "simc_sp_coefficient": 0.184,
-          "simc_ap_coefficient": null,
-          "effect_origin": "DEPENDENCY",
-          "dependency_kind": "REFERENCED",
-          "talent_spell_id": 8921,
-          "source_spell_id": 164812,
-          "effect_index": 2,
-          "effect_text": "Apply Aura (6) | Periodic Damage (3): arcane every 2 seconds (SP mod: 0.184)",
-          "base_value": null,
-          "spell_pvp_multiplier": 1.33,
-          "amount_kind": "periodic",
-          "aura_factor": 1.0,
-          "final_pvp_multiplier": 1.33,
-          "final_pvp_value": null,
-          "is_final_pvp_modified": true,
-          "dependency_path": [
-            8921,
-            164812
-          ],
-          "dependency_relations": [
-            "tooltip_value_ref"
-          ],
-          "aura_rules": [],
-          "sources": [
-            "simc",
-            "drustvar",
-            "simc_generated"
-          ],
-          "source_notes": [],
-          "confidence": "high"
-        },
-        {
-          "display_formulas": [],
-          "conditional_display_formulas": [],
-          "scaled_base_value": null,
-          "scaled_final_pvp_value": null,
-          "baseline_effective_factor": null,
-          "baseline_modifiers": [],
-          "unmodified_base_value": null,
-          "coefficient_based": true,
           "simc_sp_coefficient": 0.212,
           "simc_ap_coefficient": null,
           "effect_origin": "DEPENDENCY",
@@ -12862,7 +12817,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 8921,
           "source_spell_id": 164812,
           "effect_index": 1,
-          "effect_text": "School Damage (2): arcane (SP mod: 0.212)",
+          "effect_text": "School Damage (Arcane) (SP mod: 0.212)",
           "base_value": null,
           "spell_pvp_multiplier": 1.33,
           "amount_kind": "direct",
@@ -12879,8 +12834,50 @@ window.WOW_PVP_DATA = {
           ],
           "aura_rules": [],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
+            "simc_generated"
+          ],
+          "source_notes": [],
+          "confidence": "high"
+        },
+        {
+          "display_formulas": [],
+          "conditional_display_formulas": [],
+          "scaled_base_value": null,
+          "scaled_final_pvp_value": null,
+          "baseline_effective_factor": null,
+          "baseline_modifiers": [],
+          "unmodified_base_value": null,
+          "coefficient_based": true,
+          "simc_sp_coefficient": 0.184,
+          "simc_ap_coefficient": null,
+          "effect_origin": "DEPENDENCY",
+          "dependency_kind": "REFERENCED",
+          "talent_spell_id": 8921,
+          "source_spell_id": 164812,
+          "effect_index": 2,
+          "effect_text": "Apply Aura: Periodic Damage",
+          "base_value": null,
+          "spell_pvp_multiplier": 1.33,
+          "amount_kind": "periodic",
+          "aura_factor": 1.0,
+          "final_pvp_multiplier": 1.33,
+          "final_pvp_value": null,
+          "is_final_pvp_modified": true,
+          "dependency_path": [
+            8921,
+            164812
+          ],
+          "dependency_relations": [
+            "tooltip_value_ref"
+          ],
+          "aura_rules": [],
+          "sources": [
+            "wowhead",
+            "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -13828,33 +13825,8 @@ window.WOW_PVP_DATA = {
   "source_warnings": [
     {
       "source": "wowhead",
-      "spell_id": 131768,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=131768'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 132469,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=132469'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 155580,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=155580'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 158476,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=158476'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
       "spell_id": 159286,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=159286'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 192081,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=192081'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -13863,73 +13835,13 @@ window.WOW_PVP_DATA = {
     },
     {
       "source": "wowhead",
-      "spell_id": 197626,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=197626'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 197628,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=197628'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 202021,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=202021'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 202031,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=202031'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 213764,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=213764'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 231040,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=231040'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 231063,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=231063'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
       "spell_id": 236068,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=236068'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
-      "spell_id": 252216,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=252216'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
       "spell_id": 274837,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=274837'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 285381,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=285381'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 288826,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=288826'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 301768,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=301768'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 327993,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=327993'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -14388,83 +14300,8 @@ window.WOW_PVP_DATA = {
     },
     {
       "source": "wowhead",
-      "spell_id": 125972,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=125972'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 137009,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=137009'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 155625,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=155625'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 155722,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=155722'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 157447,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=157447'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 159456,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=159456'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 164812,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=164812'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 164815,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=164815'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 191037,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=191037'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 197692,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=197692'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 228545,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=228545'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 274838,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=274838'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 276012,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=276012'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
       "spell_id": 276029,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=276029'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 300349,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=300349'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 343238,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=343238'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -15376,7 +15213,7 @@ window.WOW_PVP_DATA = {
   },
   "spellbook_inventory": {
     "build": "12.1.7.71319",
-    "source_ref": "99d9e8f40f0a0baa8fe3494bd2661fdad32a07cb",
+    "source_ref": "f4d8f8ceb422b6b82513fa0896cd38c9800a655f",
     "baseline_spell_ids": [
       339,
       768,
@@ -18156,7 +17993,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "druid-feral",
-  "generated_at": "2026-12-09T12:07:00.238482+00:00",
+  "generated_at": "2026-12-10T03:59:12.948482+00:00",
   "validation": {
     "abilities": 4,
     "abilities_with_pvp_mechanics": 4,
@@ -18171,35 +18008,35 @@ window.WOW_PVP_DATA = {
     ],
     "verification_status": "VERIFIED",
     "fetch_error_count": 0,
-    "source_warning_count": 142,
+    "source_warning_count": 110,
     "unresolved_count": 0,
     "review_required_count": 0,
     "fetch_error_examples": [],
     "source_warning_examples": [
       {
         "source": "wowhead",
-        "spell_id": 131768,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=131768'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-      },
-      {
-        "source": "wowhead",
-        "spell_id": 132469,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=132469'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-      },
-      {
-        "source": "wowhead",
-        "spell_id": 155580,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=155580'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-      },
-      {
-        "source": "wowhead",
-        "spell_id": 158476,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=158476'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-      },
-      {
-        "source": "wowhead",
         "spell_id": 159286,
         "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=159286'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      },
+      {
+        "source": "wowhead",
+        "spell_id": 197524,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=197524'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      },
+      {
+        "source": "wowhead",
+        "spell_id": 236068,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=236068'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      },
+      {
+        "source": "wowhead",
+        "spell_id": 274837,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=274837'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      },
+      {
+        "source": "wowhead",
+        "spell_id": 343223,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=343223'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       }
     ],
     "unresolved_examples": [],
@@ -18207,12 +18044,12 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "02e29f5b3e48832effaa0c57be840a93648a25524409f5120ecc2e55de421c70",
-    "captured_at": "2026-12-09T11:55:38.633518+00:00",
+    "snapshot_hash": "62df96f590b3d591964e1fb9255f6b3c7f65a9b2438f90246d608c01925ba794",
+    "captured_at": "2026-12-10T03:33:08.189759+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
-    "evidence_hash": "8de0a1e5b0038c5cf6adcf15b9a2197b8f6d23073421051da629bd8a1c42cbd7"
+    "evidence_hash": "96a281e1d8e58d1bdcb3c07896f5319691ded42241a0f10530bf84035f514c85"
   },
   "coverage": {
     "schema": 1,
@@ -20492,27 +20329,6 @@ window.WOW_PVP_DATA = {
       {
         "key": [
           "talents",
-          103184,
-          285381,
-          285381,
-          1
-        ],
-        "amount_kind": "direct",
-        "values": {
-          "base_value": 0,
-          "spell_pvp_multiplier": 1.0,
-          "aura_factor": 0.84,
-          "final_pvp_multiplier": 0.84,
-          "final_pvp_value": null,
-          "simc_sp_coefficient": null,
-          "simc_ap_coefficient": 0.155,
-          "scaled_base_value": null,
-          "scaled_final_pvp_value": null
-        }
-      },
-      {
-        "key": [
-          "talents",
           103277,
           1822,
           155722,
@@ -21267,6 +21083,6 @@ window.WOW_PVP_DATA = {
         }
       }
     ],
-    "independent_hash": "c1a171472e4d730614388e924069c9e19927716da50539abab37d207c1bbff7c"
+    "independent_hash": "bec1eaee17c1a137b2bade36b112ba05cf87c645feab8056c16dffb84994857b"
   }
 };
