@@ -14299,6 +14299,11 @@ window.WOW_PVP_DATA = {
   "source_warnings": [
     {
       "source": "wowhead",
+      "spell_id": 114154,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=114154'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "source": "wowhead",
       "spell_id": 115750,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115750'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
@@ -16022,7 +16027,7 @@ window.WOW_PVP_DATA = {
   },
   "spellbook_inventory": {
     "build": "12.1.7.71319",
-    "source_ref": "77b9685c99c9b3c6f433a383fc6e387577190d7d",
+    "source_ref": "79c0b5ae8e07ef95803ebec7ced9aee06ae888de",
     "baseline_spell_ids": [
       642,
       853,
@@ -19424,7 +19429,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "paladin-protection",
-  "generated_at": "2026-12-10T23:41:54.324325+00:00",
+  "generated_at": "2026-12-11T15:56:37.225084+00:00",
   "validation": {
     "abilities": 8,
     "abilities_with_pvp_mechanics": 8,
@@ -19439,11 +19444,16 @@ window.WOW_PVP_DATA = {
     ],
     "verification_status": "VERIFIED",
     "fetch_error_count": 0,
-    "source_warning_count": 177,
+    "source_warning_count": 178,
     "unresolved_count": 0,
     "review_required_count": 0,
     "fetch_error_examples": [],
     "source_warning_examples": [
+      {
+        "source": "wowhead",
+        "spell_id": 114154,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=114154'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      },
       {
         "source": "wowhead",
         "spell_id": 115750,
@@ -19463,11 +19473,6 @@ window.WOW_PVP_DATA = {
         "source": "wowhead",
         "spell_id": 190784,
         "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=190784'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-      },
-      {
-        "source": "wowhead",
-        "spell_id": 199422,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=199422'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       }
     ],
     "unresolved_examples": [],
@@ -19475,8 +19480,8 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "e3b3346e4069f95d4c599e432c5e117b6fa7cb9e54d90a7711ed1847ee3b27f3",
-    "captured_at": "2026-12-10T23:26:56.084422+00:00",
+    "snapshot_hash": "f765ad6904ec86816212d4fcf20d7135a7679af82a6cb6bea06aa5f538a9c02d",
+    "captured_at": "2026-12-11T15:42:14.262523+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,

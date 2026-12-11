@@ -14758,7 +14758,7 @@
   },
   "spellbook_inventory": {
     "build": "12.1.7.71319",
-    "source_ref": "77b9685c99c9b3c6f433a383fc6e387577190d7d",
+    "source_ref": "79c0b5ae8e07ef95803ebec7ced9aee06ae888de",
     "baseline_spell_ids": [
       674,
       3714,
@@ -17739,7 +17739,7 @@
     }
   },
   "slug": "death-knight-frost",
-  "generated_at": "2026-12-10T23:37:52.387114+00:00",
+  "generated_at": "2026-12-11T15:52:53.445692+00:00",
   "validation": {
     "abilities": 7,
     "abilities_with_pvp_mechanics": 7,
@@ -17790,8 +17790,8 @@
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "e3b3346e4069f95d4c599e432c5e117b6fa7cb9e54d90a7711ed1847ee3b27f3",
-    "captured_at": "2026-12-10T23:26:56.084422+00:00",
+    "snapshot_hash": "f765ad6904ec86816212d4fcf20d7135a7679af82a6cb6bea06aa5f538a9c02d",
+    "captured_at": "2026-12-11T15:42:14.262523+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
