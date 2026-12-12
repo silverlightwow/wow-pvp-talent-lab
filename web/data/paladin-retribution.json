@@ -1,8 +1,8 @@
 {
   "class_name": "Paladin",
   "spec_name": "Retribution",
-  "tree_build": "12.1.7.71319",
-  "simc_build": "12.1.7.71319",
+  "tree_build": "12.1.7.71401",
+  "simc_build": "12.1.7.71401",
   "drustvar_builds": [
     "12.1.5.70783"
   ],
@@ -17,9 +17,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -220,9 +220,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -442,9 +442,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -655,9 +655,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -717,9 +717,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -840,9 +840,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -904,9 +904,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -968,9 +968,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -1029,9 +1029,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -1158,7 +1158,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         },
         {
           "rank": 2,
@@ -1178,7 +1178,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -1193,9 +1193,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -1257,9 +1257,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -1432,9 +1432,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -1493,9 +1493,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -1558,9 +1558,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -1617,9 +1617,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -1680,9 +1680,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -1741,9 +1741,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -1802,9 +1802,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -1865,9 +1865,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -1968,9 +1968,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -2031,9 +2031,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -2090,9 +2090,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -2153,9 +2153,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -2216,9 +2216,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -2279,9 +2279,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -2339,7 +2339,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         },
         {
           "rank": 2,
@@ -2348,7 +2348,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -2363,9 +2363,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -2427,9 +2427,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -2488,9 +2488,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -2636,7 +2636,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         },
         {
           "rank": 2,
@@ -2656,7 +2656,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -2671,9 +2671,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -2732,9 +2732,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -2795,9 +2795,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -2856,9 +2856,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -2936,7 +2936,7 @@
               "kind": "percent_value",
               "expression": "$s1",
               "source": "simc_exact_build",
-              "build": "12.1.7.71319"
+              "build": "12.1.7.71401"
             },
             {
               "old": 30.0,
@@ -2944,7 +2944,7 @@
               "kind": "percent_value",
               "expression": "$w1",
               "source": "simc_exact_build",
-              "build": "12.1.7.71319"
+              "build": "12.1.7.71401"
             }
           ],
           "conditional_display_formulas": [],
@@ -2979,7 +2979,7 @@
               "value_pct": -10.0,
               "factor": 0.6666666666666666,
               "label_id": null,
-              "build": "12.1.7.71319",
+              "build": "12.1.7.71401",
               "source": "simc_exact_flat_pvp_aura",
               "operation": "add_flat_value",
               "flat_delta": -10.0,
@@ -3009,9 +3009,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -3068,9 +3068,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -3127,9 +3127,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -3192,9 +3192,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -3445,9 +3445,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -3573,9 +3573,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -3637,9 +3637,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -3741,7 +3741,7 @@
               "value_pct": 30000.0,
               "factor": 0.5,
               "label_id": null,
-              "build": "12.1.7.71319",
+              "build": "12.1.7.71401",
               "source": "simc_exact_flat_pvp_aura",
               "operation": "add_flat_value",
               "flat_delta": 30000.0,
@@ -3772,9 +3772,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -3835,9 +3835,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -3898,9 +3898,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -4063,9 +4063,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -4125,9 +4125,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -4204,7 +4204,7 @@
               "kind": "percent_value",
               "expression": "$s1",
               "source": "simc_exact_build",
-              "build": "12.1.7.71319"
+              "build": "12.1.7.71401"
             }
           ],
           "conditional_display_formulas": [],
@@ -4221,7 +4221,7 @@
           "talent_spell_id": 114154,
           "source_spell_id": 114154,
           "effect_index": 1,
-          "effect_text": "Apply Aura (6) | Add Percent Modifier (108): Spell Cooldown (11)",
+          "effect_text": "Apply Aura: Modifies Cooldown (11)",
           "base_value": -30.0,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": null,
@@ -4239,7 +4239,7 @@
               "value_pct": 10.0,
               "factor": 0.6666666666666666,
               "label_id": null,
-              "build": "12.1.7.71319",
+              "build": "12.1.7.71401",
               "source": "simc_exact_flat_pvp_aura",
               "operation": "add_flat_value",
               "flat_delta": 10.0,
@@ -4249,11 +4249,10 @@
             }
           ],
           "sources": [
-            "simc",
-            "simc_exact_flat_pvp_aura"
+            "wowhead"
           ],
           "source_notes": [],
-          "confidence": "high"
+          "confidence": "medium"
         }
       ],
       "render_effect_count": 1,
@@ -4270,9 +4269,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -4332,9 +4331,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -4396,9 +4395,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -4457,9 +4456,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -4518,9 +4517,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -4581,9 +4580,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -4643,9 +4642,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -4707,9 +4706,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -4769,9 +4768,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -4831,9 +4830,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -4949,9 +4948,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -5008,7 +5007,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         },
         {
           "rank": 2,
@@ -5017,7 +5016,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -5032,9 +5031,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -5159,7 +5158,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         },
         {
           "rank": 2,
@@ -5179,7 +5178,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -5194,9 +5193,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -5328,9 +5327,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -5456,9 +5455,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -5518,9 +5517,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -5579,9 +5578,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -5639,9 +5638,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -5700,9 +5699,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -5897,9 +5896,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -6044,9 +6043,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -6158,9 +6157,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -6220,9 +6219,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -6282,9 +6281,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -6508,9 +6507,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -6605,7 +6604,7 @@
               "kind": "percent_value",
               "expression": "$s2",
               "source": "simc_exact_build",
-              "build": "12.1.7.71319"
+              "build": "12.1.7.71401"
             },
             {
               "old": 20.0,
@@ -6613,7 +6612,7 @@
               "kind": "percent_value",
               "expression": "$w2",
               "source": "simc_exact_build",
-              "build": "12.1.7.71319"
+              "build": "12.1.7.71401"
             }
           ],
           "conditional_display_formulas": [],
@@ -6648,7 +6647,7 @@
               "value_pct": -5.0,
               "factor": 0.75,
               "label_id": null,
-              "build": "12.1.7.71319",
+              "build": "12.1.7.71401",
               "source": "simc_exact_flat_pvp_aura",
               "operation": "add_flat_value",
               "flat_delta": -5.0,
@@ -6818,9 +6817,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -6949,9 +6948,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -7014,9 +7013,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -7079,9 +7078,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -7142,9 +7141,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -7205,9 +7204,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -7267,9 +7266,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -7330,9 +7329,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -7392,9 +7391,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -7455,9 +7454,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -7569,9 +7568,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -7633,9 +7632,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -7697,9 +7696,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -7755,7 +7754,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         },
         {
           "rank": 2,
@@ -7764,7 +7763,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -7779,9 +7778,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -7837,7 +7836,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         },
         {
           "rank": 2,
@@ -7846,7 +7845,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -7861,9 +7860,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -7998,9 +7997,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -8060,9 +8059,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -8123,9 +8122,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -8328,9 +8327,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -8463,9 +8462,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -8526,9 +8525,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -8588,9 +8587,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -8645,7 +8644,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         },
         {
           "rank": 2,
@@ -8654,7 +8653,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -8669,9 +8668,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -9012,9 +9011,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -9069,7 +9068,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         },
         {
           "rank": 2,
@@ -9078,7 +9077,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -9093,9 +9092,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -9514,9 +9513,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -9813,9 +9812,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -9889,7 +9888,7 @@
               "kind": "percent_value",
               "expression": "$s2",
               "source": "simc_exact_build",
-              "build": "12.1.7.71319"
+              "build": "12.1.7.71401"
             }
           ],
           "conditional_display_formulas": [],
@@ -9924,7 +9923,7 @@
               "value_pct": -10.0,
               "factor": 0.6,
               "label_id": null,
-              "build": "12.1.7.71319",
+              "build": "12.1.7.71401",
               "source": "simc_exact_flat_pvp_aura",
               "operation": "add_flat_value",
               "flat_delta": -10.0,
@@ -9955,9 +9954,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -10014,9 +10013,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -10098,7 +10097,7 @@
               "value_pct": -5.0,
               "factor": 0.75,
               "label_id": null,
-              "build": "12.1.7.71319",
+              "build": "12.1.7.71401",
               "source": "simc_exact_flat_pvp_aura",
               "operation": "add_flat_value",
               "flat_delta": -5.0,
@@ -10130,9 +10129,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -10189,9 +10188,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -10263,7 +10262,7 @@
               "kind": "percent_value",
               "expression": "$s2",
               "source": "simc_exact_build",
-              "build": "12.1.7.71319"
+              "build": "12.1.7.71401"
             }
           ],
           "conditional_display_formulas": [],
@@ -10298,7 +10297,7 @@
               "value_pct": -10.0,
               "factor": 0.5,
               "label_id": null,
-              "build": "12.1.7.71319",
+              "build": "12.1.7.71401",
               "source": "simc_exact_flat_pvp_aura",
               "operation": "add_flat_value",
               "flat_delta": -10.0,
@@ -10330,9 +10329,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -10387,9 +10386,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -10439,7 +10438,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         },
         {
           "rank": 2,
@@ -10448,7 +10447,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -10463,9 +10462,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -10612,9 +10611,9 @@
       "hero_tree": "Templar",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -10929,9 +10928,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -11093,9 +11092,9 @@
       "hero_tree": "Templar",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -11154,9 +11153,9 @@
       "hero_tree": "Templar",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -11215,9 +11214,9 @@
       "hero_tree": "Templar",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -11276,9 +11275,9 @@
       "hero_tree": "Templar",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -11391,9 +11390,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -11452,9 +11451,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -11514,9 +11513,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -11807,9 +11806,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -11868,9 +11867,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -11929,9 +11928,9 @@
       "hero_tree": "Templar",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -11990,9 +11989,9 @@
       "hero_tree": "Templar",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -12051,9 +12050,9 @@
       "hero_tree": "Templar",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -12112,9 +12111,9 @@
       "hero_tree": "Templar",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -12173,9 +12172,9 @@
       "hero_tree": "Templar",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -12291,9 +12290,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -12475,9 +12474,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -12536,9 +12535,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -12597,9 +12596,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -12658,9 +12657,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -12771,9 +12770,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -12832,9 +12831,9 @@
       "hero_tree": "Templar",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -12893,9 +12892,9 @@
       "hero_tree": "Templar",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -12954,9 +12953,9 @@
       "hero_tree": "Templar",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -13015,9 +13014,9 @@
       "hero_tree": "Templar",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -13076,9 +13075,9 @@
       "hero_tree": "Templar",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -13245,9 +13244,9 @@
       "hero_tree": "Templar",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -13353,9 +13352,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -13414,9 +13413,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -13475,9 +13474,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -13536,9 +13535,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -13597,9 +13596,9 @@
       "hero_tree": "Templar",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -13659,9 +13658,9 @@
       "hero_tree": "Herald of the Sun",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Retribution",
@@ -13804,7 +13803,7 @@
         "class_id": 2,
         "spec_id": 70,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71319",
+        "wow_build": "12.1.7.71401",
         "icon": "spell_holy_flashheal",
         "icon_candidates": [
           "spell_holy_flashheal"
@@ -13926,7 +13925,7 @@
         "class_id": 2,
         "spec_id": 70,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71319",
+        "wow_build": "12.1.7.71401",
         "icon": "spell_holy_righteousfury",
         "icon_candidates": [
           "spell_holy_righteousfury"
@@ -14086,7 +14085,7 @@
         "class_id": 2,
         "spec_id": 70,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71319",
+        "wow_build": "12.1.7.71401",
         "icon": "spell_holy_innerfire",
         "icon_candidates": [
           "spell_holy_innerfire"
@@ -14274,7 +14273,7 @@
         "class_id": 2,
         "spec_id": 70,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71319",
+        "wow_build": "12.1.7.71401",
         "icon": "spell_holy_crusaderstrike",
         "icon_candidates": [
           "spell_holy_crusaderstrike"
@@ -14377,7 +14376,7 @@
         "class_id": 2,
         "spec_id": 70,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71319",
+        "wow_build": "12.1.7.71401",
         "icon": "ability_paladin_shieldofvengeance",
         "icon_candidates": [
           "ability_paladin_shieldofvengeance"
@@ -14543,7 +14542,7 @@
         "class_id": 2,
         "spec_id": 70,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71319",
+        "wow_build": "12.1.7.71401",
         "icon": "spell_paladin_templarsverdict",
         "icon_candidates": [
           "spell_paladin_templarsverdict"
@@ -14652,7 +14651,7 @@
         "class_id": 2,
         "spec_id": 70,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71319",
+        "wow_build": "12.1.7.71401",
         "icon": "inv_helmet_96",
         "icon_candidates": [
           "inv_helmet_96"
@@ -14729,7 +14728,7 @@
         "class_id": 2,
         "spec_id": 70,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71319",
+        "wow_build": "12.1.7.71401",
         "icon": "ability_paladin_blessedhands",
         "icon_candidates": [
           "ability_paladin_blessedhands"
@@ -14838,7 +14837,7 @@
         "class_id": 2,
         "spec_id": 70,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71319",
+        "wow_build": "12.1.7.71401",
         "icon": "spell_holy_righteousfury",
         "icon_candidates": [
           "spell_holy_righteousfury"
@@ -14981,7 +14980,7 @@
         "class_id": 2,
         "spec_id": 70,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71319",
+        "wow_build": "12.1.7.71401",
         "icon": "spell_holy_avenginewrath",
         "icon_candidates": [
           "spell_holy_avenginewrath"
@@ -15065,7 +15064,7 @@
               "value_pct": -5.0,
               "factor": 0.75,
               "label_id": null,
-              "build": "12.1.7.71319",
+              "build": "12.1.7.71401",
               "source": "simc_exact_flat_pvp_aura",
               "operation": "add_flat_value",
               "flat_delta": -5.0,
@@ -15175,7 +15174,7 @@
               "value_pct": -10.0,
               "factor": 0.5,
               "label_id": null,
-              "build": "12.1.7.71319",
+              "build": "12.1.7.71401",
               "source": "simc_exact_flat_pvp_aura",
               "operation": "add_flat_value",
               "flat_delta": -10.0,
@@ -15593,16 +15592,6 @@
     ]
   },
   "source_warnings": [
-    {
-      "source": "wowhead",
-      "spell_id": 114154,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=114154'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 115750,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115750'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
     {
       "source": "wowhead",
       "spell_id": 146956,
@@ -17337,8 +17326,8 @@
     "external": []
   },
   "spellbook_inventory": {
-    "build": "12.1.7.71319",
-    "source_ref": "79c0b5ae8e07ef95803ebec7ced9aee06ae888de",
+    "build": "12.1.7.71401",
+    "source_ref": "970cd0d5542838e7a4bf8984bb5bf1472215362a",
     "baseline_spell_ids": [
       642,
       853,
@@ -20522,7 +20511,7 @@
     }
   },
   "slug": "paladin-retribution",
-  "generated_at": "2026-12-11T15:56:52.610934+00:00",
+  "generated_at": "2026-12-12T10:09:20.865287+00:00",
   "validation": {
     "abilities": 10,
     "abilities_with_pvp_mechanics": 10,
@@ -20530,28 +20519,18 @@
     "changed_tooltips": 35,
     "talents_with_pvp_mechanics": 45,
     "unique_nodes": 116,
-    "tree_build": "12.1.7.71319",
-    "simc_build": "12.1.7.71319",
+    "tree_build": "12.1.7.71401",
+    "simc_build": "12.1.7.71401",
     "drustvar_builds": [
       "12.1.5.70783"
     ],
     "verification_status": "VERIFIED",
     "fetch_error_count": 0,
-    "source_warning_count": 180,
+    "source_warning_count": 178,
     "unresolved_count": 0,
     "review_required_count": 0,
     "fetch_error_examples": [],
     "source_warning_examples": [
-      {
-        "source": "wowhead",
-        "spell_id": 114154,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=114154'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-      },
-      {
-        "source": "wowhead",
-        "spell_id": 115750,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115750'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-      },
       {
         "source": "wowhead",
         "spell_id": 146956,
@@ -20566,6 +20545,16 @@
         "source": "wowhead",
         "spell_id": 183416,
         "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=183416'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      },
+      {
+        "source": "wowhead",
+        "spell_id": 184575,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=184575'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      },
+      {
+        "source": "wowhead",
+        "spell_id": 190784,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=190784'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       }
     ],
     "unresolved_examples": [],
@@ -20573,12 +20562,12 @@
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "f765ad6904ec86816212d4fcf20d7135a7679af82a6cb6bea06aa5f538a9c02d",
-    "captured_at": "2026-12-11T15:42:14.262523+00:00",
+    "snapshot_hash": "343b8f986062bb82560c575932ce8cd040997352643f2459d6ff84a7a03eed28",
+    "captured_at": "2026-12-12T09:54:23.209561+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
-    "evidence_hash": "1d82eaee7a6b9f034b9a4c52a65f144089449b74fefc9ee65bd26daf246e73c6"
+    "evidence_hash": "3ba3a5efbac6dd5541ce8cf61e8f924686abcef12141f4b6e6b86ae745f9ff7a"
   },
   "coverage": {
     "schema": 1,
@@ -23593,27 +23582,6 @@
       {
         "key": [
           "talents",
-          102603,
-          114154,
-          114154,
-          1
-        ],
-        "amount_kind": null,
-        "values": {
-          "base_value": -30.0,
-          "spell_pvp_multiplier": 1.0,
-          "aura_factor": 0.6666666666666666,
-          "final_pvp_multiplier": 0.6666666666666666,
-          "final_pvp_value": -20.0,
-          "simc_sp_coefficient": null,
-          "simc_ap_coefficient": null,
-          "scaled_base_value": null,
-          "scaled_final_pvp_value": null
-        }
-      },
-      {
-        "key": [
-          "talents",
           102620,
           469309,
           469311,
@@ -24830,6 +24798,6 @@
         }
       }
     ],
-    "independent_hash": "bdfc1400f1af5b2aeadd1435fbec5c7fdcd3666d161454586001a82b4959e7d9"
+    "independent_hash": "fd72241b5fc867ec7d55658aec4a1f1e03485cfa74ea41a552600060e0fe8521"
   }
 }

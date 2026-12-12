@@ -1,8 +1,8 @@
 window.WOW_PVP_DATA = {
   "class_name": "Warrior",
   "spec_name": "Arms",
-  "tree_build": "12.1.7.71319",
-  "simc_build": "12.1.7.71319",
+  "tree_build": "12.1.7.71401",
+  "simc_build": "12.1.7.71401",
   "drustvar_builds": [
     "12.1.5.70783"
   ],
@@ -17,9 +17,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -179,9 +179,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -296,9 +296,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -358,9 +358,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -421,9 +421,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -550,9 +550,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -612,9 +612,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -802,9 +802,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -938,9 +938,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -997,9 +997,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -1126,9 +1126,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -1318,9 +1318,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -1377,9 +1377,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -1442,9 +1442,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -1652,9 +1652,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -1716,9 +1716,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -1779,9 +1779,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -1842,9 +1842,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -1972,9 +1972,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -2031,9 +2031,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -2151,9 +2151,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -2210,9 +2210,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -2273,9 +2273,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -2518,9 +2518,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -2763,9 +2763,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -2822,9 +2822,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -2885,9 +2885,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -2948,9 +2948,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -3011,9 +3011,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -3131,9 +3131,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -3193,9 +3193,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -3251,7 +3251,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         },
         {
           "rank": 2,
@@ -3260,7 +3260,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3275,9 +3275,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -3395,9 +3395,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -3453,7 +3453,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         },
         {
           "rank": 2,
@@ -3462,7 +3462,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3477,9 +3477,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -3538,9 +3538,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -3602,9 +3602,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -3665,9 +3665,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -3726,9 +3726,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -3784,7 +3784,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         },
         {
           "rank": 2,
@@ -3793,7 +3793,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3808,9 +3808,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -3866,7 +3866,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         },
         {
           "rank": 2,
@@ -3875,7 +3875,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3890,9 +3890,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -3948,7 +3948,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         },
         {
           "rank": 2,
@@ -3957,7 +3957,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3972,9 +3972,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -4078,9 +4078,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -4332,9 +4332,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -4392,9 +4392,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -4451,9 +4451,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -4638,9 +4638,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -4805,9 +4805,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -4866,9 +4866,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -4943,7 +4943,7 @@ window.WOW_PVP_DATA = {
               "kind": "percent_value",
               "expression": "$s1",
               "source": "simc_exact_build",
-              "build": "12.1.7.71319"
+              "build": "12.1.7.71401"
             }
           ],
           "conditional_display_formulas": [],
@@ -4978,7 +4978,7 @@ window.WOW_PVP_DATA = {
               "value_pct": -15.0,
               "factor": 0.8235294117647058,
               "label_id": null,
-              "build": "12.1.7.71319",
+              "build": "12.1.7.71401",
               "source": "simc_exact_flat_pvp_aura",
               "operation": "add_flat_value",
               "flat_delta": -15.0,
@@ -5009,9 +5009,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -5118,9 +5118,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -5180,9 +5180,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -5241,9 +5241,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -5303,9 +5303,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -5440,9 +5440,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -5501,9 +5501,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -5565,9 +5565,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -5796,9 +5796,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -5860,9 +5860,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -5921,9 +5921,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -5982,9 +5982,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -6044,9 +6044,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -6106,9 +6106,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -6164,7 +6164,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         },
         {
           "rank": 2,
@@ -6173,7 +6173,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -6188,9 +6188,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -6249,9 +6249,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -6310,9 +6310,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -6474,7 +6474,7 @@ window.WOW_PVP_DATA = {
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         },
         {
           "rank": 2,
@@ -6495,7 +6495,7 @@ window.WOW_PVP_DATA = {
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -6510,9 +6510,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -6637,9 +6637,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -6698,9 +6698,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -6760,9 +6760,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -6895,9 +6895,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -7030,9 +7030,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -7091,9 +7091,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -7152,9 +7152,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -7214,9 +7214,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -7277,9 +7277,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -7336,7 +7336,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         },
         {
           "rank": 2,
@@ -7345,7 +7345,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -7360,9 +7360,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -7547,9 +7547,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -7684,9 +7684,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -7742,7 +7742,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         },
         {
           "rank": 2,
@@ -7751,7 +7751,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -7766,9 +7766,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -7827,9 +7827,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -7890,9 +7890,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -8050,9 +8050,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -8184,9 +8184,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -8244,9 +8244,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -8377,9 +8377,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -8566,9 +8566,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -8623,9 +8623,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -8675,7 +8675,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         },
         {
           "rank": 2,
@@ -8684,7 +8684,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -8699,9 +8699,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -8756,9 +8756,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Slayer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -9080,9 +9080,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Slayer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -9141,9 +9141,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Slayer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -9202,9 +9202,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Slayer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -9325,9 +9325,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Slayer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -9386,9 +9386,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Slayer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -9447,9 +9447,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Slayer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -9508,9 +9508,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Slayer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -9569,9 +9569,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Slayer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -9732,9 +9732,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Slayer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -9793,9 +9793,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Slayer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -9854,9 +9854,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Slayer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -9915,9 +9915,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Slayer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -10235,9 +10235,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Slayer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -10369,9 +10369,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Slayer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -10430,9 +10430,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Slayer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -10548,9 +10548,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Slayer",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -10610,9 +10610,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Colossus",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -10948,9 +10948,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Colossus",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -11009,9 +11009,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Colossus",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -11183,9 +11183,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Colossus",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -11306,9 +11306,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Colossus",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -11367,9 +11367,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Colossus",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -11428,9 +11428,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Colossus",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -11489,9 +11489,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Colossus",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -11676,9 +11676,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Colossus",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -11829,9 +11829,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Colossus",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -11890,9 +11890,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Colossus",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -11951,9 +11951,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Colossus",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -12066,7 +12066,7 @@ window.WOW_PVP_DATA = {
               "value_pct": 15.0,
               "factor": 2.0,
               "label_id": null,
-              "build": "12.1.7.71319",
+              "build": "12.1.7.71401",
               "source": "simc_exact_flat_pvp_aura",
               "operation": "add_flat_value",
               "flat_delta": 15.0,
@@ -12098,9 +12098,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Colossus",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -12268,9 +12268,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Colossus",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -12421,9 +12421,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Colossus",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -12539,9 +12539,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Colossus",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -12662,9 +12662,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Colossus",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Arms",
@@ -12847,7 +12847,7 @@ window.WOW_PVP_DATA = {
         "class_id": 1,
         "spec_id": 71,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71319",
+        "wow_build": "12.1.7.71401",
         "icon": "ability_warrior_charge",
         "icon_candidates": [
           "ability_warrior_charge"
@@ -12935,7 +12935,7 @@ window.WOW_PVP_DATA = {
         "class_id": 1,
         "spec_id": 71,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71319",
+        "wow_build": "12.1.7.71401",
         "icon": "ability_warrior_decisivestrike",
         "icon_candidates": [
           "ability_warrior_decisivestrike"
@@ -13038,7 +13038,7 @@ window.WOW_PVP_DATA = {
         "class_id": 1,
         "spec_id": 71,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71319",
+        "wow_build": "12.1.7.71401",
         "icon": "ability_whirlwind",
         "icon_candidates": [
           "ability_whirlwind"
@@ -13249,7 +13249,7 @@ window.WOW_PVP_DATA = {
         "class_id": 1,
         "spec_id": 71,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71319",
+        "wow_build": "12.1.7.71401",
         "icon": "ability_shockwave",
         "icon_candidates": [
           "ability_shockwave"
@@ -13352,7 +13352,7 @@ window.WOW_PVP_DATA = {
         "class_id": 1,
         "spec_id": 71,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71319",
+        "wow_build": "12.1.7.71401",
         "icon": "inv_shield_05",
         "icon_candidates": [
           "inv_shield_05"
@@ -13455,7 +13455,7 @@ window.WOW_PVP_DATA = {
         "class_id": 1,
         "spec_id": 71,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71319",
+        "wow_build": "12.1.7.71401",
         "icon": "ability_warrior_devastate",
         "icon_candidates": [
           "ability_warrior_devastate"
@@ -13558,7 +13558,7 @@ window.WOW_PVP_DATA = {
         "class_id": 1,
         "spec_id": 71,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71319",
+        "wow_build": "12.1.7.71401",
         "icon": "inv_axe_66",
         "icon_candidates": [
           "inv_axe_66"
@@ -13661,7 +13661,7 @@ window.WOW_PVP_DATA = {
         "class_id": 1,
         "spec_id": 71,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71319",
+        "wow_build": "12.1.7.71401",
         "icon": "inv_sword_48",
         "icon_candidates": [
           "inv_sword_48"
@@ -15590,8 +15590,8 @@ window.WOW_PVP_DATA = {
     "external": []
   },
   "spellbook_inventory": {
-    "build": "12.1.7.71319",
-    "source_ref": "79c0b5ae8e07ef95803ebec7ced9aee06ae888de",
+    "build": "12.1.7.71401",
+    "source_ref": "970cd0d5542838e7a4bf8984bb5bf1472215362a",
     "baseline_spell_ids": [
       100,
       355,
@@ -18238,7 +18238,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "warrior-arms",
-  "generated_at": "2026-12-11T15:59:07.238352+00:00",
+  "generated_at": "2026-12-12T10:11:37.157982+00:00",
   "validation": {
     "abilities": 8,
     "abilities_with_pvp_mechanics": 8,
@@ -18246,8 +18246,8 @@ window.WOW_PVP_DATA = {
     "changed_tooltips": 43,
     "talents_with_pvp_mechanics": 49,
     "unique_nodes": 104,
-    "tree_build": "12.1.7.71319",
-    "simc_build": "12.1.7.71319",
+    "tree_build": "12.1.7.71401",
+    "simc_build": "12.1.7.71401",
     "drustvar_builds": [
       "12.1.5.70783"
     ],
@@ -18289,12 +18289,12 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "f765ad6904ec86816212d4fcf20d7135a7679af82a6cb6bea06aa5f538a9c02d",
-    "captured_at": "2026-12-11T15:42:14.262523+00:00",
+    "snapshot_hash": "343b8f986062bb82560c575932ce8cd040997352643f2459d6ff84a7a03eed28",
+    "captured_at": "2026-12-12T09:54:23.209561+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
-    "evidence_hash": "cd8f09480c5e6c7ec1a427761bdb41af33d41c71dcf38f387c8dcc880229d3fd"
+    "evidence_hash": "0233a1f0350ae36ab68e4fecd33c651c4f2fd4845f7aec86c8ef8f88e902e1e0"
   },
   "coverage": {
     "schema": 1,

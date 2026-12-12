@@ -1,8 +1,8 @@
 window.WOW_PVP_DATA = {
   "class_name": "Druid",
   "spec_name": "Balance",
-  "tree_build": "12.1.7.71319",
-  "simc_build": "12.1.7.71319",
+  "tree_build": "12.1.7.71401",
+  "simc_build": "12.1.7.71401",
   "drustvar_builds": [
     "12.1.5.70783"
   ],
@@ -17,9 +17,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -136,9 +136,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -255,9 +255,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -373,9 +373,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -520,9 +520,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -579,9 +579,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -642,9 +642,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -706,9 +706,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -767,9 +767,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -892,9 +892,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -1087,9 +1087,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -1152,9 +1152,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -1216,9 +1216,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -1336,9 +1336,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -1396,9 +1396,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -1456,7 +1456,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         },
         {
           "rank": 2,
@@ -1465,7 +1465,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -1480,9 +1480,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -1539,9 +1539,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -1604,9 +1604,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -1665,9 +1665,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -1725,7 +1725,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         },
         {
           "rank": 2,
@@ -1734,7 +1734,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -1749,9 +1749,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -1936,7 +1936,7 @@ window.WOW_PVP_DATA = {
                 ]
               ],
               "source": "simc_exact_build_passive_modifier",
-              "build": "12.1.7.71319"
+              "build": "12.1.7.71401"
             }
           ],
           "confidence": "high"
@@ -2058,9 +2058,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -2117,9 +2117,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -2181,9 +2181,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -2240,9 +2240,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -2305,9 +2305,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -2366,9 +2366,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -2430,9 +2430,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -2494,9 +2494,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -2556,9 +2556,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -2618,9 +2618,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -2682,9 +2682,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -2742,9 +2742,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -2803,9 +2803,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -2865,9 +2865,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -2920,7 +2920,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         },
         {
           "rank": 2,
@@ -2929,7 +2929,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -2944,9 +2944,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -3007,9 +3007,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -3067,9 +3067,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -3192,9 +3192,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -3253,9 +3253,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -3314,9 +3314,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -3378,9 +3378,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -3437,9 +3437,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -3496,9 +3496,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -3554,7 +3554,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         },
         {
           "rank": 2,
@@ -3563,7 +3563,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3578,9 +3578,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -3637,9 +3637,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -3696,9 +3696,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -3755,9 +3755,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -3819,9 +3819,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -3878,9 +3878,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -3937,9 +3937,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -3996,9 +3996,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -4057,9 +4057,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -4118,9 +4118,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -4179,9 +4179,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -4240,9 +4240,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -4299,9 +4299,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -4353,7 +4353,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         },
         {
           "rank": 2,
@@ -4362,7 +4362,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -4377,9 +4377,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -4436,9 +4436,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -4498,9 +4498,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -4604,9 +4604,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -4706,9 +4706,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -4841,9 +4841,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -4903,9 +4903,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -4965,9 +4965,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -5029,9 +5029,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -5091,9 +5091,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -5153,9 +5153,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -5216,9 +5216,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -5279,9 +5279,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -5341,9 +5341,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -5403,9 +5403,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -5467,9 +5467,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -5532,9 +5532,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -5596,9 +5596,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -5842,9 +5842,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -6087,9 +6087,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -6148,9 +6148,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -6209,9 +6209,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -6271,9 +6271,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -6369,9 +6369,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -6695,9 +6695,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -6758,9 +6758,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -6894,9 +6894,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -6953,7 +6953,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         },
         {
           "rank": 2,
@@ -6962,7 +6962,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -6977,9 +6977,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -7036,9 +7036,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -7098,9 +7098,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -7157,9 +7157,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -7217,7 +7217,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         },
         {
           "rank": 2,
@@ -7226,7 +7226,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -7241,9 +7241,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -7303,9 +7303,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -7361,7 +7361,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         },
         {
           "rank": 2,
@@ -7370,7 +7370,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -7385,9 +7385,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -7443,7 +7443,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         },
         {
           "rank": 2,
@@ -7452,7 +7452,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -7467,9 +7467,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -7528,9 +7528,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -7589,9 +7589,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -7759,9 +7759,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -7822,9 +7822,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -7942,9 +7942,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -8006,9 +8006,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -8070,9 +8070,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -8207,9 +8207,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -8338,9 +8338,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -8454,9 +8454,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -8514,9 +8514,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -8573,9 +8573,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -8633,9 +8633,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -8692,9 +8692,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -8749,9 +8749,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -8801,7 +8801,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         },
         {
           "rank": 2,
@@ -8810,7 +8810,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71319"
+          "build": "12.1.7.71401"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -8825,9 +8825,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -9025,9 +9025,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Elune's Chosen",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -9230,9 +9230,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Elune's Chosen",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -9291,9 +9291,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Elune's Chosen",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -9352,9 +9352,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Elune's Chosen",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -9413,9 +9413,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Elune's Chosen",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -9474,9 +9474,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Elune's Chosen",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -9535,9 +9535,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Elune's Chosen",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -9596,9 +9596,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Elune's Chosen",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -9760,9 +9760,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Elune's Chosen",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -9821,9 +9821,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Elune's Chosen",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -9882,9 +9882,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Elune's Chosen",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -10000,9 +10000,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Elune's Chosen",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -10134,9 +10134,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Elune's Chosen",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -10195,9 +10195,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Elune's Chosen",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -10256,9 +10256,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Elune's Chosen",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -10317,9 +10317,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Elune's Chosen",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -10378,9 +10378,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Elune's Chosen",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -10547,9 +10547,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Keeper of the Grove",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -10682,9 +10682,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Keeper of the Grove",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -10743,9 +10743,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Keeper of the Grove",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -10804,9 +10804,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Keeper of the Grove",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -10865,9 +10865,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Keeper of the Grove",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -10926,9 +10926,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Keeper of the Grove",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -10987,9 +10987,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Keeper of the Grove",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -11048,9 +11048,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Keeper of the Grove",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -11109,9 +11109,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Keeper of the Grove",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -11170,9 +11170,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Keeper of the Grove",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -11278,9 +11278,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Keeper of the Grove",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -11339,9 +11339,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Keeper of the Grove",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -11400,9 +11400,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Keeper of the Grove",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -11461,9 +11461,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Keeper of the Grove",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -11522,9 +11522,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Keeper of the Grove",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -11583,9 +11583,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Keeper of the Grove",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -11706,9 +11706,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Keeper of the Grove",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -11767,9 +11767,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Keeper of the Grove",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71319",
-        "generated_at": "2026-12-09T18:42:58.442Z",
-        "content_hash": "d88458d58098bdb464dcf739334f9cac",
+        "wow_build": "12.1.7.71401",
+        "generated_at": "2026-12-11T00:07:04.593Z",
+        "content_hash": "98790be2d0910184ef118f358e480a38",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -11941,7 +11941,7 @@ window.WOW_PVP_DATA = {
         "class_id": 11,
         "spec_id": 102,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71319",
+        "wow_build": "12.1.7.71401",
         "icon": "spell_nature_starfall",
         "icon_candidates": [
           "spell_nature_starfall"
@@ -12095,7 +12095,7 @@ window.WOW_PVP_DATA = {
                 ]
               ],
               "source": "simc_exact_build_passive_modifier",
-              "build": "12.1.7.71319"
+              "build": "12.1.7.71401"
             }
           ],
           "confidence": "high"
@@ -12225,7 +12225,7 @@ window.WOW_PVP_DATA = {
         "class_id": 11,
         "spec_id": 102,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71319",
+        "wow_build": "12.1.7.71401",
         "icon": "spell_nature_resistnature",
         "icon_candidates": [
           "spell_nature_resistnature"
@@ -12374,7 +12374,7 @@ window.WOW_PVP_DATA = {
         "class_id": 11,
         "spec_id": 102,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71319",
+        "wow_build": "12.1.7.71401",
         "icon": "ability_druid_ferociousbite",
         "icon_candidates": [
           "ability_druid_ferociousbite"
@@ -12796,7 +12796,7 @@ window.WOW_PVP_DATA = {
         "class_id": 11,
         "spec_id": 102,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71319",
+        "wow_build": "12.1.7.71401",
         "icon": "spell_nature_wrathv2",
         "icon_candidates": [
           "spell_nature_wrathv2"
@@ -12900,7 +12900,7 @@ window.WOW_PVP_DATA = {
         "class_id": 11,
         "spec_id": 102,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71319",
+        "wow_build": "12.1.7.71401",
         "icon": "ability_druid_starfall",
         "icon_candidates": [
           "ability_druid_starfall"
@@ -13009,7 +13009,7 @@ window.WOW_PVP_DATA = {
         "class_id": 11,
         "spec_id": 102,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71319",
+        "wow_build": "12.1.7.71401",
         "icon": "mail_gmicon",
         "icon_candidates": [
           "mail_gmicon"
@@ -13024,7 +13024,7 @@ window.WOW_PVP_DATA = {
         {
           "status": "SOURCE_HAS_NO_PLAYER_DESCRIPTION",
           "source": "simc_exact_build",
-          "build": "12.1.7.71319",
+          "build": "12.1.7.71401",
           "spell_id": 197911
         }
       ],
@@ -13087,7 +13087,7 @@ window.WOW_PVP_DATA = {
         "class_id": 11,
         "spec_id": 102,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71319",
+        "wow_build": "12.1.7.71401",
         "icon": "ability_druid_prowl",
         "icon_candidates": [
           "ability_druid_prowl"
@@ -13165,7 +13165,7 @@ window.WOW_PVP_DATA = {
         "class_id": 11,
         "spec_id": 102,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71319",
+        "wow_build": "12.1.7.71401",
         "icon": "ability_druid_stellarflare",
         "icon_candidates": [
           "ability_druid_stellarflare"
@@ -13730,11 +13730,6 @@ window.WOW_PVP_DATA = {
     ]
   },
   "source_warnings": [
-    {
-      "source": "wowhead",
-      "spell_id": 114107,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=114107'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
     {
       "source": "wowhead",
       "spell_id": 131768,
@@ -15341,8 +15336,8 @@ window.WOW_PVP_DATA = {
     "external": []
   },
   "spellbook_inventory": {
-    "build": "12.1.7.71319",
-    "source_ref": "79c0b5ae8e07ef95803ebec7ced9aee06ae888de",
+    "build": "12.1.7.71401",
+    "source_ref": "970cd0d5542838e7a4bf8984bb5bf1472215362a",
     "baseline_spell_ids": [
       339,
       768,
@@ -18362,7 +18357,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "druid-balance",
-  "generated_at": "2026-12-11T15:53:33.913634+00:00",
+  "generated_at": "2026-12-12T10:05:36.355509+00:00",
   "validation": {
     "abilities": 8,
     "abilities_with_pvp_mechanics": 8,
@@ -18370,23 +18365,18 @@ window.WOW_PVP_DATA = {
     "changed_tooltips": 24,
     "talents_with_pvp_mechanics": 32,
     "unique_nodes": 119,
-    "tree_build": "12.1.7.71319",
-    "simc_build": "12.1.7.71319",
+    "tree_build": "12.1.7.71401",
+    "simc_build": "12.1.7.71401",
     "drustvar_builds": [
       "12.1.5.70783"
     ],
     "verification_status": "VERIFIED",
     "fetch_error_count": 0,
-    "source_warning_count": 154,
+    "source_warning_count": 153,
     "unresolved_count": 0,
     "review_required_count": 0,
     "fetch_error_examples": [],
     "source_warning_examples": [
-      {
-        "source": "wowhead",
-        "spell_id": 114107,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=114107'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-      },
       {
         "source": "wowhead",
         "spell_id": 131768,
@@ -18406,6 +18396,11 @@ window.WOW_PVP_DATA = {
         "source": "wowhead",
         "spell_id": 192081,
         "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=192081'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      },
+      {
+        "source": "wowhead",
+        "spell_id": 194153,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=194153'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       }
     ],
     "unresolved_examples": [],
@@ -18413,12 +18408,12 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "f765ad6904ec86816212d4fcf20d7135a7679af82a6cb6bea06aa5f538a9c02d",
-    "captured_at": "2026-12-11T15:42:14.262523+00:00",
+    "snapshot_hash": "343b8f986062bb82560c575932ce8cd040997352643f2459d6ff84a7a03eed28",
+    "captured_at": "2026-12-12T09:54:23.209561+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
-    "evidence_hash": "67bdd27c26e36eba29a290a1dab743a4f5792c9d50a8a2515fce151754665356"
+    "evidence_hash": "63636fd0e7bff9abdaffbcdcf96e6b2b430156cecd216d249d5efa55dfab6de2"
   },
   "coverage": {
     "schema": 1,
