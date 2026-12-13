@@ -18,8 +18,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -221,8 +221,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -443,8 +443,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -587,8 +587,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -649,8 +649,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -772,8 +772,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -836,8 +836,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -900,8 +900,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -961,8 +961,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -1136,8 +1136,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -1199,8 +1199,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -1258,8 +1258,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -1323,8 +1323,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -1382,8 +1382,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -1502,8 +1502,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -1563,8 +1563,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -1624,8 +1624,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -1687,8 +1687,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -1750,8 +1750,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -1809,8 +1809,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -1872,8 +1872,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -1935,8 +1935,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -1997,8 +1997,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -2080,8 +2080,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -2144,8 +2144,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -2208,8 +2208,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -2269,8 +2269,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -2330,8 +2330,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -2671,8 +2671,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -2734,8 +2734,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -2795,8 +2795,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -2860,8 +2860,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -2919,8 +2919,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -2978,8 +2978,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -3043,8 +3043,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -3296,8 +3296,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -3423,8 +3423,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -3487,8 +3487,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -3550,8 +3550,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -3613,8 +3613,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -3676,8 +3676,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -3801,8 +3801,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -3863,8 +3863,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -3927,8 +3927,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -4062,8 +4062,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -4126,8 +4126,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -4187,8 +4187,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -4248,8 +4248,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -4384,8 +4384,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -4446,8 +4446,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -4510,8 +4510,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -4572,8 +4572,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -4634,8 +4634,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -4752,8 +4752,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -4835,8 +4835,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -4997,8 +4997,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -5120,8 +5120,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -5308,8 +5308,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -5370,8 +5370,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -5431,8 +5431,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -5491,8 +5491,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -5552,8 +5552,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -5686,8 +5686,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -5748,8 +5748,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -5878,8 +5878,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -5940,8 +5940,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -6051,8 +6051,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -6113,8 +6113,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -6175,8 +6175,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -6237,8 +6237,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -6298,8 +6298,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -6360,8 +6360,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -6479,8 +6479,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -6541,8 +6541,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -6670,8 +6670,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -6732,8 +6732,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -6794,8 +6794,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -6858,8 +6858,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -6919,8 +6919,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -6984,8 +6984,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -7061,7 +7061,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 157047,
           "source_spell_id": 157128,
           "effect_index": 1,
-          "effect_text": "Apply Aura (6) | Absorb Damage (69) (SP mod: 0.225)",
+          "effect_text": "Apply Aura: Absorb Damage (Arcane, Fire, Frost, Holy, Nature, Physical, Shadow) (SP mod: 0.225)",
           "base_value": null,
           "spell_pvp_multiplier": 0.67,
           "amount_kind": "absorb",
@@ -7078,8 +7078,9 @@ window.WOW_PVP_DATA = {
           ],
           "aura_rules": [],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -7101,8 +7102,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -7165,8 +7166,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -7226,8 +7227,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -7288,8 +7289,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -7350,8 +7351,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -7412,8 +7413,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -7473,8 +7474,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -7538,8 +7539,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -7650,8 +7651,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -7732,8 +7733,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -7793,8 +7794,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -7857,8 +7858,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -7919,8 +7920,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -7996,7 +7997,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 156910,
           "source_spell_id": 156910,
           "effect_index": 6,
-          "effect_text": "Apply Aura (6) | Periodic Heal (8): every 3 seconds (SP mod: 0.33)",
+          "effect_text": "Apply Aura: Periodic Heal",
           "base_value": null,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": "periodic",
@@ -8019,11 +8020,10 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "simc",
-            "drustvar"
+            "wowhead"
           ],
           "source_notes": [],
-          "confidence": "high"
+          "confidence": "medium"
         },
         {
           "display_formulas": [],
@@ -8093,8 +8093,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -8211,8 +8211,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -8272,8 +8272,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -8335,8 +8335,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -8500,8 +8500,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -8679,8 +8679,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -8742,8 +8742,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -8943,8 +8943,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -9006,8 +9006,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -9165,8 +9165,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -9228,8 +9228,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -9309,8 +9309,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -9443,8 +9443,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -9505,8 +9505,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -9564,8 +9564,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -9624,8 +9624,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -9683,8 +9683,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -9744,8 +9744,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -9805,8 +9805,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -9866,8 +9866,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -9923,8 +9923,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -9999,8 +9999,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -10056,8 +10056,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -10159,8 +10159,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -10220,8 +10220,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -10282,8 +10282,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -10326,16 +10326,6 @@ window.WOW_PVP_DATA = {
       "render_status": "CHANGED",
       "changes": [
         {
-          "start": 170,
-          "end": 172,
-          "old_token": "25",
-          "new_token": "15",
-          "kind": "percent_value",
-          "effect_indexes": [
-            3
-          ]
-        },
-        {
           "start": 112,
           "end": 118,
           "old_token": "109.44",
@@ -10353,6 +10343,16 @@ window.WOW_PVP_DATA = {
           "kind": "spell_power_coefficient",
           "effect_indexes": [
             2
+          ]
+        },
+        {
+          "start": 170,
+          "end": 172,
+          "old_token": "25",
+          "new_token": "15",
+          "kind": "percent_value",
+          "effect_indexes": [
+            3
           ]
         }
       ],
@@ -10405,76 +10405,6 @@ window.WOW_PVP_DATA = {
           "baseline_effective_factor": null,
           "baseline_modifiers": [],
           "unmodified_base_value": null,
-          "coefficient_based": false,
-          "simc_sp_coefficient": null,
-          "simc_ap_coefficient": null,
-          "effect_origin": "DIRECT",
-          "dependency_kind": null,
-          "talent_spell_id": 156322,
-          "source_spell_id": 156322,
-          "effect_index": 3,
-          "effect_text": "Dummy (3)",
-          "base_value": 25.0,
-          "spell_pvp_multiplier": 0.6,
-          "amount_kind": null,
-          "aura_factor": 1.0,
-          "final_pvp_multiplier": 0.6,
-          "final_pvp_value": 15.0,
-          "is_final_pvp_modified": true,
-          "dependency_path": [],
-          "dependency_relations": [],
-          "aura_rules": [],
-          "sources": [
-            "simc_generated",
-            "drustvar",
-            "simc"
-          ],
-          "source_notes": [],
-          "confidence": "high"
-        },
-        {
-          "display_formulas": [],
-          "conditional_display_formulas": [],
-          "scaled_base_value": null,
-          "scaled_final_pvp_value": null,
-          "baseline_effective_factor": null,
-          "baseline_modifiers": [],
-          "unmodified_base_value": null,
-          "coefficient_based": false,
-          "simc_sp_coefficient": null,
-          "simc_ap_coefficient": null,
-          "effect_origin": "DIRECT",
-          "dependency_kind": null,
-          "talent_spell_id": 156322,
-          "source_spell_id": 156322,
-          "effect_index": 4,
-          "effect_text": "Dummy (3)",
-          "base_value": 35.0,
-          "spell_pvp_multiplier": 0.6,
-          "amount_kind": null,
-          "aura_factor": 1.0,
-          "final_pvp_multiplier": 0.6,
-          "final_pvp_value": 21.0,
-          "is_final_pvp_modified": true,
-          "dependency_path": [],
-          "dependency_relations": [],
-          "aura_rules": [],
-          "sources": [
-            "simc_generated",
-            "drustvar",
-            "simc"
-          ],
-          "source_notes": [],
-          "confidence": "high"
-        },
-        {
-          "display_formulas": [],
-          "conditional_display_formulas": [],
-          "scaled_base_value": null,
-          "scaled_final_pvp_value": null,
-          "baseline_effective_factor": null,
-          "baseline_modifiers": [],
-          "unmodified_base_value": null,
           "coefficient_based": true,
           "simc_sp_coefficient": 0.1368,
           "simc_ap_coefficient": null,
@@ -10483,7 +10413,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 156322,
           "source_spell_id": 156322,
           "effect_index": 1,
-          "effect_text": "Apply Aura (6) | Periodic Heal (8): every 2 seconds (SP mod: 0.1368)",
+          "effect_text": "Apply Aura: Periodic Heal",
           "base_value": null,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": "periodic",
@@ -10516,12 +10446,10 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "simc",
-            "drustvar",
-            "simc_generated"
+            "wowhead"
           ],
           "source_notes": [],
-          "confidence": "high"
+          "confidence": "medium"
         },
         {
           "display_formulas": [],
@@ -10539,7 +10467,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 156322,
           "source_spell_id": 156322,
           "effect_index": 2,
-          "effect_text": "Direct Heal (10) (SP mod: 3.78)",
+          "effect_text": "Heal (SP mod: 3.78)",
           "base_value": null,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": "direct",
@@ -10572,12 +10500,78 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "simc",
-            "drustvar",
-            "simc_generated"
+            "wowhead"
           ],
           "source_notes": [],
-          "confidence": "high"
+          "confidence": "medium"
+        },
+        {
+          "display_formulas": [],
+          "conditional_display_formulas": [],
+          "scaled_base_value": null,
+          "scaled_final_pvp_value": null,
+          "baseline_effective_factor": null,
+          "baseline_modifiers": [],
+          "unmodified_base_value": null,
+          "coefficient_based": false,
+          "simc_sp_coefficient": null,
+          "simc_ap_coefficient": null,
+          "effect_origin": "DIRECT",
+          "dependency_kind": null,
+          "talent_spell_id": 156322,
+          "source_spell_id": 156322,
+          "effect_index": 3,
+          "effect_text": "Dummy",
+          "base_value": 25.0,
+          "spell_pvp_multiplier": 0.6,
+          "amount_kind": null,
+          "aura_factor": 1.0,
+          "final_pvp_multiplier": 0.6,
+          "final_pvp_value": 15.0,
+          "is_final_pvp_modified": true,
+          "dependency_path": [],
+          "dependency_relations": [],
+          "aura_rules": [],
+          "sources": [
+            "wowhead",
+            "simc"
+          ],
+          "source_notes": [],
+          "confidence": "ambiguous"
+        },
+        {
+          "display_formulas": [],
+          "conditional_display_formulas": [],
+          "scaled_base_value": null,
+          "scaled_final_pvp_value": null,
+          "baseline_effective_factor": null,
+          "baseline_modifiers": [],
+          "unmodified_base_value": null,
+          "coefficient_based": false,
+          "simc_sp_coefficient": null,
+          "simc_ap_coefficient": null,
+          "effect_origin": "DIRECT",
+          "dependency_kind": null,
+          "talent_spell_id": 156322,
+          "source_spell_id": 156322,
+          "effect_index": 4,
+          "effect_text": "Dummy",
+          "base_value": 35.0,
+          "spell_pvp_multiplier": 0.6,
+          "amount_kind": null,
+          "aura_factor": 1.0,
+          "final_pvp_multiplier": 0.6,
+          "final_pvp_value": 21.0,
+          "is_final_pvp_modified": true,
+          "dependency_path": [],
+          "dependency_relations": [],
+          "aura_rules": [],
+          "sources": [
+            "wowhead",
+            "simc"
+          ],
+          "source_notes": [],
+          "confidence": "ambiguous"
         }
       ],
       "render_effect_count": 4,
@@ -10595,8 +10589,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -10656,8 +10650,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -10717,8 +10711,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -10891,8 +10885,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -10952,8 +10946,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -11013,8 +11007,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -11074,8 +11068,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -11231,8 +11225,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -11292,8 +11286,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -11353,8 +11347,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -11414,8 +11408,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -11475,8 +11469,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -11536,8 +11530,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -11671,8 +11665,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -11818,8 +11812,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -11879,8 +11873,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -11940,8 +11934,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -12001,8 +11995,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -12063,7 +12057,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 433106,
           "source_spell_id": 137028,
           "effect_index": 5,
-          "effect_text": "Apply Aura (6) | Modify Auto Attack Damage Done% (344)",
+          "effect_text": "Apply Aura: Mod Auto Attack Damage %",
           "base_value": 350.0,
           "spell_pvp_multiplier": 0.57,
           "amount_kind": null,
@@ -12080,11 +12074,12 @@ window.WOW_PVP_DATA = {
           ],
           "aura_rules": [],
           "sources": [
+            "wowhead",
             "simc",
             "simc_generated"
           ],
           "source_notes": [],
-          "confidence": "medium"
+          "confidence": "high"
         }
       ],
       "render_effect_count": 0,
@@ -12102,8 +12097,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -12163,8 +12158,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -12224,8 +12219,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -12285,8 +12280,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -12346,8 +12341,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -12407,8 +12402,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -12468,8 +12463,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -12529,8 +12524,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -12663,8 +12658,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -12724,8 +12719,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -12866,8 +12861,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -12927,8 +12922,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -12988,8 +12983,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Paladin",
         "class_id": 2,
         "spec_name": "Holy",
@@ -14860,46 +14855,6 @@ window.WOW_PVP_DATA = {
   "source_warnings": [
     {
       "source": "wowhead",
-      "spell_id": 146956,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=146956'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 156322,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=156322'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 156910,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=156910'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 157047,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=157047'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 183416,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=183416'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 190784,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=190784'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 196926,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=196926'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 197446,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=197446'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
       "spell_id": 199422,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=199422'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
@@ -15537,36 +15492,6 @@ window.WOW_PVP_DATA = {
       "source": "wowhead",
       "spell_id": 1289728,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=1289728'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 115675,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115675'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 123830,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=123830'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 137026,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=137026'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 137028,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=137028'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 157128,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=157128'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 183997,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=183997'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -16618,7 +16543,7 @@ window.WOW_PVP_DATA = {
   },
   "spellbook_inventory": {
     "build": "12.1.7.71401",
-    "source_ref": "970cd0d5542838e7a4bf8984bb5bf1472215362a",
+    "source_ref": "8845492f54f3bf191ad79c09491c0c69d034ab28",
     "baseline_spell_ids": [
       498,
       642,
@@ -20271,7 +20196,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "paladin-holy",
-  "generated_at": "2026-12-12T10:08:30.946060+00:00",
+  "generated_at": "2026-12-13T05:17:31.913648+00:00",
   "validation": {
     "abilities": 11,
     "abilities_with_pvp_mechanics": 11,
@@ -20286,35 +20211,35 @@ window.WOW_PVP_DATA = {
     ],
     "verification_status": "VERIFIED",
     "fetch_error_count": 0,
-    "source_warning_count": 177,
+    "source_warning_count": 163,
     "unresolved_count": 0,
     "review_required_count": 0,
     "fetch_error_examples": [],
     "source_warning_examples": [
       {
         "source": "wowhead",
-        "spell_id": 146956,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=146956'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+        "spell_id": 199422,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=199422'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       },
       {
         "source": "wowhead",
-        "spell_id": 156322,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=156322'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+        "spell_id": 200025,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=200025'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       },
       {
         "source": "wowhead",
-        "spell_id": 156910,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=156910'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+        "spell_id": 200430,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=200430'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       },
       {
         "source": "wowhead",
-        "spell_id": 157047,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=157047'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+        "spell_id": 204054,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=204054'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       },
       {
         "source": "wowhead",
-        "spell_id": 183416,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=183416'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+        "spell_id": 223817,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=223817'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       }
     ],
     "unresolved_examples": [],
@@ -20322,12 +20247,12 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "343b8f986062bb82560c575932ce8cd040997352643f2459d6ff84a7a03eed28",
-    "captured_at": "2026-12-12T09:54:23.209561+00:00",
+    "snapshot_hash": "770294e07868a75c8293e12dcbda75bee03034956d259e5266038b6ab45e5f5f",
+    "captured_at": "2026-12-13T04:51:08.411840+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
-    "evidence_hash": "3ba3a5efbac6dd5541ce8cf61e8f924686abcef12141f4b6e6b86ae745f9ff7a"
+    "evidence_hash": "322ce42ce147281a38bb9763c7113bed66e7e941d80829a327dd667521e1e5c5"
   },
   "coverage": {
     "schema": 1,
@@ -22441,27 +22366,6 @@ window.WOW_PVP_DATA = {
           "talents",
           102533,
           156910,
-          156910,
-          6
-        ],
-        "amount_kind": "periodic",
-        "values": {
-          "base_value": 0,
-          "spell_pvp_multiplier": 1.0,
-          "aura_factor": 0.62,
-          "final_pvp_multiplier": 0.62,
-          "final_pvp_value": null,
-          "simc_sp_coefficient": 0.33,
-          "simc_ap_coefficient": null,
-          "scaled_base_value": null,
-          "scaled_final_pvp_value": null
-        }
-      },
-      {
-        "key": [
-          "talents",
-          102533,
-          156910,
           53563,
           5
         ],
@@ -23093,48 +22997,6 @@ window.WOW_PVP_DATA = {
           117692,
           156322,
           156322,
-          1
-        ],
-        "amount_kind": "periodic",
-        "values": {
-          "base_value": 0,
-          "spell_pvp_multiplier": 1.0,
-          "aura_factor": 0.744,
-          "final_pvp_multiplier": 0.744,
-          "final_pvp_value": null,
-          "simc_sp_coefficient": 0.1368,
-          "simc_ap_coefficient": null,
-          "scaled_base_value": null,
-          "scaled_final_pvp_value": null
-        }
-      },
-      {
-        "key": [
-          "talents",
-          117692,
-          156322,
-          156322,
-          2
-        ],
-        "amount_kind": "direct",
-        "values": {
-          "base_value": 0,
-          "spell_pvp_multiplier": 1.0,
-          "aura_factor": 0.744,
-          "final_pvp_multiplier": 0.744,
-          "final_pvp_value": null,
-          "simc_sp_coefficient": 3.78,
-          "simc_ap_coefficient": null,
-          "scaled_base_value": null,
-          "scaled_final_pvp_value": null
-        }
-      },
-      {
-        "key": [
-          "talents",
-          117692,
-          156322,
-          156322,
           3
         ],
         "amount_kind": null,
@@ -23697,6 +23559,6 @@ window.WOW_PVP_DATA = {
         }
       }
     ],
-    "independent_hash": "0f6a883434f8ae1645ac54367d624cf4e336e71c3831e7dbf483bf11080cbe9c"
+    "independent_hash": "77760071a16c487b48664549d1dd6533c8bf9a2ffc3138b64dd96f30c8e42bbf"
   }
 };

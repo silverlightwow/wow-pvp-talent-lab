@@ -18,8 +18,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -77,8 +77,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -262,8 +262,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -321,8 +321,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -384,8 +384,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -447,8 +447,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -510,8 +510,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -572,8 +572,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -740,8 +740,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -823,8 +823,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -884,8 +884,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -945,8 +945,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -1028,8 +1028,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -1089,8 +1089,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -1272,8 +1272,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -1333,8 +1333,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -1396,8 +1396,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -1468,8 +1468,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -1588,8 +1588,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -1651,8 +1651,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -1714,8 +1714,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -1775,8 +1775,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -1839,8 +1839,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -1900,8 +1900,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -1965,8 +1965,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -2026,8 +2026,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -2090,8 +2090,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -2151,8 +2151,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -2215,8 +2215,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -2279,8 +2279,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -2340,8 +2340,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -2461,8 +2461,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -2522,8 +2522,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -2585,8 +2585,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -2649,8 +2649,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -2712,8 +2712,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -2773,8 +2773,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -2836,8 +2836,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -2899,8 +2899,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -2960,8 +2960,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -3042,8 +3042,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -3105,8 +3105,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -3266,8 +3266,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -3436,8 +3436,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -3496,8 +3496,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -3556,8 +3556,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -3677,8 +3677,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -3737,8 +3737,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -3798,8 +3798,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -3859,8 +3859,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -3921,8 +3921,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -3983,8 +3983,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -4046,8 +4046,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -4127,8 +4127,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -4208,8 +4208,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -4271,8 +4271,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -4333,8 +4333,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -4394,8 +4394,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -4457,8 +4457,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -4521,8 +4521,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -4584,8 +4584,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -4645,8 +4645,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -4707,8 +4707,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -4771,8 +4771,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -4835,8 +4835,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -4897,8 +4897,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -4960,8 +4960,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -5022,8 +5022,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -5086,8 +5086,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -5148,8 +5148,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -5213,8 +5213,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -5274,8 +5274,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -5339,8 +5339,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -5401,8 +5401,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -5463,8 +5463,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -5524,8 +5524,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -5589,8 +5589,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -5650,8 +5650,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -5712,8 +5712,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -5773,8 +5773,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -5835,8 +5835,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -5894,8 +5894,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -5956,8 +5956,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -6017,8 +6017,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -6076,8 +6076,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -6135,8 +6135,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -6194,8 +6194,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -6253,8 +6253,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -6310,8 +6310,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -6386,8 +6386,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -6443,8 +6443,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -6652,8 +6652,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -6799,8 +6799,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -6962,8 +6962,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -7195,8 +7195,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -7256,8 +7256,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -7317,8 +7317,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -7378,8 +7378,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -7439,8 +7439,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -7500,8 +7500,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -7561,8 +7561,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -7622,8 +7622,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -7683,8 +7683,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -7744,8 +7744,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -7805,8 +7805,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -7866,8 +7866,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -7984,8 +7984,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -8138,8 +8138,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -8199,8 +8199,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -8260,8 +8260,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -8388,8 +8388,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -8449,8 +8449,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -8510,8 +8510,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -8571,8 +8571,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -8632,8 +8632,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -8693,8 +8693,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -8754,8 +8754,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -8877,8 +8877,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -8938,8 +8938,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -9046,8 +9046,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -9107,8 +9107,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -9168,8 +9168,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -9229,8 +9229,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -9520,8 +9520,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -9783,8 +9783,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Death Knight",
         "class_id": 6,
         "spec_name": "Blood",
@@ -10164,7 +10164,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 47541,
           "source_spell_id": 191587,
           "effect_index": 1,
-          "effect_text": "Apply Aura (6) | Periodic Damage (3): shadow every 3 seconds | Attributes: Add Target (Dest) Combat Reach to AOE (11) (AP mod: 0.253568)",
+          "effect_text": "Apply Aura: Periodic Damage (127)",
           "base_value": null,
           "spell_pvp_multiplier": 0.952,
           "amount_kind": "periodic",
@@ -10183,8 +10183,9 @@ window.WOW_PVP_DATA = {
           ],
           "aura_rules": [],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -10631,26 +10632,6 @@ window.WOW_PVP_DATA = {
     ]
   },
   "source_warnings": [
-    {
-      "source": "wowhead",
-      "spell_id": 194662,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=194662'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 194878,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=194878'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 195182,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=195182'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 195679,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=195679'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
     {
       "source": "wowhead",
       "spell_id": 205723,
@@ -11190,36 +11171,6 @@ window.WOW_PVP_DATA = {
       "source": "wowhead",
       "spell_id": 1280658,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=1280658'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 137005,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=137005'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 161797,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=161797'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 191587,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=191587'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 195292,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=195292'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 195621,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=195621'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 197147,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=197147'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -12152,7 +12103,7 @@ window.WOW_PVP_DATA = {
   },
   "spellbook_inventory": {
     "build": "12.1.7.71401",
-    "source_ref": "970cd0d5542838e7a4bf8984bb5bf1472215362a",
+    "source_ref": "8845492f54f3bf191ad79c09491c0c69d034ab28",
     "baseline_spell_ids": [
       3714,
       43265,
@@ -14878,7 +14829,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "death-knight-blood",
-  "generated_at": "2026-12-12T10:04:45.238310+00:00",
+  "generated_at": "2026-12-13T05:13:18.669869+00:00",
   "validation": {
     "abilities": 3,
     "abilities_with_pvp_mechanics": 3,
@@ -14893,35 +14844,35 @@ window.WOW_PVP_DATA = {
     ],
     "verification_status": "VERIFIED",
     "fetch_error_count": 0,
-    "source_warning_count": 137,
+    "source_warning_count": 127,
     "unresolved_count": 0,
     "review_required_count": 0,
     "fetch_error_examples": [],
     "source_warning_examples": [
       {
         "source": "wowhead",
-        "spell_id": 194662,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=194662'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-      },
-      {
-        "source": "wowhead",
-        "spell_id": 194878,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=194878'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-      },
-      {
-        "source": "wowhead",
-        "spell_id": 195182,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=195182'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-      },
-      {
-        "source": "wowhead",
-        "spell_id": 195679,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=195679'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-      },
-      {
-        "source": "wowhead",
         "spell_id": 205723,
         "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=205723'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      },
+      {
+        "source": "wowhead",
+        "spell_id": 205727,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=205727'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      },
+      {
+        "source": "wowhead",
+        "spell_id": 206930,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=206930'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      },
+      {
+        "source": "wowhead",
+        "spell_id": 206967,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=206967'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      },
+      {
+        "source": "wowhead",
+        "spell_id": 206974,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=206974'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       }
     ],
     "unresolved_examples": [],
@@ -14929,12 +14880,12 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "343b8f986062bb82560c575932ce8cd040997352643f2459d6ff84a7a03eed28",
-    "captured_at": "2026-12-12T09:54:23.209561+00:00",
+    "snapshot_hash": "770294e07868a75c8293e12dcbda75bee03034956d259e5266038b6ab45e5f5f",
+    "captured_at": "2026-12-13T04:51:08.411840+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
-    "evidence_hash": "b1ed3d2a7b997c7ae77a0420c0dfa51bbdcea7a9e1bd4845a2b5a1b6c0213bd7"
+    "evidence_hash": "8504ffdbd2573c682932aaf3714047ce40c38dba28456613b78f5ed9387ea985"
   },
   "coverage": {
     "schema": 1,

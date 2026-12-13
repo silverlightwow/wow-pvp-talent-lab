@@ -18,8 +18,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -180,8 +180,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -287,8 +287,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -349,8 +349,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -412,8 +412,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -541,8 +541,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -603,8 +603,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -793,8 +793,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -929,8 +929,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -988,8 +988,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -1117,8 +1117,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -1286,8 +1286,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -1345,8 +1345,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -1410,8 +1410,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -1620,8 +1620,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -1684,8 +1684,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -1747,8 +1747,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -1877,8 +1877,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -1936,8 +1936,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -2056,8 +2056,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -2115,8 +2115,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -2178,8 +2178,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -2423,8 +2423,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -2668,8 +2668,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -2727,8 +2727,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -2790,8 +2790,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -2853,8 +2853,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -2916,8 +2916,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -3036,8 +3036,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -3098,8 +3098,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -3180,8 +3180,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -3300,8 +3300,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -3382,8 +3382,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -3443,8 +3443,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -3507,8 +3507,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -3570,8 +3570,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -3631,8 +3631,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -3713,8 +3713,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -3795,8 +3795,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -3877,8 +3877,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -3914,20 +3914,30 @@ window.WOW_PVP_DATA = {
         ]
       },
       "pve_tooltip": "Every 20 Rage you spend reduces the remaining cooldown on Avatar and Shield Wall by 1 sec.",
-      "pvp_tooltip": "Every 20 Rage you spend reduces the remaining cooldown on Avatar and Shield Wall by 1 sec.",
-      "tooltip_changed": false,
-      "render_status": "UNCHANGED",
-      "changes": [],
+      "pvp_tooltip": "Every 10 Rage you spend reduces the remaining cooldown on Avatar and Shield Wall by 1 sec.",
+      "tooltip_changed": true,
+      "render_status": "CHANGED",
+      "changes": [
+        {
+          "start": 6,
+          "end": 8,
+          "old_token": "20",
+          "new_token": "10",
+          "kind": "ordinary_value",
+          "effect_indexes": [
+            3
+          ]
+        }
+      ],
       "diagnostics": [
         {
           "effect_indexes": [
             3
           ],
-          "status": "OTHER_SPEC_BRANCH",
+          "status": "APPLIED",
           "kind": "ordinary_value",
-          "old": 20.0,
-          "new": 10.0,
-          "full_tooltip_match_count": 1
+          "old": "20",
+          "new": "10"
         }
       ],
       "has_pvp_mechanics": true,
@@ -3948,7 +3958,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 152278,
           "source_spell_id": 152278,
           "effect_index": 3,
-          "effect_text": "Apply Aura (6) | Dummy (4)",
+          "effect_text": "Apply Aura: Dummy",
           "base_value": 20.0,
           "spell_pvp_multiplier": 0.5,
           "amount_kind": null,
@@ -3960,9 +3970,9 @@ window.WOW_PVP_DATA = {
           "dependency_relations": [],
           "aura_rules": [],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
-            "simc_generated"
+            "simc"
           ],
           "source_notes": [],
           "confidence": "high"
@@ -3983,8 +3993,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -4237,8 +4247,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -4297,8 +4307,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -4356,8 +4366,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -4416,8 +4426,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -4514,8 +4524,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -4643,8 +4653,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -4705,8 +4715,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -4766,8 +4776,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -4827,8 +4837,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -4962,8 +4972,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -5021,8 +5031,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -5150,8 +5160,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -5209,8 +5219,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -5271,8 +5281,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -5330,8 +5340,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -5393,8 +5403,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -5452,8 +5462,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -5513,8 +5523,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -5572,8 +5582,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -5631,8 +5641,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -5693,8 +5703,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -5755,8 +5765,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -5817,8 +5827,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -5876,8 +5886,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -5938,8 +5948,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -6000,8 +6010,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -6062,8 +6072,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -6194,8 +6204,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -6256,8 +6266,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -6339,8 +6349,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -6401,8 +6411,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -6533,8 +6543,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -6596,8 +6606,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -6659,8 +6669,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -6718,8 +6728,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -6781,8 +6791,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -6840,8 +6850,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -7032,8 +7042,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -7091,8 +7101,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -7153,8 +7163,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -7214,8 +7224,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -7338,8 +7348,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -7397,8 +7407,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -7679,8 +7689,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -7740,8 +7750,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -7799,8 +7809,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -7880,7 +7890,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 228920,
           "source_spell_id": 156287,
           "effect_index": 1,
-          "effect_text": "School Damage (2): physical (AP mod: 1.79276)",
+          "effect_text": "School Damage (Physical) (AP mod: 1.79276 )",
           "base_value": null,
           "spell_pvp_multiplier": 1.3,
           "amount_kind": "direct",
@@ -7908,8 +7918,9 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -7931,8 +7942,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -8120,8 +8131,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -8196,8 +8207,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -8315,8 +8326,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -8450,8 +8461,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -8511,8 +8522,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -8645,8 +8656,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -8706,8 +8717,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -8767,8 +8778,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -8901,8 +8912,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -8962,8 +8973,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -9023,8 +9034,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -9084,8 +9095,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -9145,8 +9156,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -9206,8 +9217,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -9267,8 +9278,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -9382,8 +9393,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -9443,8 +9454,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -9504,8 +9515,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -9606,8 +9617,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -9667,8 +9678,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -9729,8 +9740,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -10027,8 +10038,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -10088,8 +10099,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -10211,8 +10222,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -10334,8 +10345,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -10395,8 +10406,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -10456,8 +10467,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -10517,8 +10528,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -10619,8 +10630,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -10721,8 +10732,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -10782,8 +10793,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -10843,8 +10854,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -10904,8 +10915,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -11067,8 +11078,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -11169,8 +11180,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -11287,8 +11298,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -11410,8 +11421,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Warrior",
         "class_id": 1,
         "spec_name": "Protection",
@@ -11552,7 +11563,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 100,
           "source_spell_id": 126664,
           "effect_index": 1,
-          "effect_text": "School Damage (2): physical (AP mod: 0.21)",
+          "effect_text": "School Damage (Physical) (AP mod: 0.21 )",
           "base_value": null,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": "direct",
@@ -11580,12 +11591,11 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "simc",
-            "drustvar",
+            "wowhead",
             "simc_generated"
           ],
           "source_notes": [],
-          "confidence": "high"
+          "confidence": "medium"
         }
       ],
       "render_effect_count": 0,
@@ -13002,16 +13012,6 @@ window.WOW_PVP_DATA = {
   "source_warnings": [
     {
       "source": "wowhead",
-      "spell_id": 152278,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=152278'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 190456,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=190456'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
       "spell_id": 202095,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=202095'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
@@ -13539,36 +13539,6 @@ window.WOW_PVP_DATA = {
       "source": "wowhead",
       "spell_id": 1280961,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=1280961'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 123829,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=123829'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 126664,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=126664'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 137047,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=137047'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 156287,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=156287'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 161798,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=161798'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 163201,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=163201'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -14587,7 +14557,7 @@ window.WOW_PVP_DATA = {
   },
   "spellbook_inventory": {
     "build": "12.1.7.71401",
-    "source_ref": "970cd0d5542838e7a4bf8984bb5bf1472215362a",
+    "source_ref": "8845492f54f3bf191ad79c09491c0c69d034ab28",
     "baseline_spell_ids": [
       71,
       100,
@@ -17418,12 +17388,12 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "warrior-protection",
-  "generated_at": "2026-12-12T10:11:59.278622+00:00",
+  "generated_at": "2026-12-13T05:20:59.838828+00:00",
   "validation": {
     "abilities": 11,
     "abilities_with_pvp_mechanics": 11,
     "talents": 125,
-    "changed_tooltips": 32,
+    "changed_tooltips": 33,
     "talents_with_pvp_mechanics": 43,
     "unique_nodes": 108,
     "tree_build": "12.1.7.71401",
@@ -17433,21 +17403,11 @@ window.WOW_PVP_DATA = {
     ],
     "verification_status": "VERIFIED",
     "fetch_error_count": 0,
-    "source_warning_count": 149,
+    "source_warning_count": 141,
     "unresolved_count": 0,
     "review_required_count": 0,
     "fetch_error_examples": [],
     "source_warning_examples": [
-      {
-        "source": "wowhead",
-        "spell_id": 152278,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=152278'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-      },
-      {
-        "source": "wowhead",
-        "spell_id": 190456,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=190456'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-      },
       {
         "source": "wowhead",
         "spell_id": 202095,
@@ -17462,6 +17422,16 @@ window.WOW_PVP_DATA = {
         "source": "wowhead",
         "spell_id": 202168,
         "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=202168'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      },
+      {
+        "source": "wowhead",
+        "spell_id": 202560,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=202560'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      },
+      {
+        "source": "wowhead",
+        "spell_id": 202603,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=202603'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       }
     ],
     "unresolved_examples": [],
@@ -17469,12 +17439,12 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "343b8f986062bb82560c575932ce8cd040997352643f2459d6ff84a7a03eed28",
-    "captured_at": "2026-12-12T09:54:23.209561+00:00",
+    "snapshot_hash": "770294e07868a75c8293e12dcbda75bee03034956d259e5266038b6ab45e5f5f",
+    "captured_at": "2026-12-13T04:51:08.411840+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
-    "evidence_hash": "0233a1f0350ae36ab68e4fecd33c651c4f2fd4845f7aec86c8ef8f88e902e1e0"
+    "evidence_hash": "70639b2ecc0c75a5ca4e709838b207d137d76278365b321b1326fd7df1cb4a36"
   },
   "coverage": {
     "schema": 1,

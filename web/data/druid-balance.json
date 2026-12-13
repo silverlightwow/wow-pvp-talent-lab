@@ -18,8 +18,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -137,8 +137,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -256,8 +256,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -374,8 +374,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -475,7 +475,7 @@
           "talent_spell_id": 194153,
           "source_spell_id": 194153,
           "effect_index": 1,
-          "effect_text": "School Damage (2): arcane (SP mod: 1.218)",
+          "effect_text": "School Damage (Arcane) (SP mod: 1.218)",
           "base_value": null,
           "spell_pvp_multiplier": 1.3,
           "amount_kind": "direct",
@@ -498,9 +498,9 @@
             }
           ],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
-            "simc_generated"
+            "simc"
           ],
           "source_notes": [],
           "confidence": "high"
@@ -521,8 +521,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -580,8 +580,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -643,8 +643,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -707,8 +707,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -768,8 +768,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -893,8 +893,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -1088,8 +1088,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -1153,8 +1153,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -1217,8 +1217,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -1280,7 +1280,7 @@
           "talent_spell_id": 24858,
           "source_spell_id": 191037,
           "effect_index": 1,
-          "effect_text": "School Damage (2): astral (SP mod: 0.27)",
+          "effect_text": "School Damage (Nature, Arcane) (SP mod: 0.27)",
           "base_value": null,
           "spell_pvp_multiplier": 0.833,
           "amount_kind": "direct",
@@ -1314,8 +1314,9 @@
             }
           ],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -1337,8 +1338,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -1397,8 +1398,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -1481,8 +1482,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -1540,8 +1541,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -1605,8 +1606,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -1666,8 +1667,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -1750,8 +1751,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -1950,57 +1951,6 @@
           "baseline_modifiers": [],
           "unmodified_base_value": null,
           "coefficient_based": true,
-          "simc_sp_coefficient": 0.184,
-          "simc_ap_coefficient": null,
-          "effect_origin": "DEPENDENCY",
-          "dependency_kind": "REFERENCED",
-          "talent_spell_id": 93402,
-          "source_spell_id": 164815,
-          "effect_index": 2,
-          "effect_text": "Apply Aura (6) | Periodic Damage (3): nature every 2 seconds (SP mod: 0.184)",
-          "base_value": null,
-          "spell_pvp_multiplier": 1.33,
-          "amount_kind": "periodic",
-          "aura_factor": 0.8,
-          "final_pvp_multiplier": 1.064,
-          "final_pvp_value": null,
-          "is_final_pvp_modified": true,
-          "dependency_path": [
-            93402,
-            164815
-          ],
-          "dependency_relations": [
-            "tooltip_value_ref"
-          ],
-          "aura_rules": [
-            {
-              "aura_spell_id": 1256996,
-              "game_effect_id": 1266735,
-              "amount_kind": "periodic",
-              "value_pct": -20.0,
-              "factor": 0.8,
-              "label_id": null,
-              "build": "12.1.5.70783",
-              "source": "drustvar"
-            }
-          ],
-          "sources": [
-            "simc",
-            "drustvar",
-            "simc_generated"
-          ],
-          "source_notes": [],
-          "confidence": "high"
-        },
-        {
-          "display_formulas": [],
-          "conditional_display_formulas": [],
-          "scaled_base_value": null,
-          "scaled_final_pvp_value": null,
-          "baseline_effective_factor": null,
-          "baseline_modifiers": [],
-          "unmodified_base_value": null,
-          "coefficient_based": true,
           "simc_sp_coefficient": 0.212,
           "simc_ap_coefficient": null,
           "effect_origin": "DEPENDENCY",
@@ -2008,7 +1958,7 @@
           "talent_spell_id": 93402,
           "source_spell_id": 164815,
           "effect_index": 1,
-          "effect_text": "School Damage (2): nature (SP mod: 0.212)",
+          "effect_text": "School Damage (Nature) (SP mod: 0.212)",
           "base_value": null,
           "spell_pvp_multiplier": 1.33,
           "amount_kind": "direct",
@@ -2036,8 +1986,61 @@
             }
           ],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
+            "simc_generated"
+          ],
+          "source_notes": [],
+          "confidence": "high"
+        },
+        {
+          "display_formulas": [],
+          "conditional_display_formulas": [],
+          "scaled_base_value": null,
+          "scaled_final_pvp_value": null,
+          "baseline_effective_factor": null,
+          "baseline_modifiers": [],
+          "unmodified_base_value": null,
+          "coefficient_based": true,
+          "simc_sp_coefficient": 0.184,
+          "simc_ap_coefficient": null,
+          "effect_origin": "DEPENDENCY",
+          "dependency_kind": "REFERENCED",
+          "talent_spell_id": 93402,
+          "source_spell_id": 164815,
+          "effect_index": 2,
+          "effect_text": "Apply Aura: Periodic Damage",
+          "base_value": null,
+          "spell_pvp_multiplier": 1.33,
+          "amount_kind": "periodic",
+          "aura_factor": 0.8,
+          "final_pvp_multiplier": 1.064,
+          "final_pvp_value": null,
+          "is_final_pvp_modified": true,
+          "dependency_path": [
+            93402,
+            164815
+          ],
+          "dependency_relations": [
+            "tooltip_value_ref"
+          ],
+          "aura_rules": [
+            {
+              "aura_spell_id": 1256996,
+              "game_effect_id": 1266735,
+              "amount_kind": "periodic",
+              "value_pct": -20.0,
+              "factor": 0.8,
+              "label_id": null,
+              "build": "12.1.5.70783",
+              "source": "drustvar"
+            }
+          ],
+          "sources": [
+            "wowhead",
+            "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -2059,8 +2062,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -2118,8 +2121,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -2182,8 +2185,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -2241,8 +2244,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -2306,8 +2309,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -2367,8 +2370,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -2431,8 +2434,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -2495,8 +2498,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -2557,8 +2560,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -2619,8 +2622,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -2683,8 +2686,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -2743,8 +2746,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -2804,8 +2807,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -2866,8 +2869,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -2945,8 +2948,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -3008,8 +3011,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -3068,8 +3071,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -3193,8 +3196,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -3254,8 +3257,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -3315,8 +3318,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -3379,8 +3382,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -3438,8 +3441,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -3497,8 +3500,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -3579,8 +3582,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -3638,8 +3641,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -3697,8 +3700,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -3756,8 +3759,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -3820,8 +3823,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -3879,8 +3882,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -3938,8 +3941,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -3997,8 +4000,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -4058,8 +4061,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -4119,8 +4122,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -4180,8 +4183,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -4241,8 +4244,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -4300,8 +4303,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -4378,8 +4381,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -4437,8 +4440,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -4499,8 +4502,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -4605,8 +4608,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -4707,8 +4710,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -4842,8 +4845,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -4904,8 +4907,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -4966,8 +4969,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -5030,8 +5033,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -5092,8 +5095,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -5154,8 +5157,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -5217,8 +5220,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -5280,8 +5283,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -5342,8 +5345,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -5404,8 +5407,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -5468,8 +5471,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -5533,8 +5536,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -5597,8 +5600,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -5843,8 +5846,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -6088,8 +6091,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -6149,8 +6152,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -6210,8 +6213,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -6272,8 +6275,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -6370,8 +6373,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -6696,8 +6699,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -6759,8 +6762,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -6895,8 +6898,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -6978,8 +6981,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -7037,8 +7040,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -7099,8 +7102,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -7158,8 +7161,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -7242,8 +7245,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -7304,8 +7307,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -7386,8 +7389,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -7468,8 +7471,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -7529,8 +7532,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -7590,8 +7593,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -7760,8 +7763,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -7823,8 +7826,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -7943,8 +7946,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -8007,8 +8010,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -8071,8 +8074,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -8208,8 +8211,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -8339,8 +8342,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -8455,8 +8458,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -8515,8 +8518,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -8574,8 +8577,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -8634,8 +8637,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -8693,8 +8696,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -8750,8 +8753,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -8826,8 +8829,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -9026,8 +9029,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -9231,8 +9234,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -9292,8 +9295,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -9353,8 +9356,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -9414,8 +9417,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -9475,8 +9478,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -9536,8 +9539,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -9597,8 +9600,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -9652,57 +9655,6 @@
           "baseline_modifiers": [],
           "unmodified_base_value": null,
           "coefficient_based": true,
-          "simc_sp_coefficient": 0.184,
-          "simc_ap_coefficient": null,
-          "effect_origin": "DEPENDENCY",
-          "dependency_kind": "REFERENCED",
-          "talent_spell_id": 429538,
-          "source_spell_id": 164812,
-          "effect_index": 2,
-          "effect_text": "Apply Aura (6) | Periodic Damage (3): arcane every 2 seconds (SP mod: 0.184)",
-          "base_value": null,
-          "spell_pvp_multiplier": 1.33,
-          "amount_kind": "periodic",
-          "aura_factor": 0.8,
-          "final_pvp_multiplier": 1.064,
-          "final_pvp_value": null,
-          "is_final_pvp_modified": true,
-          "dependency_path": [
-            429538,
-            164812
-          ],
-          "dependency_relations": [
-            "tooltip_value_ref"
-          ],
-          "aura_rules": [
-            {
-              "aura_spell_id": 1256996,
-              "game_effect_id": 1266735,
-              "amount_kind": "periodic",
-              "value_pct": -20.0,
-              "factor": 0.8,
-              "label_id": null,
-              "build": "12.1.5.70783",
-              "source": "drustvar"
-            }
-          ],
-          "sources": [
-            "simc",
-            "drustvar",
-            "simc_generated"
-          ],
-          "source_notes": [],
-          "confidence": "high"
-        },
-        {
-          "display_formulas": [],
-          "conditional_display_formulas": [],
-          "scaled_base_value": null,
-          "scaled_final_pvp_value": null,
-          "baseline_effective_factor": null,
-          "baseline_modifiers": [],
-          "unmodified_base_value": null,
-          "coefficient_based": true,
           "simc_sp_coefficient": 0.212,
           "simc_ap_coefficient": null,
           "effect_origin": "DEPENDENCY",
@@ -9710,7 +9662,7 @@
           "talent_spell_id": 429538,
           "source_spell_id": 164812,
           "effect_index": 1,
-          "effect_text": "School Damage (2): arcane (SP mod: 0.212)",
+          "effect_text": "School Damage (Arcane) (SP mod: 0.212)",
           "base_value": null,
           "spell_pvp_multiplier": 1.33,
           "amount_kind": "direct",
@@ -9738,8 +9690,61 @@
             }
           ],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
+            "simc_generated"
+          ],
+          "source_notes": [],
+          "confidence": "high"
+        },
+        {
+          "display_formulas": [],
+          "conditional_display_formulas": [],
+          "scaled_base_value": null,
+          "scaled_final_pvp_value": null,
+          "baseline_effective_factor": null,
+          "baseline_modifiers": [],
+          "unmodified_base_value": null,
+          "coefficient_based": true,
+          "simc_sp_coefficient": 0.184,
+          "simc_ap_coefficient": null,
+          "effect_origin": "DEPENDENCY",
+          "dependency_kind": "REFERENCED",
+          "talent_spell_id": 429538,
+          "source_spell_id": 164812,
+          "effect_index": 2,
+          "effect_text": "Apply Aura: Periodic Damage",
+          "base_value": null,
+          "spell_pvp_multiplier": 1.33,
+          "amount_kind": "periodic",
+          "aura_factor": 0.8,
+          "final_pvp_multiplier": 1.064,
+          "final_pvp_value": null,
+          "is_final_pvp_modified": true,
+          "dependency_path": [
+            429538,
+            164812
+          ],
+          "dependency_relations": [
+            "tooltip_value_ref"
+          ],
+          "aura_rules": [
+            {
+              "aura_spell_id": 1256996,
+              "game_effect_id": 1266735,
+              "amount_kind": "periodic",
+              "value_pct": -20.0,
+              "factor": 0.8,
+              "label_id": null,
+              "build": "12.1.5.70783",
+              "source": "drustvar"
+            }
+          ],
+          "sources": [
+            "wowhead",
+            "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -9761,8 +9766,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -9822,8 +9827,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -9883,8 +9888,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -10001,8 +10006,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -10135,8 +10140,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -10196,8 +10201,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -10257,8 +10262,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -10318,8 +10323,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -10379,8 +10384,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -10548,8 +10553,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -10683,8 +10688,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -10744,8 +10749,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -10805,8 +10810,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -10866,8 +10871,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -10927,8 +10932,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -10988,8 +10993,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -11049,8 +11054,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -11110,8 +11115,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -11171,8 +11176,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -11279,8 +11284,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -11340,8 +11345,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -11401,8 +11406,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -11462,8 +11467,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -11523,8 +11528,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -11584,8 +11589,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -11707,8 +11712,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -11768,8 +11773,8 @@
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T00:07:04.593Z",
-        "content_hash": "98790be2d0910184ef118f358e480a38",
+        "generated_at": "2026-12-11T23:40:37.664Z",
+        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
         "class_name": "Druid",
         "class_id": 11,
         "spec_name": "Balance",
@@ -12109,57 +12114,6 @@
           "baseline_modifiers": [],
           "unmodified_base_value": null,
           "coefficient_based": true,
-          "simc_sp_coefficient": 0.184,
-          "simc_ap_coefficient": null,
-          "effect_origin": "DEPENDENCY",
-          "dependency_kind": "REFERENCED",
-          "talent_spell_id": 8921,
-          "source_spell_id": 164812,
-          "effect_index": 2,
-          "effect_text": "Apply Aura (6) | Periodic Damage (3): arcane every 2 seconds (SP mod: 0.184)",
-          "base_value": null,
-          "spell_pvp_multiplier": 1.33,
-          "amount_kind": "periodic",
-          "aura_factor": 0.8,
-          "final_pvp_multiplier": 1.064,
-          "final_pvp_value": null,
-          "is_final_pvp_modified": true,
-          "dependency_path": [
-            8921,
-            164812
-          ],
-          "dependency_relations": [
-            "tooltip_value_ref"
-          ],
-          "aura_rules": [
-            {
-              "aura_spell_id": 1256996,
-              "game_effect_id": 1266735,
-              "amount_kind": "periodic",
-              "value_pct": -20.0,
-              "factor": 0.8,
-              "label_id": null,
-              "build": "12.1.5.70783",
-              "source": "drustvar"
-            }
-          ],
-          "sources": [
-            "simc",
-            "drustvar",
-            "simc_generated"
-          ],
-          "source_notes": [],
-          "confidence": "high"
-        },
-        {
-          "display_formulas": [],
-          "conditional_display_formulas": [],
-          "scaled_base_value": null,
-          "scaled_final_pvp_value": null,
-          "baseline_effective_factor": null,
-          "baseline_modifiers": [],
-          "unmodified_base_value": null,
-          "coefficient_based": true,
           "simc_sp_coefficient": 0.212,
           "simc_ap_coefficient": null,
           "effect_origin": "DEPENDENCY",
@@ -12167,7 +12121,7 @@
           "talent_spell_id": 8921,
           "source_spell_id": 164812,
           "effect_index": 1,
-          "effect_text": "School Damage (2): arcane (SP mod: 0.212)",
+          "effect_text": "School Damage (Arcane) (SP mod: 0.212)",
           "base_value": null,
           "spell_pvp_multiplier": 1.33,
           "amount_kind": "direct",
@@ -12195,8 +12149,61 @@
             }
           ],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
+            "simc_generated"
+          ],
+          "source_notes": [],
+          "confidence": "high"
+        },
+        {
+          "display_formulas": [],
+          "conditional_display_formulas": [],
+          "scaled_base_value": null,
+          "scaled_final_pvp_value": null,
+          "baseline_effective_factor": null,
+          "baseline_modifiers": [],
+          "unmodified_base_value": null,
+          "coefficient_based": true,
+          "simc_sp_coefficient": 0.184,
+          "simc_ap_coefficient": null,
+          "effect_origin": "DEPENDENCY",
+          "dependency_kind": "REFERENCED",
+          "talent_spell_id": 8921,
+          "source_spell_id": 164812,
+          "effect_index": 2,
+          "effect_text": "Apply Aura: Periodic Damage",
+          "base_value": null,
+          "spell_pvp_multiplier": 1.33,
+          "amount_kind": "periodic",
+          "aura_factor": 0.8,
+          "final_pvp_multiplier": 1.064,
+          "final_pvp_value": null,
+          "is_final_pvp_modified": true,
+          "dependency_path": [
+            8921,
+            164812
+          ],
+          "dependency_relations": [
+            "tooltip_value_ref"
+          ],
+          "aura_rules": [
+            {
+              "aura_spell_id": 1256996,
+              "game_effect_id": 1266735,
+              "amount_kind": "periodic",
+              "value_pct": -20.0,
+              "factor": 0.8,
+              "label_id": null,
+              "build": "12.1.5.70783",
+              "source": "drustvar"
+            }
+          ],
+          "sources": [
+            "wowhead",
+            "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -12847,7 +12854,7 @@
           "talent_spell_id": 190984,
           "source_spell_id": 190984,
           "effect_index": 1,
-          "effect_text": "School Damage (2): nature (SP mod: 1.464)",
+          "effect_text": "School Damage (Nature) (SP mod: 1.464)",
           "base_value": null,
           "spell_pvp_multiplier": 1.464,
           "amount_kind": "direct",
@@ -12870,9 +12877,10 @@
             }
           ],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
-            "simc_generated"
+            "simc_generated",
+            "simc"
           ],
           "source_notes": [],
           "confidence": "high"
@@ -12951,7 +12959,7 @@
           "talent_spell_id": 191034,
           "source_spell_id": 191037,
           "effect_index": 1,
-          "effect_text": "School Damage (2): astral (SP mod: 0.27)",
+          "effect_text": "School Damage (Nature, Arcane) (SP mod: 0.27)",
           "base_value": null,
           "spell_pvp_multiplier": 0.833,
           "amount_kind": "direct",
@@ -12979,8 +12987,9 @@
             }
           ],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -13732,31 +13741,6 @@
   "source_warnings": [
     {
       "source": "wowhead",
-      "spell_id": 131768,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=131768'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 132469,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=132469'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 159286,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=159286'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 192081,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=192081'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 194153,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=194153'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
       "spell_id": 197524,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=197524'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
@@ -14309,46 +14293,6 @@
       "source": "wowhead",
       "spell_id": 1271305,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=1271305'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 125972,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=125972'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 137009,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=137009'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 159456,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=159456'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 164812,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=164812'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 164815,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=164815'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 190984,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=190984'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 191034,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=191034'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 191037,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=191037'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -15337,7 +15281,7 @@
   },
   "spellbook_inventory": {
     "build": "12.1.7.71401",
-    "source_ref": "970cd0d5542838e7a4bf8984bb5bf1472215362a",
+    "source_ref": "8845492f54f3bf191ad79c09491c0c69d034ab28",
     "baseline_spell_ids": [
       339,
       768,
@@ -18357,7 +18301,7 @@
     }
   },
   "slug": "druid-balance",
-  "generated_at": "2026-12-12T10:05:36.355509+00:00",
+  "generated_at": "2026-12-13T05:14:22.153347+00:00",
   "validation": {
     "abilities": 8,
     "abilities_with_pvp_mechanics": 8,
@@ -18372,35 +18316,35 @@
     ],
     "verification_status": "VERIFIED",
     "fetch_error_count": 0,
-    "source_warning_count": 153,
+    "source_warning_count": 140,
     "unresolved_count": 0,
     "review_required_count": 0,
     "fetch_error_examples": [],
     "source_warning_examples": [
       {
         "source": "wowhead",
-        "spell_id": 131768,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=131768'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+        "spell_id": 197524,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=197524'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       },
       {
         "source": "wowhead",
-        "spell_id": 132469,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=132469'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+        "spell_id": 202342,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=202342'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       },
       {
         "source": "wowhead",
-        "spell_id": 159286,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=159286'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+        "spell_id": 202345,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=202345'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       },
       {
         "source": "wowhead",
-        "spell_id": 192081,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=192081'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+        "spell_id": 202430,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=202430'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       },
       {
         "source": "wowhead",
-        "spell_id": 194153,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=194153'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+        "spell_id": 202770,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=202770'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       }
     ],
     "unresolved_examples": [],
@@ -18408,12 +18352,12 @@
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "343b8f986062bb82560c575932ce8cd040997352643f2459d6ff84a7a03eed28",
-    "captured_at": "2026-12-12T09:54:23.209561+00:00",
+    "snapshot_hash": "770294e07868a75c8293e12dcbda75bee03034956d259e5266038b6ab45e5f5f",
+    "captured_at": "2026-12-13T04:51:08.411840+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
-    "evidence_hash": "63636fd0e7bff9abdaffbcdcf96e6b2b430156cecd216d249d5efa55dfab6de2"
+    "evidence_hash": "1fb1768b79350c7283541e027255044740955ccd0041267b8179ea23bb5f431e"
   },
   "coverage": {
     "schema": 1,
