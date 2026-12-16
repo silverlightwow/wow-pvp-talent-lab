@@ -1,8 +1,8 @@
 {
   "class_name": "Monk",
   "spec_name": "Mistweaver",
-  "tree_build": "12.1.7.71401",
-  "simc_build": "12.1.7.71401",
+  "tree_build": "12.1.7.71423",
+  "simc_build": "12.1.7.71423",
   "drustvar_builds": [
     "12.1.5.70783"
   ],
@@ -17,9 +17,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -100,7 +100,7 @@
           "talent_spell_id": 115175,
           "source_spell_id": 115175,
           "effect_index": 1,
-          "effect_text": "Apply Aura: Periodic Heal",
+          "effect_text": "Apply Aura (6) | Periodic Heal (8): every 1 seconds (SP mod: 2.1)",
           "base_value": null,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": "periodic",
@@ -123,10 +123,11 @@
             }
           ],
           "sources": [
-            "wowhead"
+            "simc",
+            "drustvar"
           ],
           "source_notes": [],
-          "confidence": "medium"
+          "confidence": "high"
         }
       ],
       "render_effect_count": 1,
@@ -143,9 +144,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -203,9 +204,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -286,7 +287,7 @@
           "talent_spell_id": 107428,
           "source_spell_id": 115804,
           "effect_index": 1,
-          "effect_text": "Apply Aura (6) | Modify Healing Received% (118)",
+          "effect_text": "Apply Aura: Mod Healing Taken - % (Arcane, Fire, Frost, Holy, Nature, Physical, Shadow)",
           "base_value": -50.0,
           "spell_pvp_multiplier": 0.5,
           "amount_kind": null,
@@ -303,11 +304,12 @@
           ],
           "aura_rules": [],
           "sources": [
+            "wowhead",
             "simc",
             "simc_generated"
           ],
           "source_notes": [],
-          "confidence": "medium"
+          "confidence": "high"
         },
         {
           "display_formulas": [],
@@ -375,9 +377,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -437,9 +439,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -501,9 +503,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -627,9 +629,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -691,9 +693,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -753,9 +755,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -817,9 +819,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -878,9 +880,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -942,9 +944,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -1003,9 +1005,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -1067,9 +1069,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -1130,9 +1132,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -1193,9 +1195,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -1327,9 +1329,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -1391,9 +1393,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -1452,9 +1454,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -1516,9 +1518,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -1577,9 +1579,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -1635,7 +1637,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71401"
+          "build": "12.1.7.71423"
         },
         {
           "rank": 2,
@@ -1644,7 +1646,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71401"
+          "build": "12.1.7.71423"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -1659,9 +1661,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -1866,9 +1868,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -1931,9 +1933,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -1995,9 +1997,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -2059,9 +2061,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -2120,9 +2122,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -2183,9 +2185,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -2246,9 +2248,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -2303,7 +2305,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71401"
+          "build": "12.1.7.71423"
         },
         {
           "rank": 2,
@@ -2312,7 +2314,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71401"
+          "build": "12.1.7.71423"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -2327,9 +2329,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -2390,9 +2392,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -2453,9 +2455,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -2577,9 +2579,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -2638,9 +2640,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -2701,9 +2703,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -2765,9 +2767,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -2886,9 +2888,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -2947,9 +2949,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -3013,7 +3015,7 @@
           "talent_spell_id": 388917,
           "source_spell_id": 115203,
           "effect_index": 2,
-          "effect_text": "Dummy (3)",
+          "effect_text": "Dummy",
           "base_value": -20.0,
           "spell_pvp_multiplier": 1.5,
           "amount_kind": null,
@@ -3030,8 +3032,9 @@
           ],
           "aura_rules": [],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -3052,9 +3055,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -3172,9 +3175,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -3234,9 +3237,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -3296,9 +3299,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -3359,9 +3362,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -3474,9 +3477,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -3589,9 +3592,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -3652,9 +3655,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -3715,9 +3718,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -3774,9 +3777,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -3836,9 +3839,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -3895,7 +3898,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71401"
+          "build": "12.1.7.71423"
         },
         {
           "rank": 2,
@@ -3904,7 +3907,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71401"
+          "build": "12.1.7.71423"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3919,9 +3922,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -3981,9 +3984,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -4044,9 +4047,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -4106,9 +4109,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -4164,7 +4167,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71401"
+          "build": "12.1.7.71423"
         },
         {
           "rank": 2,
@@ -4173,7 +4176,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71401"
+          "build": "12.1.7.71423"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -4188,9 +4191,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -4304,9 +4307,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -4364,9 +4367,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -4425,9 +4428,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -4486,9 +4489,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -4546,9 +4549,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -4605,9 +4608,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -4779,9 +4782,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -5035,9 +5038,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -5097,9 +5100,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -5195,9 +5198,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -5259,7 +5262,7 @@
           "talent_spell_id": 115869,
           "source_spell_id": 115294,
           "effect_index": 1,
-          "effect_text": "Apply Aura: Periodically give power (Mana)",
+          "effect_text": "Apply Aura (6) | Periodic Energize Power (24): every 0.5 seconds | Scaling Class: Restore Health/Resource (-2)",
           "base_value": 3.0,
           "spell_pvp_multiplier": 0.5,
           "amount_kind": null,
@@ -5276,9 +5279,8 @@
           ],
           "aura_rules": [],
           "sources": [
-            "wowhead",
-            "drustvar",
             "simc",
+            "drustvar",
             "simc_generated"
           ],
           "source_notes": [],
@@ -5299,9 +5301,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -5434,9 +5436,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -5587,9 +5589,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -5716,9 +5718,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -5846,9 +5848,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -5969,9 +5971,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -6032,9 +6034,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -6095,9 +6097,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -6156,9 +6158,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -6217,9 +6219,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -6335,9 +6337,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -6394,9 +6396,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -6453,9 +6455,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -6588,9 +6590,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -6651,9 +6653,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -6787,9 +6789,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -6902,9 +6904,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -7038,9 +7040,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -7100,9 +7102,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -7158,7 +7160,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71401"
+          "build": "12.1.7.71423"
         },
         {
           "rank": 2,
@@ -7167,7 +7169,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71401"
+          "build": "12.1.7.71423"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -7182,9 +7184,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -7300,9 +7302,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -7434,9 +7436,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -7571,9 +7573,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -7633,9 +7635,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -7750,9 +7752,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -7813,9 +7815,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -7987,9 +7989,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -8050,9 +8052,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -8112,9 +8114,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -8176,9 +8178,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -8239,9 +8241,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -8302,9 +8304,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -8511,9 +8513,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -8574,9 +8576,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -8636,9 +8638,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -8786,9 +8788,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -8905,9 +8907,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -9110,9 +9112,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -9168,7 +9170,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71401"
+          "build": "12.1.7.71423"
         },
         {
           "rank": 2,
@@ -9177,7 +9179,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71401"
+          "build": "12.1.7.71423"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -9192,9 +9194,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -9249,7 +9251,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71401"
+          "build": "12.1.7.71423"
         },
         {
           "rank": 2,
@@ -9258,7 +9260,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71401"
+          "build": "12.1.7.71423"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -9273,9 +9275,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -9331,7 +9333,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71401"
+          "build": "12.1.7.71423"
         },
         {
           "rank": 2,
@@ -9340,7 +9342,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71401"
+          "build": "12.1.7.71423"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -9355,9 +9357,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -9418,9 +9420,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -9480,9 +9482,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -9542,9 +9544,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -10095,9 +10097,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -10155,9 +10157,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -10272,9 +10274,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -10387,9 +10389,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -10448,9 +10450,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -10507,9 +10509,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -10566,9 +10568,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -10623,9 +10625,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -10675,7 +10677,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71401"
+          "build": "12.1.7.71423"
         },
         {
           "rank": 2,
@@ -10684,7 +10686,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71401"
+          "build": "12.1.7.71423"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -10699,9 +10701,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -10756,9 +10758,9 @@
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -10989,9 +10991,9 @@
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -11050,9 +11052,9 @@
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -11111,9 +11113,9 @@
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -11245,9 +11247,9 @@
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -11360,9 +11362,9 @@
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -11421,9 +11423,9 @@
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -11555,9 +11557,9 @@
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -11616,9 +11618,9 @@
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -11685,7 +11687,7 @@
           "status": "EXACT_CLIENT_STATELESS_AMOUNT",
           "text": "After Xuen assists you, your next Enveloping Mist's cast time is reduced by 50% and causes Niuzao to grant an absorb shield to 5 nearby allies for (150% of Spell Power).",
           "source": "simc_exact_build",
-          "build": "12.1.7.71401",
+          "build": "12.1.7.71423",
           "spell_id": 443110,
           "coefficient_values": true,
           "restoration": "exact_statless_zero",
@@ -11764,9 +11766,9 @@
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -11825,9 +11827,9 @@
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -11943,9 +11945,9 @@
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -12004,9 +12006,9 @@
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -12065,9 +12067,9 @@
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -12126,9 +12128,9 @@
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -12187,9 +12189,9 @@
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -12300,9 +12302,9 @@
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -12362,9 +12364,9 @@
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -12471,9 +12473,9 @@
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -12589,9 +12591,9 @@
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -12650,9 +12652,9 @@
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -12711,9 +12713,9 @@
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -12772,9 +12774,9 @@
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -13263,9 +13265,9 @@
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -13324,9 +13326,9 @@
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -13385,9 +13387,9 @@
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -13446,9 +13448,9 @@
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -13559,9 +13561,9 @@
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -13620,9 +13622,9 @@
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -13681,9 +13683,9 @@
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -13742,9 +13744,9 @@
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -13803,9 +13805,9 @@
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -13864,9 +13866,9 @@
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -13925,9 +13927,9 @@
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -13986,9 +13988,9 @@
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Mistweaver",
@@ -14058,7 +14060,7 @@
         "class_id": 10,
         "spec_id": 270,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71401",
+        "wow_build": "12.1.7.71423",
         "icon": "ability_monk_tigerpalm",
         "icon_candidates": [
           "ability_monk_tigerpalm"
@@ -14163,7 +14165,7 @@
         "class_id": 10,
         "spec_id": 270,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71401",
+        "wow_build": "12.1.7.71423",
         "icon": "ability_monk_roundhousekick",
         "icon_candidates": [
           "ability_monk_roundhousekick"
@@ -14287,7 +14289,7 @@
         "class_id": 10,
         "spec_id": 270,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71401",
+        "wow_build": "12.1.7.71423",
         "icon": "ability_monk_cranekick_new",
         "icon_candidates": [
           "ability_monk_cranekick_new"
@@ -14395,7 +14397,7 @@
         "class_id": 10,
         "spec_id": 270,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71401",
+        "wow_build": "12.1.7.71423",
         "icon": "ability_monk_renewingmists",
         "icon_candidates": [
           "ability_monk_renewingmists"
@@ -14536,7 +14538,7 @@
         "class_id": 10,
         "spec_id": 270,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71401",
+        "wow_build": "12.1.7.71423",
         "icon": "passive_monk_teachingsofmonastery",
         "icon_candidates": [
           "passive_monk_teachingsofmonastery"
@@ -14645,7 +14647,7 @@
         "class_id": 10,
         "spec_id": 270,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71401",
+        "wow_build": "12.1.7.71423",
         "icon": "ability_monk_vivify",
         "icon_candidates": [
           "ability_monk_vivify"
@@ -14715,7 +14717,7 @@
           "talent_spell_id": 116670,
           "source_spell_id": 116670,
           "effect_index": 1,
-          "effect_text": "Direct Heal (10) (SP mod: 2.58)",
+          "effect_text": "Heal (SP mod: 2.58)",
           "base_value": null,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": "direct",
@@ -14738,12 +14740,11 @@
             }
           ],
           "sources": [
-            "simc",
-            "drustvar",
+            "wowhead",
             "simc_generated"
           ],
           "source_notes": [],
-          "confidence": "high"
+          "confidence": "medium"
         },
         {
           "display_formulas": [],
@@ -14819,7 +14820,7 @@
         "class_id": 10,
         "spec_id": 270,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71401",
+        "wow_build": "12.1.7.71423",
         "icon": "ability_monk_souldance",
         "icon_candidates": [
           "ability_monk_souldance"
@@ -14928,7 +14929,7 @@
         "class_id": 10,
         "spec_id": 270,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71401",
+        "wow_build": "12.1.7.71423",
         "icon": "ability_monk_cracklingjadelightning",
         "icon_candidates": [
           "ability_monk_cracklingjadelightning"
@@ -14979,7 +14980,7 @@
           "talent_spell_id": 117952,
           "source_spell_id": 117952,
           "effect_index": 1,
-          "effect_text": "Apply Aura (6) | Periodic Damage (3): nature every 1 seconds (AP mod: 0.056)",
+          "effect_text": "Apply Aura: Periodic Damage",
           "base_value": null,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": "periodic",
@@ -15002,12 +15003,11 @@
             }
           ],
           "sources": [
-            "simc",
-            "drustvar",
+            "wowhead",
             "simc_generated"
           ],
           "source_notes": [],
-          "confidence": "high"
+          "confidence": "medium"
         }
       ],
       "render_effect_count": 1,
@@ -15032,7 +15032,7 @@
         "class_id": 10,
         "spec_id": 270,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71401",
+        "wow_build": "12.1.7.71423",
         "icon": "ability_monk_expelharm",
         "icon_candidates": [
           "ability_monk_expelharm"
@@ -15165,7 +15165,7 @@
         "class_id": 10,
         "spec_id": 270,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71401",
+        "wow_build": "12.1.7.71423",
         "icon": "inv_misc_book_07",
         "icon_candidates": [
           "inv_misc_book_07"
@@ -15208,7 +15208,7 @@
               "kind": "percent_value",
               "expression": "$s1",
               "source": "simc_exact_build",
-              "build": "12.1.7.71401"
+              "build": "12.1.7.71423"
             }
           ],
           "conditional_display_formulas": [],
@@ -15578,43 +15578,13 @@
   "source_warnings": [
     {
       "source": "wowhead",
-      "spell_id": 115008,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115008'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 115173,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115173'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 115313,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115313'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      "spell_id": 115175,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115175'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
       "spell_id": 115869,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115869'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 116095,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=116095'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 116680,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=116680'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 116841,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=116841'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 116844,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=116844'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -16313,38 +16283,13 @@
     },
     {
       "source": "wowhead",
-      "spell_id": 115151,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115151'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 115203,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115203'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 115450,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115450'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 115546,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115546'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 115804,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115804'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      "spell_id": 115294,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115294'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
       "spell_id": 116645,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=116645'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 116670,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=116670'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -16355,11 +16300,6 @@
       "source": "wowhead",
       "spell_id": 117907,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=117907'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 117952,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=117952'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -17480,8 +17420,8 @@
     "external": []
   },
   "spellbook_inventory": {
-    "build": "12.1.7.71401",
-    "source_ref": "8845492f54f3bf191ad79c09491c0c69d034ab28",
+    "build": "12.1.7.71423",
+    "source_ref": "43a63dd64e6f2ce832a3b86618a5c000d7bd0199",
     "baseline_spell_ids": [
       8647,
       100780,
@@ -20477,7 +20417,7 @@
     }
   },
   "slug": "monk-mistweaver",
-  "generated_at": "2026-12-14T15:04:31.557052+00:00",
+  "generated_at": "2026-12-16T09:02:16.435034+00:00",
   "validation": {
     "abilities": 10,
     "abilities_with_pvp_mechanics": 10,
@@ -20485,32 +20425,22 @@
     "changed_tooltips": 37,
     "talents_with_pvp_mechanics": 49,
     "unique_nodes": 122,
-    "tree_build": "12.1.7.71401",
-    "simc_build": "12.1.7.71401",
+    "tree_build": "12.1.7.71423",
+    "simc_build": "12.1.7.71423",
     "drustvar_builds": [
       "12.1.5.70783"
     ],
     "verification_status": "VERIFIED",
     "fetch_error_count": 0,
-    "source_warning_count": 211,
+    "source_warning_count": 199,
     "unresolved_count": 0,
     "review_required_count": 0,
     "fetch_error_examples": [],
     "source_warning_examples": [
       {
         "source": "wowhead",
-        "spell_id": 115008,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115008'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-      },
-      {
-        "source": "wowhead",
-        "spell_id": 115173,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115173'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-      },
-      {
-        "source": "wowhead",
-        "spell_id": 115313,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115313'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+        "spell_id": 115175,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115175'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       },
       {
         "source": "wowhead",
@@ -20519,8 +20449,18 @@
       },
       {
         "source": "wowhead",
-        "spell_id": 116095,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=116095'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+        "spell_id": 116849,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=116849'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      },
+      {
+        "source": "wowhead",
+        "spell_id": 122280,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=122280'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      },
+      {
+        "source": "wowhead",
+        "spell_id": 124682,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=124682'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       }
     ],
     "unresolved_examples": [],
@@ -20528,12 +20468,12 @@
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "8c85617912874cd344e071199936654d91670f1c3c87a6199853ac7aaa2a7aad",
-    "captured_at": "2026-12-14T14:50:07.699860+00:00",
+    "snapshot_hash": "5ce009f50b3370fc20eaefdcf31650e7956237c4cbe6945a63fa058720a0749b",
+    "captured_at": "2026-12-16T08:48:09.886153+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
-    "evidence_hash": "c4b1f12106ee38a99ef636cf3390bb401b88c86e69b470611c4d91c54d907717"
+    "evidence_hash": "a93a1b1d301458b7959e86ff6eb7cbb09877302d3ee00604c7a958a88abb6169"
   },
   "coverage": {
     "schema": 1,
@@ -23275,6 +23215,27 @@
       {
         "key": [
           "talents",
+          124933,
+          115175,
+          115175,
+          1
+        ],
+        "amount_kind": "periodic",
+        "values": {
+          "base_value": 0,
+          "spell_pvp_multiplier": 1.0,
+          "aura_factor": 0.71,
+          "final_pvp_multiplier": 0.71,
+          "final_pvp_value": null,
+          "simc_sp_coefficient": 2.1,
+          "simc_ap_coefficient": null,
+          "scaled_base_value": null,
+          "scaled_final_pvp_value": null
+        }
+      },
+      {
+        "key": [
+          "talents",
           124940,
           450335,
           450342,
@@ -23987,6 +23948,6 @@
         }
       }
     ],
-    "independent_hash": "bab4b4b493f9384263f3c2da63b3ee8b8830614488c2a07109cbf910c65880cb"
+    "independent_hash": "28bbfbd4b5bd19950224fb53fa04a40cc7ac15a2a096172e962d4a46e10f14ec"
   }
 }

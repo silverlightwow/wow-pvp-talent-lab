@@ -1,8 +1,8 @@
 window.WOW_PVP_DATA = {
   "class_name": "Monk",
   "spec_name": "Windwalker",
-  "tree_build": "12.1.7.71401",
-  "simc_build": "12.1.7.71401",
+  "tree_build": "12.1.7.71423",
+  "simc_build": "12.1.7.71423",
   "drustvar_builds": [
     "12.1.5.70783"
   ],
@@ -17,9 +17,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -77,9 +77,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -137,9 +137,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -220,7 +220,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 107428,
           "source_spell_id": 115804,
           "effect_index": 1,
-          "effect_text": "Apply Aura (6) | Modify Healing Received% (118)",
+          "effect_text": "Apply Aura: Mod Healing Taken - % (Arcane, Fire, Frost, Holy, Nature, Physical, Shadow)",
           "base_value": -50.0,
           "spell_pvp_multiplier": 0.5,
           "amount_kind": null,
@@ -237,11 +237,12 @@ window.WOW_PVP_DATA = {
           ],
           "aura_rules": [],
           "sources": [
+            "wowhead",
             "simc",
             "simc_generated"
           ],
           "source_notes": [],
-          "confidence": "medium"
+          "confidence": "high"
         },
         {
           "display_formulas": [],
@@ -319,9 +320,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -381,9 +382,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -445,9 +446,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -571,9 +572,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -635,9 +636,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -697,9 +698,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -761,9 +762,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -822,9 +823,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -886,9 +887,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -947,9 +948,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -1011,9 +1012,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -1074,9 +1075,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -1135,9 +1136,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -1199,9 +1200,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -1260,9 +1261,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -1325,9 +1326,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -1386,9 +1387,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -1444,7 +1445,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71401"
+          "build": "12.1.7.71423"
         },
         {
           "rank": 2,
@@ -1453,7 +1454,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71401"
+          "build": "12.1.7.71423"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -1468,9 +1469,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -1532,9 +1533,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -1597,9 +1598,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -1658,9 +1659,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -1722,9 +1723,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -1786,9 +1787,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -1847,9 +1848,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -1910,9 +1911,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -1973,9 +1974,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -2030,7 +2031,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71401"
+          "build": "12.1.7.71423"
         },
         {
           "rank": 2,
@@ -2039,7 +2040,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71401"
+          "build": "12.1.7.71423"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -2054,9 +2055,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -2117,9 +2118,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -2180,9 +2181,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -2304,9 +2305,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -2366,9 +2367,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -2429,9 +2430,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -2493,9 +2494,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -2604,9 +2605,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -2665,9 +2666,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -2731,7 +2732,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 388917,
           "source_spell_id": 115203,
           "effect_index": 2,
-          "effect_text": "Dummy (3)",
+          "effect_text": "Dummy",
           "base_value": -20.0,
           "spell_pvp_multiplier": 1.5,
           "amount_kind": null,
@@ -2748,8 +2749,9 @@ window.WOW_PVP_DATA = {
           ],
           "aura_rules": [],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -2770,9 +2772,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -2890,9 +2892,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -2952,9 +2954,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -3014,9 +3016,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -3134,9 +3136,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -3197,9 +3199,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -3333,9 +3335,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -3396,9 +3398,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -3459,9 +3461,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -3518,9 +3520,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -3580,9 +3582,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -3639,7 +3641,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71401"
+          "build": "12.1.7.71423"
         },
         {
           "rank": 2,
@@ -3648,7 +3650,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71401"
+          "build": "12.1.7.71423"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3663,9 +3665,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -3725,9 +3727,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -3788,9 +3790,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -3850,9 +3852,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -3908,7 +3910,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71401"
+          "build": "12.1.7.71423"
         },
         {
           "rank": 2,
@@ -3917,7 +3919,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71401"
+          "build": "12.1.7.71423"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3932,9 +3934,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -4048,9 +4050,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -4108,9 +4110,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -4169,9 +4171,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -4230,9 +4232,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -4290,9 +4292,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -4349,9 +4351,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -4558,9 +4560,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -4620,9 +4622,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -4681,9 +4683,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -4743,9 +4745,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -4804,9 +4806,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -4860,7 +4862,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71401"
+          "build": "12.1.7.71423"
         },
         {
           "rank": 2,
@@ -4869,7 +4871,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71401"
+          "build": "12.1.7.71423"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -4884,9 +4886,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -4940,7 +4942,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71401"
+          "build": "12.1.7.71423"
         },
         {
           "rank": 2,
@@ -4949,7 +4951,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71401"
+          "build": "12.1.7.71423"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -4964,9 +4966,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -5025,9 +5027,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -5162,9 +5164,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -5308,9 +5310,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -5490,9 +5492,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -5552,9 +5554,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -5670,9 +5672,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -5732,9 +5734,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -5795,9 +5797,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -5857,9 +5859,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -5918,9 +5920,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -6052,9 +6054,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -6116,9 +6118,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -6180,9 +6182,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -6241,9 +6243,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -6302,9 +6304,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -6361,9 +6363,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -6426,9 +6428,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -6489,9 +6491,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -6551,9 +6553,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -6811,9 +6813,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -7017,9 +7019,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -7079,9 +7081,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -7141,9 +7143,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -7203,9 +7205,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -7265,9 +7267,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -7326,9 +7328,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -7389,9 +7391,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -7452,9 +7454,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -7515,9 +7517,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -7579,9 +7581,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -7723,9 +7725,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -7953,9 +7955,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -8087,9 +8089,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -8149,9 +8151,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -8392,9 +8394,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -8527,9 +8529,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -9036,9 +9038,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -9095,9 +9097,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -9154,9 +9156,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -9288,9 +9290,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -9348,9 +9350,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -9407,9 +9409,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -9466,9 +9468,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -9525,9 +9527,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -9584,9 +9586,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -9641,9 +9643,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -9761,7 +9763,7 @@ window.WOW_PVP_DATA = {
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71401"
+          "build": "12.1.7.71423"
         },
         {
           "rank": 2,
@@ -9781,7 +9783,7 @@ window.WOW_PVP_DATA = {
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71401"
+          "build": "12.1.7.71423"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -9796,9 +9798,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -9926,9 +9928,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -10086,9 +10088,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -10148,9 +10150,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -10209,9 +10211,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -10270,9 +10272,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -10331,9 +10333,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -10392,9 +10394,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -10536,9 +10538,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -10597,9 +10599,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -10658,9 +10660,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -10792,9 +10794,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -10853,9 +10855,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -10914,9 +10916,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -10975,9 +10977,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -11036,9 +11038,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -11097,9 +11099,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -11158,9 +11160,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -11219,9 +11221,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -11280,9 +11282,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -11341,9 +11343,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -11402,9 +11404,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -11536,9 +11538,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -11597,9 +11599,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -11715,9 +11717,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -11776,9 +11778,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -11837,9 +11839,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -11898,9 +11900,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -11959,9 +11961,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -12020,9 +12022,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -12081,9 +12083,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -12168,7 +12170,7 @@ window.WOW_PVP_DATA = {
         {
           "status": "EXACT_CLIENT_EMBEDDED_SPECIALIZATION",
           "source": "simc_and_wowhead",
-          "build": "12.1.7.71401",
+          "build": "12.1.7.71423",
           "source_spell_id": 443028,
           "source_url": "https://nether.wowhead.com/tooltip/spell/443028?dataEnv=1&locale=0"
         },
@@ -12310,9 +12312,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -12371,9 +12373,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -12432,9 +12434,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -12494,9 +12496,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Conduit of the Celestials",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71401",
-        "generated_at": "2026-12-11T23:40:37.664Z",
-        "content_hash": "317809f3a19d61fc7c5c1b99b8b547d6",
+        "wow_build": "12.1.7.71423",
+        "generated_at": "2026-12-15T18:14:16.020Z",
+        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Windwalker",
@@ -12566,7 +12568,7 @@ window.WOW_PVP_DATA = {
         "class_id": 10,
         "spec_id": 269,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71401",
+        "wow_build": "12.1.7.71423",
         "icon": "ability_monk_tigerpalm",
         "icon_candidates": [
           "ability_monk_tigerpalm"
@@ -12671,7 +12673,7 @@ window.WOW_PVP_DATA = {
         "class_id": 10,
         "spec_id": 269,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71401",
+        "wow_build": "12.1.7.71423",
         "icon": "ability_monk_roundhousekick",
         "icon_candidates": [
           "ability_monk_roundhousekick"
@@ -12786,7 +12788,7 @@ window.WOW_PVP_DATA = {
         "class_id": 10,
         "spec_id": 269,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71401",
+        "wow_build": "12.1.7.71423",
         "icon": "ability_monk_flyingdragonkick",
         "icon_candidates": [
           "ability_monk_flyingdragonkick"
@@ -12884,7 +12886,7 @@ window.WOW_PVP_DATA = {
         "class_id": 10,
         "spec_id": 269,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71401",
+        "wow_build": "12.1.7.71423",
         "icon": "ability_monk_cranekick_new",
         "icon_candidates": [
           "ability_monk_cranekick_new"
@@ -12992,7 +12994,7 @@ window.WOW_PVP_DATA = {
         "class_id": 10,
         "spec_id": 269,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71401",
+        "wow_build": "12.1.7.71423",
         "icon": "ability_monk_vivify",
         "icon_candidates": [
           "ability_monk_vivify"
@@ -13043,7 +13045,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 116670,
           "source_spell_id": 116670,
           "effect_index": 1,
-          "effect_text": "Direct Heal (10) (SP mod: 2.58)",
+          "effect_text": "Heal (SP mod: 2.58)",
           "base_value": null,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": "direct",
@@ -13066,12 +13068,11 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "simc",
-            "drustvar",
+            "wowhead",
             "simc_generated"
           ],
           "source_notes": [],
-          "confidence": "high"
+          "confidence": "medium"
         }
       ],
       "render_effect_count": 1,
@@ -13096,7 +13097,7 @@ window.WOW_PVP_DATA = {
         "class_id": 10,
         "spec_id": 269,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71401",
+        "wow_build": "12.1.7.71423",
         "icon": "ability_monk_cracklingjadelightning",
         "icon_candidates": [
           "ability_monk_cracklingjadelightning"
@@ -13147,7 +13148,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 117952,
           "source_spell_id": 117952,
           "effect_index": 1,
-          "effect_text": "Apply Aura (6) | Periodic Damage (3): nature every 1 seconds (AP mod: 0.056)",
+          "effect_text": "Apply Aura: Periodic Damage",
           "base_value": null,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": "periodic",
@@ -13170,12 +13171,11 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "simc",
-            "drustvar",
+            "wowhead",
             "simc_generated"
           ],
           "source_notes": [],
-          "confidence": "high"
+          "confidence": "medium"
         }
       ],
       "render_effect_count": 1,
@@ -13200,7 +13200,7 @@ window.WOW_PVP_DATA = {
         "class_id": 10,
         "spec_id": 269,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71401",
+        "wow_build": "12.1.7.71423",
         "icon": "ability_monk_touchofkarma",
         "icon_candidates": [
           "ability_monk_touchofkarma"
@@ -13243,7 +13243,7 @@ window.WOW_PVP_DATA = {
               "kind": "percent_value",
               "expression": "$s3",
               "source": "simc_exact_build",
-              "build": "12.1.7.71401"
+              "build": "12.1.7.71423"
             }
           ],
           "conditional_display_formulas": [],
@@ -13302,7 +13302,7 @@ window.WOW_PVP_DATA = {
         "class_id": 10,
         "spec_id": 269,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71401",
+        "wow_build": "12.1.7.71423",
         "icon": "spell_misc_hellifrepvpcombatmorale",
         "icon_candidates": [
           "spell_misc_hellifrepvpcombatmorale"
@@ -13332,7 +13332,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 128595,
           "source_spell_id": 115804,
           "effect_index": 1,
-          "effect_text": "Apply Aura (6) | Modify Healing Received% (118)",
+          "effect_text": "Apply Aura: Mod Healing Taken - % (Arcane, Fire, Frost, Holy, Nature, Physical, Shadow)",
           "base_value": -50.0,
           "spell_pvp_multiplier": 0.5,
           "amount_kind": null,
@@ -13349,11 +13349,12 @@ window.WOW_PVP_DATA = {
           ],
           "aura_rules": [],
           "sources": [
+            "wowhead",
             "simc",
             "simc_generated"
           ],
           "source_notes": [],
-          "confidence": "medium"
+          "confidence": "high"
         }
       ],
       "render_effect_count": 0,
@@ -13378,7 +13379,7 @@ window.WOW_PVP_DATA = {
         "class_id": 10,
         "spec_id": 269,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71401",
+        "wow_build": "12.1.7.71423",
         "icon": "ability_monk_vivify",
         "icon_candidates": [
           "ability_monk_vivify"
@@ -13791,23 +13792,13 @@ window.WOW_PVP_DATA = {
   "source_warnings": [
     {
       "source": "wowhead",
-      "spell_id": 115008,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115008'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 115173,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115173'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      "spell_id": 115175,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115175'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
       "spell_id": 115396,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115396'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 116095,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=116095'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -13818,16 +13809,6 @@ window.WOW_PVP_DATA = {
       "source": "wowhead",
       "spell_id": 116705,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=116705'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 116841,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=116841'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 116844,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=116844'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -14506,33 +14487,8 @@ window.WOW_PVP_DATA = {
     },
     {
       "source": "wowhead",
-      "spell_id": 115203,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115203'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 115546,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115546'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
       "spell_id": 115636,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115636'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 115804,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115804'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 116092,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=116092'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 116670,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=116670'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -14543,11 +14499,6 @@ window.WOW_PVP_DATA = {
       "source": "wowhead",
       "spell_id": 117418,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=117418'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 117952,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=117952'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -15650,8 +15601,8 @@ window.WOW_PVP_DATA = {
     "external": []
   },
   "spellbook_inventory": {
-    "build": "12.1.7.71401",
-    "source_ref": "8845492f54f3bf191ad79c09491c0c69d034ab28",
+    "build": "12.1.7.71423",
+    "source_ref": "43a63dd64e6f2ce832a3b86618a5c000d7bd0199",
     "baseline_spell_ids": [
       8647,
       100780,
@@ -18589,7 +18540,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "monk-windwalker",
-  "generated_at": "2026-12-14T15:04:50.772654+00:00",
+  "generated_at": "2026-12-16T09:02:38.588815+00:00",
   "validation": {
     "abilities": 9,
     "abilities_with_pvp_mechanics": 9,
@@ -18597,27 +18548,22 @@ window.WOW_PVP_DATA = {
     "changed_tooltips": 30,
     "talents_with_pvp_mechanics": 32,
     "unique_nodes": 127,
-    "tree_build": "12.1.7.71401",
-    "simc_build": "12.1.7.71401",
+    "tree_build": "12.1.7.71423",
+    "simc_build": "12.1.7.71423",
     "drustvar_builds": [
       "12.1.5.70783"
     ],
     "verification_status": "VERIFIED",
     "fetch_error_count": 0,
-    "source_warning_count": 203,
+    "source_warning_count": 193,
     "unresolved_count": 0,
     "review_required_count": 0,
     "fetch_error_examples": [],
     "source_warning_examples": [
       {
         "source": "wowhead",
-        "spell_id": 115008,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115008'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-      },
-      {
-        "source": "wowhead",
-        "spell_id": 115173,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115173'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+        "spell_id": 115175,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115175'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       },
       {
         "source": "wowhead",
@@ -18626,13 +18572,18 @@ window.WOW_PVP_DATA = {
       },
       {
         "source": "wowhead",
-        "spell_id": 116095,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=116095'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+        "spell_id": 116645,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=116645'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       },
       {
         "source": "wowhead",
-        "spell_id": 116645,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=116645'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+        "spell_id": 116705,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=116705'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      },
+      {
+        "source": "wowhead",
+        "spell_id": 121817,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=121817'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       }
     ],
     "unresolved_examples": [],
@@ -18640,12 +18591,12 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "8c85617912874cd344e071199936654d91670f1c3c87a6199853ac7aaa2a7aad",
-    "captured_at": "2026-12-14T14:50:07.699860+00:00",
+    "snapshot_hash": "5ce009f50b3370fc20eaefdcf31650e7956237c4cbe6945a63fa058720a0749b",
+    "captured_at": "2026-12-16T08:48:09.886153+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
-    "evidence_hash": "c4b1f12106ee38a99ef636cf3390bb401b88c86e69b470611c4d91c54d907717"
+    "evidence_hash": "a93a1b1d301458b7959e86ff6eb7cbb09877302d3ee00604c7a958a88abb6169"
   },
   "coverage": {
     "schema": 1,
