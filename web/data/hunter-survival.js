@@ -12684,7 +12684,7 @@ window.WOW_PVP_DATA = {
   },
   "spellbook_inventory": {
     "build": "12.1.7.71423",
-    "source_ref": "43a63dd64e6f2ce832a3b86618a5c000d7bd0199",
+    "source_ref": "dec2d9b483cb1e0e08599a87fe9501fcb3e5cc26",
     "baseline_spell_ids": [
       136,
       781,
@@ -16574,7 +16574,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "hunter-survival",
-  "generated_at": "2026-12-16T09:01:05.968099+00:00",
+  "generated_at": "2026-12-16T21:35:05.487968+00:00",
   "validation": {
     "abilities": 4,
     "abilities_with_pvp_mechanics": 4,
@@ -16625,8 +16625,8 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "5ce009f50b3370fc20eaefdcf31650e7956237c4cbe6945a63fa058720a0749b",
-    "captured_at": "2026-12-16T08:48:09.886153+00:00",
+    "snapshot_hash": "7f81aa92e10cee55ceba400dde8a515547e66534794184a66176851598019c86",
+    "captured_at": "2026-12-16T21:22:00.643498+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
