@@ -18,8 +18,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -135,8 +135,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -297,8 +297,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -434,8 +434,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -570,8 +570,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -633,8 +633,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -695,8 +695,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -758,8 +758,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -821,8 +821,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -960,8 +960,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -1021,8 +1021,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -1084,8 +1084,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -1147,8 +1147,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -1212,8 +1212,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -1275,8 +1275,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -1336,8 +1336,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -1459,8 +1459,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -1566,8 +1566,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -1648,8 +1648,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -1710,8 +1710,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -1772,8 +1772,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -1854,8 +1854,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -1917,8 +1917,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -1978,8 +1978,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -2104,8 +2104,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -2168,8 +2168,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -2231,8 +2231,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -2293,8 +2293,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -2354,8 +2354,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -2417,8 +2417,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -2480,8 +2480,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -2560,8 +2560,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -2623,8 +2623,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -2686,8 +2686,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -2749,8 +2749,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -2812,8 +2812,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -2895,8 +2895,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -2957,8 +2957,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -3019,8 +3019,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -3080,8 +3080,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -3143,8 +3143,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -3205,8 +3205,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -3267,8 +3267,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -3331,8 +3331,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -3395,8 +3395,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -3456,8 +3456,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -3517,8 +3517,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -3580,8 +3580,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -3641,8 +3641,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -3702,8 +3702,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -3765,8 +3765,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -3828,8 +3828,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -3951,8 +3951,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -4011,8 +4011,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -4072,8 +4072,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -4133,8 +4133,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -4262,8 +4262,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -4345,7 +4345,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 117014,
           "source_spell_id": 117014,
           "effect_index": 1,
-          "effect_text": "School Damage (Fire, Nature, Frost) (SP mod: 2.0125)",
+          "effect_text": "School Damage (2): elemental (SP mod: 2.0125)",
           "base_value": null,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": "direct",
@@ -4378,10 +4378,11 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "wowhead"
+            "simc",
+            "drustvar"
           ],
           "source_notes": [],
-          "confidence": "medium"
+          "confidence": "high"
         }
       ],
       "render_effect_count": 1,
@@ -4399,8 +4400,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -4534,8 +4535,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -4669,8 +4670,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -4730,8 +4731,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -4791,8 +4792,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -4853,8 +4854,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -4914,8 +4915,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -4975,8 +4976,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -5036,8 +5037,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -5097,8 +5098,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -5158,8 +5159,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -5278,8 +5279,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -5403,8 +5404,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -5466,8 +5467,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -5527,8 +5528,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -5589,8 +5590,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -5651,8 +5652,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -5713,8 +5714,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -5867,8 +5868,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -5930,8 +5931,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -5995,8 +5996,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -6133,8 +6134,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -6194,8 +6195,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -6257,8 +6258,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -6320,8 +6321,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -6381,8 +6382,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -6444,8 +6445,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -6505,8 +6506,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -6570,8 +6571,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -6631,8 +6632,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -6767,8 +6768,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -6829,8 +6830,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -6890,8 +6891,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -6954,8 +6955,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -7073,8 +7074,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -7136,8 +7137,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -7199,8 +7200,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -7261,8 +7262,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -7321,8 +7322,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -7435,8 +7436,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -7596,8 +7597,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -7712,8 +7713,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -7771,8 +7772,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -7830,8 +7831,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -7889,8 +7890,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -7967,8 +7968,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -8096,8 +8097,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -8153,8 +8154,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -8229,8 +8230,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -8286,8 +8287,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -8348,8 +8349,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -8409,8 +8410,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -8470,8 +8471,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -8531,8 +8532,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -8592,8 +8593,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -8735,8 +8736,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -8796,8 +8797,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -8857,8 +8858,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -8965,8 +8966,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -9026,8 +9027,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -9087,8 +9088,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -9220,8 +9221,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -9281,8 +9282,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -9418,8 +9419,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -9479,8 +9480,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -9540,8 +9541,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -9602,8 +9603,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -9664,8 +9665,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -9725,8 +9726,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -9867,8 +9868,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -9928,8 +9929,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -9989,8 +9990,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -10050,8 +10051,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -10111,8 +10112,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -10172,8 +10173,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -10285,8 +10286,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -10346,8 +10347,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -10488,8 +10489,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -10549,8 +10550,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -10610,8 +10611,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -10671,8 +10672,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -10732,8 +10733,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -10793,8 +10794,8 @@ window.WOW_PVP_DATA = {
       "tree_data": {
         "source": "raidbots",
         "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-15T18:14:16.020Z",
-        "content_hash": "d6b385d21e4198fea0a42e26fdd8b5a9",
+        "generated_at": "2026-12-16T00:36:57.915Z",
+        "content_hash": "6018b468b214255dd644dbac3db9fb36",
         "class_name": "Shaman",
         "class_id": 7,
         "spec_name": "Elemental",
@@ -12066,6 +12067,16 @@ window.WOW_PVP_DATA = {
     ]
   },
   "source_warnings": [
+    {
+      "source": "wowhead",
+      "spell_id": 117013,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=117013'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "source": "wowhead",
+      "spell_id": 117014,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=117014'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
     {
       "source": "wowhead",
       "spell_id": 170374,
@@ -13636,7 +13647,7 @@ window.WOW_PVP_DATA = {
   },
   "spellbook_inventory": {
     "build": "12.1.7.71423",
-    "source_ref": "dec2d9b483cb1e0e08599a87fe9501fcb3e5cc26",
+    "source_ref": "588b90edf3316fbedbf52967be77a60ea6c4a165",
     "baseline_spell_ids": [
       2484,
       2645,
@@ -16483,7 +16494,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "shaman-elemental",
-  "generated_at": "2026-12-16T21:38:47.504190+00:00",
+  "generated_at": "2026-12-17T06:47:05.263209+00:00",
   "validation": {
     "abilities": 6,
     "abilities_with_pvp_mechanics": 6,
@@ -16498,11 +16509,21 @@ window.WOW_PVP_DATA = {
     ],
     "verification_status": "VERIFIED",
     "fetch_error_count": 0,
-    "source_warning_count": 143,
+    "source_warning_count": 145,
     "unresolved_count": 0,
     "review_required_count": 0,
     "fetch_error_examples": [],
     "source_warning_examples": [
+      {
+        "source": "wowhead",
+        "spell_id": 117013,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=117013'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      },
+      {
+        "source": "wowhead",
+        "spell_id": 117014,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=117014'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      },
       {
         "source": "wowhead",
         "spell_id": 170374,
@@ -16517,16 +16538,6 @@ window.WOW_PVP_DATA = {
         "source": "wowhead",
         "spell_id": 191634,
         "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=191634'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-      },
-      {
-        "source": "wowhead",
-        "spell_id": 191717,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=191717'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-      },
-      {
-        "source": "wowhead",
-        "spell_id": 191861,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=191861'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       }
     ],
     "unresolved_examples": [],
@@ -16534,12 +16545,12 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "7f81aa92e10cee55ceba400dde8a515547e66534794184a66176851598019c86",
-    "captured_at": "2026-12-16T21:22:00.643498+00:00",
+    "snapshot_hash": "d83049651be071882cfa577d9cdef920ef2c3dd9fccd479913a8540fa26f50b9",
+    "captured_at": "2026-12-17T06:30:56.710830+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
-    "evidence_hash": "c284e08d90da863c71bd2fd8d1be6fa20150371bf61213a625ad69674f890a91"
+    "evidence_hash": "fcbd35a03e61c768d8f61862ae819c3ca5cbb3a28408d2cbd63b2ccfa764efc3"
   },
   "coverage": {
     "schema": 1,
@@ -18273,6 +18284,27 @@ window.WOW_PVP_DATA = {
       {
         "key": [
           "talents",
+          127924,
+          117014,
+          117014,
+          1
+        ],
+        "amount_kind": "direct",
+        "values": {
+          "base_value": 0,
+          "spell_pvp_multiplier": 1.0,
+          "aura_factor": 0.6335999999999999,
+          "final_pvp_multiplier": 0.6335999999999999,
+          "final_pvp_value": null,
+          "simc_sp_coefficient": 2.0125,
+          "simc_ap_coefficient": null,
+          "scaled_base_value": null,
+          "scaled_final_pvp_value": null
+        }
+      },
+      {
+        "key": [
+          "talents",
           127925,
           61882,
           77478,
@@ -18376,6 +18408,6 @@ window.WOW_PVP_DATA = {
         }
       }
     ],
-    "independent_hash": "bc42cf49c44bdf2d140c4a4dd341ef594ebca016d6b068c1bcfa14fa843489b4"
+    "independent_hash": "040db4b847e5bcdad4ecd8d5262d42f12d982e19b44d62d010b627321cbe6d43"
   }
 };
