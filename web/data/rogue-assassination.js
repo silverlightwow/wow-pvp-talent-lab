@@ -1,8 +1,8 @@
 window.WOW_PVP_DATA = {
   "class_name": "Rogue",
   "spec_name": "Assassination",
-  "tree_build": "12.1.7.71423",
-  "simc_build": "12.1.7.71423",
+  "tree_build": "12.1.7.71535",
+  "simc_build": "12.1.7.71535",
   "drustvar_builds": [
     "12.1.5.70783"
   ],
@@ -17,9 +17,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -174,7 +174,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 5938,
           "source_spell_id": 115196,
           "effect_index": 1,
-          "effect_text": "Apply Aura: Decrease Run Speed %",
+          "effect_text": "Apply Aura (6) | Decrease Movement Speed% (33)",
           "base_value": -70.0,
           "spell_pvp_multiplier": 0.714286,
           "amount_kind": null,
@@ -191,9 +191,8 @@ window.WOW_PVP_DATA = {
           ],
           "aura_rules": [],
           "sources": [
-            "wowhead",
-            "drustvar",
             "simc",
+            "drustvar",
             "simc_generated"
           ],
           "source_notes": [],
@@ -391,9 +390,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -452,9 +451,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -512,9 +511,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -573,9 +572,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -636,9 +635,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -697,9 +696,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -815,9 +814,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -878,9 +877,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -939,9 +938,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -1056,9 +1055,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -1119,9 +1118,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -1182,9 +1181,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -1245,9 +1244,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -1308,9 +1307,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -1370,9 +1369,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -1433,9 +1432,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -1494,9 +1493,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -1557,9 +1556,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -1619,9 +1618,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -1737,9 +1736,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -1800,9 +1799,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -1861,9 +1860,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -1926,9 +1925,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -1987,9 +1986,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -2050,9 +2049,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -2111,9 +2110,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -2277,9 +2276,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -2339,9 +2338,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -2403,9 +2402,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -2464,9 +2463,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -2528,9 +2527,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -2590,9 +2589,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -2653,9 +2652,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -2718,9 +2717,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -2781,9 +2780,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -2844,9 +2843,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -2977,9 +2976,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -3034,7 +3033,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         },
         {
           "rank": 2,
@@ -3043,7 +3042,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3058,9 +3057,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -3119,9 +3118,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -3176,7 +3175,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         },
         {
           "rank": 2,
@@ -3185,7 +3184,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3200,9 +3199,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -3313,9 +3312,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -3369,7 +3368,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         },
         {
           "rank": 2,
@@ -3378,7 +3377,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3393,9 +3392,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -3449,7 +3448,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         },
         {
           "rank": 2,
@@ -3458,7 +3457,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3473,9 +3472,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -3529,7 +3528,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         },
         {
           "rank": 2,
@@ -3538,7 +3537,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3553,9 +3552,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -3612,9 +3611,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -3671,9 +3670,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -3730,9 +3729,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -3862,9 +3861,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -3921,9 +3920,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -3980,9 +3979,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -4039,9 +4038,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -4222,9 +4221,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -4284,9 +4283,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -4343,9 +4342,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -4405,9 +4404,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -4535,9 +4534,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -4598,9 +4597,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -4713,9 +4712,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -4873,9 +4872,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -4934,9 +4933,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -4997,9 +4996,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -5060,9 +5059,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -5121,9 +5120,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -5186,9 +5185,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -5317,9 +5316,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -5382,9 +5381,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -5443,9 +5442,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -5504,9 +5503,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -5622,9 +5621,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -5680,7 +5679,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         },
         {
           "rank": 2,
@@ -5689,7 +5688,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -5704,9 +5703,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -5765,9 +5764,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -5826,9 +5825,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -5884,7 +5883,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         },
         {
           "rank": 2,
@@ -5893,7 +5892,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -5908,9 +5907,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -5969,9 +5968,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -6103,9 +6102,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -6237,9 +6236,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -6374,9 +6373,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -6439,9 +6438,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -6503,9 +6502,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -6564,9 +6563,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -6760,9 +6759,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -6817,7 +6816,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         },
         {
           "rank": 2,
@@ -6826,7 +6825,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -6841,9 +6840,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -6904,9 +6903,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -6965,9 +6964,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -7022,7 +7021,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         },
         {
           "rank": 2,
@@ -7031,7 +7030,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -7046,9 +7045,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -7105,9 +7104,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -7166,9 +7165,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -7227,9 +7226,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -7287,9 +7286,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -7344,7 +7343,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         },
         {
           "rank": 2,
@@ -7353,7 +7352,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -7368,9 +7367,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -7427,9 +7426,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -7486,9 +7485,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -7656,9 +7655,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -7713,9 +7712,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -7765,7 +7764,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         },
         {
           "rank": 2,
@@ -7774,7 +7773,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -7789,9 +7788,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -7989,9 +7988,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -8134,9 +8133,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -8267,7 +8266,7 @@ window.WOW_PVP_DATA = {
               "value_pct": 20.0,
               "factor": 1.2,
               "label_id": 6113,
-              "build": "12.1.7.71423",
+              "build": "12.1.7.71535",
               "source": "simc_exact_pvp_aura"
             }
           ],
@@ -8295,9 +8294,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -8356,9 +8355,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -8417,9 +8416,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -8478,9 +8477,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -8539,9 +8538,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -8695,9 +8694,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -8756,9 +8755,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -8817,9 +8816,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -8949,7 +8948,7 @@ window.WOW_PVP_DATA = {
               "value_pct": 20.0,
               "factor": 1.2,
               "label_id": 6279,
-              "build": "12.1.7.71423",
+              "build": "12.1.7.71535",
               "source": "simc_exact_pvp_aura"
             }
           ],
@@ -8977,9 +8976,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -9038,9 +9037,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -9099,9 +9098,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -9160,9 +9159,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -9221,9 +9220,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -9282,9 +9281,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -9343,9 +9342,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -9506,9 +9505,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -9567,9 +9566,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -9628,9 +9627,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -9791,9 +9790,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -9852,9 +9851,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -9913,9 +9912,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -9974,9 +9973,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -10035,9 +10034,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -10096,9 +10095,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -10157,9 +10156,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -10218,9 +10217,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -10279,9 +10278,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -10340,9 +10339,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -10401,9 +10400,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -10462,9 +10461,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -10523,9 +10522,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -10584,9 +10583,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Fatebound",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -10646,9 +10645,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Deathstalker",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Rogue",
         "class_id": 4,
         "spec_name": "Assassination",
@@ -10734,7 +10733,7 @@ window.WOW_PVP_DATA = {
               "value_pct": 72.0,
               "factor": 1.72,
               "label_id": 6280,
-              "build": "12.1.7.71423",
+              "build": "12.1.7.71535",
               "source": "simc_exact_pvp_aura"
             },
             "wording_conflict": true
@@ -10782,7 +10781,7 @@ window.WOW_PVP_DATA = {
               "value_pct": 72.0,
               "factor": 1.72,
               "label_id": 6280,
-              "build": "12.1.7.71423",
+              "build": "12.1.7.71535",
               "source": "simc_exact_pvp_aura"
             }
           ],
@@ -10819,7 +10818,7 @@ window.WOW_PVP_DATA = {
         "class_id": 4,
         "spec_id": 259,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71423",
+        "wow_build": "12.1.7.71535",
         "icon": "ability_rogue_kidneyshot",
         "icon_candidates": [
           "ability_rogue_kidneyshot"
@@ -10862,7 +10861,7 @@ window.WOW_PVP_DATA = {
               "kind": "duration_seconds",
               "expression": "$s2-3",
               "source": "simc_exact_build",
-              "build": "12.1.7.71423"
+              "build": "12.1.7.71535"
             },
             {
               "old": 6.0,
@@ -10870,7 +10869,7 @@ window.WOW_PVP_DATA = {
               "kind": "duration_seconds",
               "expression": "$s2-2",
               "source": "simc_exact_build",
-              "build": "12.1.7.71423"
+              "build": "12.1.7.71535"
             },
             {
               "old": 7.0,
@@ -10878,7 +10877,7 @@ window.WOW_PVP_DATA = {
               "kind": "duration_seconds",
               "expression": "$s2-1",
               "source": "simc_exact_build",
-              "build": "12.1.7.71423"
+              "build": "12.1.7.71535"
             }
           ],
           "conditional_display_formulas": [],
@@ -10938,7 +10937,7 @@ window.WOW_PVP_DATA = {
         "class_id": 4,
         "spec_id": 259,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71423",
+        "wow_build": "12.1.7.71535",
         "icon": "ability_rogue_garrote",
         "icon_candidates": [
           "ability_rogue_garrote"
@@ -11043,7 +11042,7 @@ window.WOW_PVP_DATA = {
         "class_id": 4,
         "spec_id": 259,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71423",
+        "wow_build": "12.1.7.71535",
         "icon": "ability_rogue_shadowstrikes",
         "icon_candidates": [
           "ability_rogue_shadowstrikes"
@@ -11228,7 +11227,7 @@ window.WOW_PVP_DATA = {
         "class_id": 4,
         "spec_id": 259,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71423",
+        "wow_build": "12.1.7.71535",
         "icon": "ability_rogue_rupture",
         "icon_candidates": [
           "ability_rogue_rupture"
@@ -11445,7 +11444,7 @@ window.WOW_PVP_DATA = {
         "class_id": 4,
         "spec_id": 259,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71423",
+        "wow_build": "12.1.7.71535",
         "icon": "ability_poisonsting",
         "icon_candidates": [
           "ability_poisonsting"
@@ -11544,7 +11543,7 @@ window.WOW_PVP_DATA = {
         "class_id": 4,
         "spec_id": 259,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71423",
+        "wow_build": "12.1.7.71535",
         "icon": "ability_rogue_ambush",
         "icon_candidates": [
           "ability_rogue_ambush"
@@ -11746,7 +11745,7 @@ window.WOW_PVP_DATA = {
         "class_id": 4,
         "spec_id": 259,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71423",
+        "wow_build": "12.1.7.71535",
         "icon": "inv_misc_herb_16",
         "icon_candidates": [
           "inv_misc_herb_16"
@@ -11914,7 +11913,7 @@ window.WOW_PVP_DATA = {
         "class_id": 4,
         "spec_id": 259,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71423",
+        "wow_build": "12.1.7.71535",
         "icon": "ability_rogue_disembowel",
         "icon_candidates": [
           "ability_rogue_disembowel"
@@ -12131,7 +12130,7 @@ window.WOW_PVP_DATA = {
         "class_id": 4,
         "spec_id": 259,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71423",
+        "wow_build": "12.1.7.71535",
         "icon": "ability_rogue_fanofknives",
         "icon_candidates": [
           "ability_rogue_fanofknives"
@@ -12234,7 +12233,7 @@ window.WOW_PVP_DATA = {
         "class_id": 4,
         "spec_id": 259,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71423",
+        "wow_build": "12.1.7.71535",
         "icon": "ability_rogue_poisonedknife",
         "icon_candidates": [
           "ability_rogue_poisonedknife"
@@ -12338,7 +12337,7 @@ window.WOW_PVP_DATA = {
         "class_id": 4,
         "spec_id": 259,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71423",
+        "wow_build": "12.1.7.71535",
         "icon": "ability_poisons",
         "icon_candidates": [
           "ability_poisons"
@@ -13293,6 +13292,16 @@ window.WOW_PVP_DATA = {
     },
     {
       "source": "wowhead",
+      "spell_id": 114018,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=114018'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "source": "wowhead",
+      "spell_id": 115196,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115196'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "source": "wowhead",
       "spell_id": 137034,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=137034'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
@@ -13524,7 +13533,7 @@ window.WOW_PVP_DATA = {
             "value_pct": 72.0,
             "factor": 1.72,
             "label_id": 6280,
-            "build": "12.1.7.71423",
+            "build": "12.1.7.71535",
             "source": "simc_exact_pvp_aura"
           },
           "wording_conflict": true
@@ -14342,8 +14351,8 @@ window.WOW_PVP_DATA = {
     "external": []
   },
   "spellbook_inventory": {
-    "build": "12.1.7.71423",
-    "source_ref": "8cf9e09ce921fd00e21039f85480303e08a31450",
+    "build": "12.1.7.71535",
+    "source_ref": "c8b6462c3660d3589c35a23a5f351b8c47df0294",
     "baseline_spell_ids": [
       408,
       703,
@@ -17577,7 +17586,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "rogue-assassination",
-  "generated_at": "2026-12-18T06:08:35.815791+00:00",
+  "generated_at": "2026-12-18T22:41:08.776624+00:00",
   "validation": {
     "abilities": 11,
     "abilities_with_pvp_mechanics": 11,
@@ -17585,14 +17594,14 @@ window.WOW_PVP_DATA = {
     "changed_tooltips": 24,
     "talents_with_pvp_mechanics": 27,
     "unique_nodes": 110,
-    "tree_build": "12.1.7.71423",
-    "simc_build": "12.1.7.71423",
+    "tree_build": "12.1.7.71535",
+    "simc_build": "12.1.7.71535",
     "drustvar_builds": [
       "12.1.5.70783"
     ],
     "verification_status": "VERIFIED",
     "fetch_error_count": 0,
-    "source_warning_count": 147,
+    "source_warning_count": 149,
     "unresolved_count": 0,
     "review_required_count": 0,
     "fetch_error_examples": [],
@@ -17628,12 +17637,12 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "e7340681fcefc6ce7baf8b841ad5f3d0db92ee7dc94447c1d198db6be1426c33",
-    "captured_at": "2026-12-18T05:51:09.489890+00:00",
+    "snapshot_hash": "9dae6b7cd53fc11fedf515803fd4319a14c554aa7cb6dba9fef1e86906a42f95",
+    "captured_at": "2026-12-18T22:23:58.048520+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
-    "evidence_hash": "9f92ed15a9fa804f87c912910e6ebcb1d309332617d0b34d24e7f7ac82c39b02"
+    "evidence_hash": "55217c601e74d40da1e34e6bae93595b5c795a7812a2467987e4d6bdd8b7030a"
   },
   "coverage": {
     "schema": 1,

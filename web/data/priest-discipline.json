@@ -1,8 +1,8 @@
 {
   "class_name": "Priest",
   "spec_name": "Discipline",
-  "tree_build": "12.1.7.71423",
-  "simc_build": "12.1.7.71423",
+  "tree_build": "12.1.7.71535",
+  "simc_build": "12.1.7.71535",
   "drustvar_builds": [
     "12.1.5.70783"
   ],
@@ -17,9 +17,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -77,9 +77,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -137,9 +137,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -263,9 +263,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -463,9 +463,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -527,9 +527,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -590,9 +590,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -653,9 +653,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -712,9 +712,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -776,9 +776,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -837,9 +837,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -937,9 +937,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -1000,9 +1000,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -1061,9 +1061,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -1122,9 +1122,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -1364,9 +1364,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -1425,9 +1425,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -1489,9 +1489,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -1550,9 +1550,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -1670,9 +1670,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -1734,9 +1734,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -1799,9 +1799,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -1860,9 +1860,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -1921,9 +1921,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -1982,9 +1982,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -2044,9 +2044,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -2232,9 +2232,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -2296,9 +2296,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -2359,9 +2359,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -2420,9 +2420,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -2482,9 +2482,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -2544,9 +2544,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -2608,9 +2608,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -2792,9 +2792,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -2855,9 +2855,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -2918,9 +2918,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -2976,7 +2976,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         },
         {
           "rank": 2,
@@ -2985,7 +2985,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3000,9 +3000,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -3061,9 +3061,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -3125,9 +3125,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -3187,9 +3187,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -3250,9 +3250,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -3313,9 +3313,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -3374,9 +3374,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -3431,7 +3431,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         },
         {
           "rank": 2,
@@ -3440,7 +3440,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3455,9 +3455,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -3516,9 +3516,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -3574,7 +3574,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         },
         {
           "rank": 2,
@@ -3583,7 +3583,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3598,9 +3598,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -3724,7 +3724,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         },
         {
           "rank": 2,
@@ -3744,7 +3744,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3759,9 +3759,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -3822,9 +3822,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -3882,9 +3882,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -3942,9 +3942,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -4002,9 +4002,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -4062,9 +4062,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -4122,9 +4122,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -4208,9 +4208,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -4339,9 +4339,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -4401,9 +4401,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -4463,9 +4463,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -4526,9 +4526,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -4589,9 +4589,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -4650,9 +4650,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -4711,9 +4711,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -4773,9 +4773,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -4836,9 +4836,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -4897,9 +4897,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -4958,9 +4958,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -5021,9 +5021,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -5208,9 +5208,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -5334,9 +5334,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -5397,9 +5397,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -5458,9 +5458,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -5521,9 +5521,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -5586,9 +5586,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -5650,9 +5650,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -5711,9 +5711,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -5774,9 +5774,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -5835,9 +5835,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -5893,7 +5893,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         },
         {
           "rank": 2,
@@ -5902,7 +5902,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -5917,9 +5917,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -5978,9 +5978,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -6036,7 +6036,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         },
         {
           "rank": 2,
@@ -6045,7 +6045,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -6060,9 +6060,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -6125,9 +6125,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -6183,7 +6183,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         },
         {
           "rank": 2,
@@ -6192,7 +6192,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -6207,9 +6207,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -6326,9 +6326,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -6389,9 +6389,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -6451,9 +6451,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -6513,9 +6513,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -6698,9 +6698,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -6760,9 +6760,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -6821,9 +6821,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -6883,9 +6883,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -6941,7 +6941,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         },
         {
           "rank": 2,
@@ -6950,7 +6950,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -6965,9 +6965,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -7022,7 +7022,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         },
         {
           "rank": 2,
@@ -7031,7 +7031,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -7046,9 +7046,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -7108,9 +7108,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -7170,9 +7170,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -7308,9 +7308,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -7369,9 +7369,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -7428,9 +7428,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -7488,9 +7488,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -7612,7 +7612,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         },
         {
           "rank": 2,
@@ -7632,7 +7632,7 @@
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -7647,9 +7647,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -7777,9 +7777,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -7930,7 +7930,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         },
         {
           "rank": 2,
@@ -7939,7 +7939,7 @@
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71423"
+          "build": "12.1.7.71535"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -7954,9 +7954,9 @@
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -8112,9 +8112,9 @@
       "hero_tree": "Oracle",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -8174,9 +8174,9 @@
       "hero_tree": "Oracle",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -8426,9 +8426,9 @@
       "hero_tree": "Oracle",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -8487,9 +8487,9 @@
       "hero_tree": "Oracle",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -8548,9 +8548,9 @@
       "hero_tree": "Oracle",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -8610,9 +8610,9 @@
       "hero_tree": "Oracle",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -8747,9 +8747,9 @@
       "hero_tree": "Oracle",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -8808,9 +8808,9 @@
       "hero_tree": "Oracle",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -8869,9 +8869,9 @@
       "hero_tree": "Oracle",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -8930,9 +8930,9 @@
       "hero_tree": "Oracle",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -8991,9 +8991,9 @@
       "hero_tree": "Oracle",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -9109,9 +9109,9 @@
       "hero_tree": "Oracle",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -9170,9 +9170,9 @@
       "hero_tree": "Oracle",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -9231,9 +9231,9 @@
       "hero_tree": "Oracle",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -9292,9 +9292,9 @@
       "hero_tree": "Oracle",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -9353,9 +9353,9 @@
       "hero_tree": "Oracle",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -9462,9 +9462,9 @@
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -9597,9 +9597,9 @@
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -9715,9 +9715,9 @@
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -9776,9 +9776,9 @@
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -9920,9 +9920,9 @@
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -10038,9 +10038,9 @@
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -10156,9 +10156,9 @@
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -10217,9 +10217,9 @@
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -10278,9 +10278,9 @@
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -10339,9 +10339,9 @@
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -10454,9 +10454,9 @@
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -10515,9 +10515,9 @@
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -10647,9 +10647,9 @@
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -10765,9 +10765,9 @@
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -10883,9 +10883,9 @@
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -10944,9 +10944,9 @@
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -11005,9 +11005,9 @@
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71423",
-        "generated_at": "2026-12-16T00:36:57.915Z",
-        "content_hash": "6018b468b214255dd644dbac3db9fb36",
+        "wow_build": "12.1.7.71535",
+        "generated_at": "2026-12-18T14:19:34.267Z",
+        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Discipline",
@@ -11160,7 +11160,7 @@
         "class_id": 5,
         "spec_id": 256,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71423",
+        "wow_build": "12.1.7.71535",
         "icon": "spell_holy_powerwordshield",
         "icon_candidates": [
           "spell_holy_powerwordshield"
@@ -11196,7 +11196,7 @@
           "status": "EXACT_BUILD_DESCRIPTION",
           "text": "Shields an ally for 15 sec, absorbing (463.8% of Spell Power) damage.",
           "source": "simc_exact_build",
-          "build": "12.1.7.71423",
+          "build": "12.1.7.71535",
           "spell_id": 17,
           "coefficient_values": true
         }
@@ -11282,7 +11282,7 @@
         "class_id": 5,
         "spec_id": 256,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71423",
+        "wow_build": "12.1.7.71535",
         "icon": "spell_holy_holysmite",
         "icon_candidates": [
           "spell_holy_holysmite"
@@ -11385,7 +11385,7 @@
         "class_id": 5,
         "spec_id": 256,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71423",
+        "wow_build": "12.1.7.71535",
         "icon": "spell_shadow_shadowwordpain",
         "icon_candidates": [
           "spell_shadow_shadowwordpain"
@@ -11562,7 +11562,7 @@
         "class_id": 5,
         "spec_id": 256,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71423",
+        "wow_build": "12.1.7.71535",
         "icon": "spell_holy_flashheal",
         "icon_candidates": [
           "spell_holy_flashheal"
@@ -11675,7 +11675,7 @@
         "class_id": 5,
         "spec_id": 256,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71423",
+        "wow_build": "12.1.7.71535",
         "icon": "spell_holy_penance",
         "icon_candidates": [
           "spell_holy_penance"
@@ -11812,7 +11812,7 @@
         "class_id": 5,
         "spec_id": 256,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71423",
+        "wow_build": "12.1.7.71535",
         "icon": "spell_priest_plea_yellow",
         "icon_candidates": [
           "spell_priest_plea_yellow"
@@ -12197,6 +12197,16 @@
     ]
   },
   "source_warnings": [
+    {
+      "source": "wowhead",
+      "spell_id": 108945,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=108945'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "source": "wowhead",
+      "spell_id": 121536,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=121536'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
     {
       "source": "wowhead",
       "spell_id": 132157,
@@ -13686,8 +13696,8 @@
     "external": []
   },
   "spellbook_inventory": {
-    "build": "12.1.7.71423",
-    "source_ref": "8cf9e09ce921fd00e21039f85480303e08a31450",
+    "build": "12.1.7.71535",
+    "source_ref": "c8b6462c3660d3589c35a23a5f351b8c47df0294",
     "baseline_spell_ids": [
       17,
       453,
@@ -16503,7 +16513,7 @@
     }
   },
   "slug": "priest-discipline",
-  "generated_at": "2026-12-18T06:07:26.017017+00:00",
+  "generated_at": "2026-12-18T22:40:29.786955+00:00",
   "validation": {
     "abilities": 6,
     "abilities_with_pvp_mechanics": 6,
@@ -16511,18 +16521,28 @@
     "changed_tooltips": 25,
     "talents_with_pvp_mechanics": 33,
     "unique_nodes": 118,
-    "tree_build": "12.1.7.71423",
-    "simc_build": "12.1.7.71423",
+    "tree_build": "12.1.7.71535",
+    "simc_build": "12.1.7.71535",
     "drustvar_builds": [
       "12.1.5.70783"
     ],
     "verification_status": "VERIFIED",
     "fetch_error_count": 0,
-    "source_warning_count": 129,
+    "source_warning_count": 131,
     "unresolved_count": 0,
     "review_required_count": 0,
     "fetch_error_examples": [],
     "source_warning_examples": [
+      {
+        "source": "wowhead",
+        "spell_id": 108945,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=108945'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      },
+      {
+        "source": "wowhead",
+        "spell_id": 121536,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=121536'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      },
       {
         "source": "wowhead",
         "spell_id": 132157,
@@ -16537,16 +16557,6 @@
         "source": "wowhead",
         "spell_id": 193134,
         "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=193134'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-      },
-      {
-        "source": "wowhead",
-        "spell_id": 194509,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=194509'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-      },
-      {
-        "source": "wowhead",
-        "spell_id": 196704,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=196704'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       }
     ],
     "unresolved_examples": [],
@@ -16554,12 +16564,12 @@
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "e7340681fcefc6ce7baf8b841ad5f3d0db92ee7dc94447c1d198db6be1426c33",
-    "captured_at": "2026-12-18T05:51:09.489890+00:00",
+    "snapshot_hash": "9dae6b7cd53fc11fedf515803fd4319a14c554aa7cb6dba9fef1e86906a42f95",
+    "captured_at": "2026-12-18T22:23:58.048520+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
-    "evidence_hash": "98ff5b57e1eef6ea3974566cd7c6e9d261e081cfab9e546892940511890118f3"
+    "evidence_hash": "870ba96aa98151a9703647b5ca1b0f521431295af94212683ce494baa410b3f2"
   },
   "coverage": {
     "schema": 1,
