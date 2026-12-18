@@ -12737,7 +12737,7 @@ window.WOW_PVP_DATA = {
   },
   "spellbook_inventory": {
     "build": "12.1.7.71423",
-    "source_ref": "a44aea079f1fe0d63052eeded90a9fb7cc6429d8",
+    "source_ref": "8cf9e09ce921fd00e21039f85480303e08a31450",
     "baseline_spell_ids": [
       355913,
       356995,
@@ -15178,7 +15178,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "evoker-preservation",
-  "generated_at": "2026-12-17T22:39:02.345041+00:00",
+  "generated_at": "2026-12-18T06:04:32.775766+00:00",
   "validation": {
     "abilities": 5,
     "abilities_with_pvp_mechanics": 5,
@@ -15229,12 +15229,12 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "d486072e951a184d27e93062b560dbb06174908d71861cd01a2d0e61431dc35a",
-    "captured_at": "2026-12-17T22:26:31.583031+00:00",
+    "snapshot_hash": "e7340681fcefc6ce7baf8b841ad5f3d0db92ee7dc94447c1d198db6be1426c33",
+    "captured_at": "2026-12-18T05:51:09.489890+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
-    "evidence_hash": "a9ab16a80de92f47da9bf0c1ac0abe84aa409ba3e93bd9fd7ef271382b5980b9"
+    "evidence_hash": "9b8e30f0b3f6359bce6dbaf1e84d9d8b29484333e01f2056cda28b4f1e0b0d57"
   },
   "coverage": {
     "schema": 1,

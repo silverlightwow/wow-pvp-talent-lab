@@ -14587,7 +14587,7 @@ window.WOW_PVP_DATA = {
   },
   "spellbook_inventory": {
     "build": "12.1.7.71423",
-    "source_ref": "a44aea079f1fe0d63052eeded90a9fb7cc6429d8",
+    "source_ref": "8cf9e09ce921fd00e21039f85480303e08a31450",
     "baseline_spell_ids": [
       71,
       100,
@@ -17418,7 +17418,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "warrior-protection",
-  "generated_at": "2026-12-17T22:44:31.041033+00:00",
+  "generated_at": "2026-12-18T06:10:53.251464+00:00",
   "validation": {
     "abilities": 11,
     "abilities_with_pvp_mechanics": 11,
@@ -17469,12 +17469,12 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "d486072e951a184d27e93062b560dbb06174908d71861cd01a2d0e61431dc35a",
-    "captured_at": "2026-12-17T22:26:31.583031+00:00",
+    "snapshot_hash": "e7340681fcefc6ce7baf8b841ad5f3d0db92ee7dc94447c1d198db6be1426c33",
+    "captured_at": "2026-12-18T05:51:09.489890+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
-    "evidence_hash": "491ee405d29e513048c1228d93c4e05288c38e53447c092e4f909d465f77c7a2"
+    "evidence_hash": "52cb05740205b9d6b1f9c2fa87222220e3914686dadaceb108f0bcb9d60acff6"
   },
   "coverage": {
     "schema": 1,
