@@ -15540,6 +15540,11 @@ window.WOW_PVP_DATA = {
     },
     {
       "source": "wowhead",
+      "spell_id": 115675,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115675'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "source": "wowhead",
       "spell_id": 123830,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=123830'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
@@ -16613,7 +16618,7 @@ window.WOW_PVP_DATA = {
   },
   "spellbook_inventory": {
     "build": "12.1.7.71535",
-    "source_ref": "77108e9f8ca7a1129506635ad508afead1c8d78a",
+    "source_ref": "995ecb275da63f12976aa1651131e0e0da34cc70",
     "baseline_spell_ids": [
       498,
       642,
@@ -20266,7 +20271,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "paladin-holy",
-  "generated_at": "2026-12-19T05:56:06.377348+00:00",
+  "generated_at": "2026-12-19T12:58:17.490705+00:00",
   "validation": {
     "abilities": 11,
     "abilities_with_pvp_mechanics": 11,
@@ -20281,7 +20286,7 @@ window.WOW_PVP_DATA = {
     ],
     "verification_status": "VERIFIED",
     "fetch_error_count": 0,
-    "source_warning_count": 176,
+    "source_warning_count": 177,
     "unresolved_count": 0,
     "review_required_count": 0,
     "fetch_error_examples": [],
@@ -20317,8 +20322,8 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "a0e98f636b4bb79e72264d55eeed1eeb619895587d0a709f29d29831151a87a1",
-    "captured_at": "2026-12-19T05:41:04.741197+00:00",
+    "snapshot_hash": "1c4d9c10a400dc683d0aacdfcc52475502bc8e9f6af13e444fb3b238ccc87144",
+    "captured_at": "2026-12-19T12:42:56.258526+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,

@@ -2063,7 +2063,7 @@
           "talent_spell_id": 51485,
           "source_spell_id": 116947,
           "effect_index": 1,
-          "effect_text": "Apply Aura (6) | Decrease Movement Speed% (33)",
+          "effect_text": "Apply Aura: Decrease Run Speed %",
           "base_value": -50.0,
           "spell_pvp_multiplier": 0.6,
           "amount_kind": null,
@@ -2080,8 +2080,9 @@
           ],
           "aura_rules": [],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -12662,11 +12663,6 @@
     },
     {
       "source": "wowhead",
-      "spell_id": 116947,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=116947'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
       "spell_id": 123831,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=123831'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
@@ -13640,7 +13636,7 @@
   },
   "spellbook_inventory": {
     "build": "12.1.7.71535",
-    "source_ref": "77108e9f8ca7a1129506635ad508afead1c8d78a",
+    "source_ref": "995ecb275da63f12976aa1651131e0e0da34cc70",
     "baseline_spell_ids": [
       2484,
       2645,
@@ -16487,7 +16483,7 @@
     }
   },
   "slug": "shaman-elemental",
-  "generated_at": "2026-12-19T05:58:05.182526+00:00",
+  "generated_at": "2026-12-19T13:00:03.012527+00:00",
   "validation": {
     "abilities": 6,
     "abilities_with_pvp_mechanics": 6,
@@ -16502,7 +16498,7 @@
     ],
     "verification_status": "VERIFIED",
     "fetch_error_count": 0,
-    "source_warning_count": 144,
+    "source_warning_count": 143,
     "unresolved_count": 0,
     "review_required_count": 0,
     "fetch_error_examples": [],
@@ -16538,8 +16534,8 @@
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "a0e98f636b4bb79e72264d55eeed1eeb619895587d0a709f29d29831151a87a1",
-    "captured_at": "2026-12-19T05:41:04.741197+00:00",
+    "snapshot_hash": "1c4d9c10a400dc683d0aacdfcc52475502bc8e9f6af13e444fb3b238ccc87144",
+    "captured_at": "2026-12-19T12:42:56.258526+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
