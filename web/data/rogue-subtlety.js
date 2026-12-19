@@ -9596,7 +9596,7 @@ window.WOW_PVP_DATA = {
             "source_line": "Fazed enemies take $441224s1% more damage from you and cannot parry your attacks.",
             "rendered_line": "Fazed enemies take 5% more damage from you and cannot parry your attacks.",
             "source_build": "12.1.7.71535",
-            "source_ref": "995ecb275da63f12976aa1651131e0e0da34cc70"
+            "source_ref": "5f60698efee2d4fa245d35ddf6c5bb450e71667c"
           }
         }
       ],
@@ -13201,7 +13201,7 @@ window.WOW_PVP_DATA = {
           "source_line": "Fazed enemies take $441224s1% more damage from you and cannot parry your attacks.",
           "rendered_line": "Fazed enemies take 5% more damage from you and cannot parry your attacks.",
           "source_build": "12.1.7.71535",
-          "source_ref": "995ecb275da63f12976aa1651131e0e0da34cc70"
+          "source_ref": "5f60698efee2d4fa245d35ddf6c5bb450e71667c"
         }
       }
     ],
@@ -14023,7 +14023,7 @@ window.WOW_PVP_DATA = {
   },
   "spellbook_inventory": {
     "build": "12.1.7.71535",
-    "source_ref": "995ecb275da63f12976aa1651131e0e0da34cc70",
+    "source_ref": "5f60698efee2d4fa245d35ddf6c5bb450e71667c",
     "baseline_spell_ids": [
       53,
       408,
@@ -17202,7 +17202,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "rogue-subtlety",
-  "generated_at": "2026-12-19T12:59:50.281492+00:00",
+  "generated_at": "2026-12-19T21:55:40.241074+00:00",
   "validation": {
     "abilities": 10,
     "abilities_with_pvp_mechanics": 10,
@@ -17253,8 +17253,8 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "1c4d9c10a400dc683d0aacdfcc52475502bc8e9f6af13e444fb3b238ccc87144",
-    "captured_at": "2026-12-19T12:42:56.258526+00:00",
+    "snapshot_hash": "7a97ad51f6a9878d550312df9b377afb9d98097e412ee64ea870221f40737744",
+    "captured_at": "2026-12-19T21:38:33.856781+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
