@@ -17413,7 +17413,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "warrior-protection",
-  "generated_at": "2026-12-19T21:57:46.256578+00:00",
+  "generated_at": "2026-12-20T05:53:57.577484+00:00",
   "validation": {
     "abilities": 11,
     "abilities_with_pvp_mechanics": 11,
@@ -17464,8 +17464,8 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "7a97ad51f6a9878d550312df9b377afb9d98097e412ee64ea870221f40737744",
-    "captured_at": "2026-12-19T21:38:33.856781+00:00",
+    "snapshot_hash": "e7f8636e7a013caf253a915d7d2861dbf0683bce50e729988eb1c4aa7f920987",
+    "captured_at": "2026-12-20T05:35:07.034919+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
