@@ -16183,7 +16183,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "druid-guardian",
-  "generated_at": "2026-12-20T13:00:51.512632+00:00",
+  "generated_at": "2026-12-20T22:07:08.766697+00:00",
   "validation": {
     "abilities": 6,
     "abilities_with_pvp_mechanics": 6,
@@ -16234,8 +16234,8 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "098e2d5c83ed6de22e8fa76dd698baea40b65ce03e2fc7b7910cae9616caaa45",
-    "captured_at": "2026-12-20T12:48:43.255740+00:00",
+    "snapshot_hash": "a58b1175c9f1b2235442f949e1925445e79fcfa52c5d7457c31b3acd795ecfb2",
+    "captured_at": "2026-12-20T21:53:48.537370+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
