@@ -16806,7 +16806,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "priest-shadow",
-  "generated_at": "2026-12-20T22:11:27.800874+00:00",
+  "generated_at": "2026-12-21T06:28:45.452331+00:00",
   "validation": {
     "abilities": 4,
     "abilities_with_pvp_mechanics": 4,
@@ -16857,8 +16857,8 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "a58b1175c9f1b2235442f949e1925445e79fcfa52c5d7457c31b3acd795ecfb2",
-    "captured_at": "2026-12-20T21:53:48.537370+00:00",
+    "snapshot_hash": "7bac37740222f550d019446816775bd934fc89d54192f434021f36f004a1478b",
+    "captured_at": "2026-12-21T06:12:50.526105+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,

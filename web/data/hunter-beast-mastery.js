@@ -12126,11 +12126,6 @@ window.WOW_PVP_DATA = {
     },
     {
       "source": "wowhead",
-      "spell_id": 109304,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=109304'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
       "spell_id": 135299,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=135299'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
@@ -16976,7 +16971,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "hunter-beast-mastery",
-  "generated_at": "2026-12-20T22:08:01.065731+00:00",
+  "generated_at": "2026-12-21T06:26:07.453910+00:00",
   "validation": {
     "abilities": 4,
     "abilities_with_pvp_mechanics": 4,
@@ -16991,7 +16986,7 @@ window.WOW_PVP_DATA = {
     ],
     "verification_status": "VERIFIED",
     "fetch_error_count": 0,
-    "source_warning_count": 153,
+    "source_warning_count": 152,
     "unresolved_count": 0,
     "review_required_count": 0,
     "fetch_error_examples": [],
@@ -17027,8 +17022,8 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "a58b1175c9f1b2235442f949e1925445e79fcfa52c5d7457c31b3acd795ecfb2",
-    "captured_at": "2026-12-20T21:53:48.537370+00:00",
+    "snapshot_hash": "7bac37740222f550d019446816775bd934fc89d54192f434021f36f004a1478b",
+    "captured_at": "2026-12-21T06:12:50.526105+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
