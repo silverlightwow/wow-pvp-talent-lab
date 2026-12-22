@@ -1,8 +1,8 @@
 window.WOW_PVP_DATA = {
   "class_name": "Priest",
   "spec_name": "Shadow",
-  "tree_build": "12.1.7.71535",
-  "simc_build": "12.1.7.71535",
+  "tree_build": "12.1.7.71586",
+  "simc_build": "12.1.7.71586",
   "drustvar_builds": [
     "12.1.5.70783"
   ],
@@ -17,9 +17,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -77,9 +77,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -137,9 +137,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -273,9 +273,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -403,9 +403,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -467,9 +467,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -530,9 +530,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -593,9 +593,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -652,9 +652,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -716,9 +716,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -777,9 +777,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -877,9 +877,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -940,9 +940,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -1001,9 +1001,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -1062,9 +1062,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -1168,9 +1168,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -1229,9 +1229,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -1293,9 +1293,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -1354,9 +1354,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -1474,9 +1474,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -1538,9 +1538,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -1603,9 +1603,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -1664,9 +1664,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -1725,9 +1725,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -1786,9 +1786,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -1848,9 +1848,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -2036,9 +2036,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -2100,9 +2100,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -2163,9 +2163,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -2224,9 +2224,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -2286,9 +2286,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -2348,9 +2348,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -2412,9 +2412,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -2616,9 +2616,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -2679,9 +2679,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -2742,9 +2742,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -2800,7 +2800,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         },
         {
           "rank": 2,
@@ -2809,7 +2809,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -2824,9 +2824,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -2885,9 +2885,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -2949,9 +2949,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -3011,9 +3011,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -3074,9 +3074,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -3137,9 +3137,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -3198,9 +3198,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -3255,7 +3255,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         },
         {
           "rank": 2,
@@ -3264,7 +3264,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3279,9 +3279,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -3340,9 +3340,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -3398,7 +3398,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         },
         {
           "rank": 2,
@@ -3407,7 +3407,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3422,9 +3422,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -3548,7 +3548,7 @@ window.WOW_PVP_DATA = {
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         },
         {
           "rank": 2,
@@ -3568,7 +3568,7 @@ window.WOW_PVP_DATA = {
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3583,9 +3583,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -3646,9 +3646,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -3706,9 +3706,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -3766,9 +3766,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -3826,9 +3826,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -3886,9 +3886,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -3946,9 +3946,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -4123,9 +4123,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -4241,9 +4241,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -4302,9 +4302,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -4363,9 +4363,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -4424,9 +4424,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -4485,9 +4485,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -4546,9 +4546,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -4681,9 +4681,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -4815,9 +4815,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -4879,9 +4879,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -4940,9 +4940,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -5003,9 +5003,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -5066,9 +5066,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -5127,9 +5127,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -5268,9 +5268,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -5329,9 +5329,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -5392,9 +5392,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -5454,9 +5454,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -5515,9 +5515,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -5579,9 +5579,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -5642,9 +5642,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -5774,9 +5774,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -5911,9 +5911,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -5972,9 +5972,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -6034,9 +6034,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -6095,9 +6095,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -6154,7 +6154,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         },
         {
           "rank": 2,
@@ -6163,7 +6163,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -6178,9 +6178,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -6242,9 +6242,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -6306,9 +6306,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -6368,9 +6368,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -6427,7 +6427,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         },
         {
           "rank": 2,
@@ -6436,7 +6436,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -6451,9 +6451,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -6514,9 +6514,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -6578,9 +6578,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -6642,9 +6642,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -6703,9 +6703,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -6768,9 +6768,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -6831,9 +6831,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -6959,9 +6959,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -7017,7 +7017,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         },
         {
           "rank": 2,
@@ -7026,7 +7026,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -7041,9 +7041,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -7102,9 +7102,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -7161,7 +7161,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         },
         {
           "rank": 2,
@@ -7170,7 +7170,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -7185,9 +7185,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -7246,9 +7246,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -7304,7 +7304,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         },
         {
           "rank": 2,
@@ -7313,7 +7313,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -7328,9 +7328,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -7456,9 +7456,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -7516,9 +7516,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -7720,9 +7720,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -7873,9 +7873,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -8118,9 +8118,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -8175,9 +8175,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -8311,7 +8311,7 @@ window.WOW_PVP_DATA = {
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         },
         {
           "rank": 2,
@@ -8331,7 +8331,7 @@ window.WOW_PVP_DATA = {
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -8346,9 +8346,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -8403,9 +8403,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Archon",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -8600,7 +8600,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 120644,
           "source_spell_id": 120696,
           "effect_index": 1,
-          "effect_text": "School Damage (Holy) (SP mod: 1.442)",
+          "effect_text": "School Damage (2): holy (SP mod: 1.442)",
           "base_value": null,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": "direct",
@@ -8642,11 +8642,12 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "wowhead",
+            "simc",
+            "drustvar",
             "simc_generated"
           ],
           "source_notes": [],
-          "confidence": "medium"
+          "confidence": "high"
         }
       ],
       "render_effect_count": 1,
@@ -8663,9 +8664,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Archon",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -8724,9 +8725,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Archon",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -8785,9 +8786,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Archon",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -8959,9 +8960,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Archon",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -9067,9 +9068,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Archon",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -9128,9 +9129,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Archon",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -9189,9 +9190,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Archon",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -9250,9 +9251,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Archon",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -9358,9 +9359,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Archon",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -9419,9 +9420,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Archon",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -9480,9 +9481,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Archon",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -9541,9 +9542,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Archon",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -9602,9 +9603,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Archon",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -9663,9 +9664,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Archon",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -9724,9 +9725,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Archon",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -9832,9 +9833,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Archon",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -9893,9 +9894,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Archon",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -9955,9 +9956,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -10157,9 +10158,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -10275,9 +10276,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -10336,9 +10337,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -10480,9 +10481,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -10588,9 +10589,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -10696,9 +10697,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -10757,9 +10758,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -10818,9 +10819,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -10879,9 +10880,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -10994,9 +10995,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -11055,9 +11056,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -11187,9 +11188,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -11295,9 +11296,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -11413,9 +11414,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -11474,9 +11475,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -11535,9 +11536,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Voidweaver",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Priest",
         "class_id": 5,
         "spec_name": "Shadow",
@@ -11680,7 +11681,7 @@ window.WOW_PVP_DATA = {
         "class_id": 5,
         "spec_id": 258,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71535",
+        "wow_build": "12.1.7.71586",
         "icon": "spell_holy_powerwordshield",
         "icon_candidates": [
           "spell_holy_powerwordshield"
@@ -11716,7 +11717,7 @@ window.WOW_PVP_DATA = {
           "status": "EXACT_BUILD_DESCRIPTION",
           "text": "Shields an ally for 15 sec, absorbing (463.8% of Spell Power) damage.",
           "source": "simc_exact_build",
-          "build": "12.1.7.71535",
+          "build": "12.1.7.71586",
           "spell_id": 17,
           "coefficient_values": true
         }
@@ -11781,7 +11782,7 @@ window.WOW_PVP_DATA = {
         "class_id": 5,
         "spec_id": 258,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71535",
+        "wow_build": "12.1.7.71586",
         "icon": "spell_shadow_shadowwordpain",
         "icon_candidates": [
           "spell_shadow_shadowwordpain"
@@ -11948,7 +11949,7 @@ window.WOW_PVP_DATA = {
         "class_id": 5,
         "spec_id": 258,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71535",
+        "wow_build": "12.1.7.71586",
         "icon": "spell_shadow_siphonmana",
         "icon_candidates": [
           "spell_shadow_siphonmana"
@@ -12053,7 +12054,7 @@ window.WOW_PVP_DATA = {
         "class_id": 5,
         "spec_id": 258,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71535",
+        "wow_build": "12.1.7.71586",
         "icon": "spell_holy_stoicism",
         "icon_candidates": [
           "spell_holy_stoicism"
@@ -12099,7 +12100,7 @@ window.WOW_PVP_DATA = {
           "status": "EXACT_BUILD_DESCRIPTION",
           "text": "A touch of darkness that causes (466.69% of Spell Power) Shadow damage over 21 sec, and heals you for 30% of damage dealt. If Vampiric Touch is dispelled, the dispeller flees in Horror for 3 sec.\nGenerates 4 Insanity.",
           "source": "simc_exact_build",
-          "build": "12.1.7.71535",
+          "build": "12.1.7.71586",
           "spell_id": 34914,
           "coefficient_values": true
         }
@@ -12512,6 +12513,11 @@ window.WOW_PVP_DATA = {
       "source": "wowhead",
       "spell_id": 120644,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=120644'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "source": "wowhead",
+      "spell_id": 121536,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=121536'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -13107,6 +13113,11 @@ window.WOW_PVP_DATA = {
       "source": "wowhead",
       "spell_id": 120692,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=120692'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "source": "wowhead",
+      "spell_id": 120696,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=120696'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -14069,8 +14080,8 @@ window.WOW_PVP_DATA = {
     "external": []
   },
   "spellbook_inventory": {
-    "build": "12.1.7.71535",
-    "source_ref": "5f60698efee2d4fa245d35ddf6c5bb450e71667c",
+    "build": "12.1.7.71586",
+    "source_ref": "1aa12f982efa1b4a55bd51c8e2fbe03b2dfbaf36",
     "baseline_spell_ids": [
       17,
       453,
@@ -16800,7 +16811,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "priest-shadow",
-  "generated_at": "2026-12-22T14:50:04.860492+00:00",
+  "generated_at": "2026-12-22T23:47:02.521614+00:00",
   "validation": {
     "abilities": 4,
     "abilities_with_pvp_mechanics": 4,
@@ -16808,14 +16819,14 @@ window.WOW_PVP_DATA = {
     "changed_tooltips": 24,
     "talents_with_pvp_mechanics": 36,
     "unique_nodes": 120,
-    "tree_build": "12.1.7.71535",
-    "simc_build": "12.1.7.71535",
+    "tree_build": "12.1.7.71586",
+    "simc_build": "12.1.7.71586",
     "drustvar_builds": [
       "12.1.5.70783"
     ],
     "verification_status": "VERIFIED",
     "fetch_error_count": 0,
-    "source_warning_count": 145,
+    "source_warning_count": 147,
     "unresolved_count": 0,
     "review_required_count": 0,
     "fetch_error_examples": [],
@@ -16832,6 +16843,11 @@ window.WOW_PVP_DATA = {
       },
       {
         "source": "wowhead",
+        "spell_id": 121536,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=121536'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      },
+      {
+        "source": "wowhead",
         "spell_id": 132157,
         "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=132157'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       },
@@ -16839,11 +16855,6 @@ window.WOW_PVP_DATA = {
         "source": "wowhead",
         "spell_id": 155271,
         "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=155271'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-      },
-      {
-        "source": "wowhead",
-        "spell_id": 193063,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=193063'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       }
     ],
     "unresolved_examples": [],
@@ -16851,12 +16862,12 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "c4e2b50a18cc08adc177b4c99a23c2e97f1e338af05b98fa30cb7a184679cc57",
-    "captured_at": "2026-12-22T14:32:56.606532+00:00",
+    "snapshot_hash": "3977c5ff8cb283eb356c3b8f302cb2bfc1878c5685b4780e0ad24af465253699",
+    "captured_at": "2026-12-22T23:30:41.849765+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
-    "evidence_hash": "870ba96aa98151a9703647b5ca1b0f521431295af94212683ce494baa410b3f2"
+    "evidence_hash": "9478df3e4c25989dedf6d2b816af3aedc1e6bcbb7cfd57447c0ab9f837443c6d"
   },
   "coverage": {
     "schema": 1,

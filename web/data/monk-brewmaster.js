@@ -1,8 +1,8 @@
 window.WOW_PVP_DATA = {
   "class_name": "Monk",
   "spec_name": "Brewmaster",
-  "tree_build": "12.1.7.71535",
-  "simc_build": "12.1.7.71535",
+  "tree_build": "12.1.7.71586",
+  "simc_build": "12.1.7.71586",
   "drustvar_builds": [
     "12.1.5.70783"
   ],
@@ -17,9 +17,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -77,9 +77,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -137,9 +137,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -197,9 +197,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -259,9 +259,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -323,9 +323,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -449,9 +449,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -513,9 +513,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -575,9 +575,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -639,9 +639,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -700,9 +700,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -764,9 +764,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -825,9 +825,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -889,9 +889,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -952,9 +952,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -1013,9 +1013,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -1077,9 +1077,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -1138,9 +1138,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -1203,9 +1203,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -1264,9 +1264,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -1322,7 +1322,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         },
         {
           "rank": 2,
@@ -1331,7 +1331,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -1346,9 +1346,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -1483,9 +1483,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -1620,9 +1620,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -1685,9 +1685,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -1746,9 +1746,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -1810,9 +1810,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -1874,9 +1874,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -1935,9 +1935,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -1998,9 +1998,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -2061,9 +2061,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -2118,7 +2118,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         },
         {
           "rank": 2,
@@ -2127,7 +2127,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -2142,9 +2142,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -2205,9 +2205,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -2268,9 +2268,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -2392,9 +2392,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -2454,9 +2454,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -2517,9 +2517,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -2581,9 +2581,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -2702,9 +2702,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -2763,9 +2763,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -2829,7 +2829,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 388917,
           "source_spell_id": 115203,
           "effect_index": 2,
-          "effect_text": "Dummy (3)",
+          "effect_text": "Dummy",
           "base_value": -20.0,
           "spell_pvp_multiplier": 1.5,
           "amount_kind": null,
@@ -2846,8 +2846,9 @@ window.WOW_PVP_DATA = {
           ],
           "aura_rules": [],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -2868,9 +2869,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -2931,9 +2932,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -2993,9 +2994,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -3055,9 +3056,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -3175,9 +3176,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -3238,9 +3239,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -3301,9 +3302,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -3364,9 +3365,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -3427,9 +3428,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -3486,9 +3487,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -3548,9 +3549,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -3607,7 +3608,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         },
         {
           "rank": 2,
@@ -3616,7 +3617,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3631,9 +3632,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -3693,9 +3694,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -3756,9 +3757,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -3818,9 +3819,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -3876,7 +3877,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         },
         {
           "rank": 2,
@@ -3885,7 +3886,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -3900,9 +3901,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -4016,9 +4017,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -4076,9 +4077,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -4137,9 +4138,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -4198,9 +4199,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -4258,9 +4259,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -4317,9 +4318,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -4463,9 +4464,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -4526,9 +4527,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -4589,9 +4590,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -4650,9 +4651,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -4712,9 +4713,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -4774,9 +4775,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -4836,9 +4837,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -4898,9 +4899,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -4959,9 +4960,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -5023,9 +5024,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -5201,9 +5202,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -5339,9 +5340,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -5403,9 +5404,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -5464,9 +5465,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -5527,9 +5528,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -5590,9 +5591,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -5652,9 +5653,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -5788,9 +5789,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -5850,9 +5851,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -5912,9 +5913,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -5975,9 +5976,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -6036,9 +6037,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -6218,9 +6219,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -6284,9 +6285,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -6349,9 +6350,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -6414,9 +6415,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -6477,9 +6478,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -6540,9 +6541,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -6603,9 +6604,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -6666,9 +6667,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -6729,9 +6730,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -6792,9 +6793,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -6934,7 +6935,7 @@ window.WOW_PVP_DATA = {
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         },
         {
           "rank": 2,
@@ -6954,7 +6955,7 @@ window.WOW_PVP_DATA = {
             }
           ],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -6969,9 +6970,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -7032,9 +7033,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -7095,9 +7096,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -7158,9 +7159,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -7281,9 +7282,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -7342,9 +7343,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -7401,7 +7402,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         },
         {
           "rank": 2,
@@ -7410,7 +7411,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -7425,9 +7426,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -7563,9 +7564,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -7628,9 +7629,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -7687,7 +7688,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         },
         {
           "rank": 2,
@@ -7696,7 +7697,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -7711,9 +7712,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -7892,9 +7893,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -8093,9 +8094,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -8156,9 +8157,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -8219,9 +8220,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -8282,9 +8283,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -8346,9 +8347,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -8405,9 +8406,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -8537,9 +8538,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -8669,9 +8670,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -8730,9 +8731,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -8789,9 +8790,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -8848,9 +8849,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -8905,9 +8906,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -8957,7 +8958,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         },
         {
           "rank": 2,
@@ -8966,7 +8967,7 @@ window.WOW_PVP_DATA = {
           "tooltip_changed": false,
           "changes": [],
           "source": "simc_exact_build_trait_rank",
-          "build": "12.1.7.71535"
+          "build": "12.1.7.71586"
         }
       ],
       "player_description_status": "AVAILABLE"
@@ -8981,9 +8982,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": null,
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -9038,9 +9039,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -9173,9 +9174,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -9234,9 +9235,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -9295,9 +9296,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -9356,9 +9357,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -9417,9 +9418,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -9551,9 +9552,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -9612,9 +9613,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -9673,9 +9674,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -9734,9 +9735,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -9795,9 +9796,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -9856,9 +9857,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -9917,9 +9918,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -9978,9 +9979,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -10039,9 +10040,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -10100,9 +10101,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -10161,9 +10162,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Shado-Pan",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -10223,9 +10224,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -10332,9 +10333,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -10450,9 +10451,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -10511,9 +10512,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -10572,9 +10573,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -10633,9 +10634,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -11111,9 +11112,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -11172,9 +11173,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -11233,9 +11234,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -11294,9 +11295,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -11355,9 +11356,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -11416,9 +11417,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -11477,9 +11478,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -11538,9 +11539,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -11599,9 +11600,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -11660,9 +11661,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -11721,9 +11722,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -11782,9 +11783,9 @@ window.WOW_PVP_DATA = {
       "hero_tree": "Master of Harmony",
       "tree_data": {
         "source": "raidbots",
-        "wow_build": "12.1.7.71535",
-        "generated_at": "2026-12-18T14:19:34.267Z",
-        "content_hash": "cc25769cbe07bfd707f350d5b4c409ff",
+        "wow_build": "12.1.7.71586",
+        "generated_at": "2026-12-22T15:37:20.239Z",
+        "content_hash": "35aa12b2d6dde86f7e09e1e7b53b704d",
         "class_name": "Monk",
         "class_id": 10,
         "spec_name": "Brewmaster",
@@ -11854,7 +11855,7 @@ window.WOW_PVP_DATA = {
         "class_id": 10,
         "spec_id": 268,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71535",
+        "wow_build": "12.1.7.71586",
         "icon": "ability_monk_tigerpalm",
         "icon_candidates": [
           "ability_monk_tigerpalm"
@@ -11959,7 +11960,7 @@ window.WOW_PVP_DATA = {
         "class_id": 10,
         "spec_id": 268,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71535",
+        "wow_build": "12.1.7.71586",
         "icon": "ability_monk_roundhousekick",
         "icon_candidates": [
           "ability_monk_roundhousekick"
@@ -12083,7 +12084,7 @@ window.WOW_PVP_DATA = {
         "class_id": 10,
         "spec_id": 268,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71535",
+        "wow_build": "12.1.7.71586",
         "icon": "ability_monk_cracklingjadelightning",
         "icon_candidates": [
           "ability_monk_cracklingjadelightning"
@@ -12134,7 +12135,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 117952,
           "source_spell_id": 117952,
           "effect_index": 1,
-          "effect_text": "Apply Aura: Periodic Damage",
+          "effect_text": "Apply Aura (6) | Periodic Damage (3): nature every 1 seconds (AP mod: 0.056)",
           "base_value": null,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": "periodic",
@@ -12157,11 +12158,12 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "wowhead",
+            "simc",
+            "drustvar",
             "simc_generated"
           ],
           "source_notes": [],
-          "confidence": "medium"
+          "confidence": "high"
         }
       ],
       "render_effect_count": 1,
@@ -12186,7 +12188,7 @@ window.WOW_PVP_DATA = {
         "class_id": 10,
         "spec_id": 268,
         "source": "simc_exact_build_spellbook",
-        "wow_build": "12.1.7.71535",
+        "wow_build": "12.1.7.71586",
         "icon": "ability_monk_cranekick_new",
         "icon_candidates": [
           "ability_monk_cranekick_new"
@@ -12602,18 +12604,8 @@ window.WOW_PVP_DATA = {
   "source_warnings": [
     {
       "source": "wowhead",
-      "spell_id": 115008,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115008'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
       "spell_id": 115078,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115078'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 115173,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115173'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -12622,23 +12614,8 @@ window.WOW_PVP_DATA = {
     },
     {
       "source": "wowhead",
-      "spell_id": 115315,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115315'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
       "spell_id": 115399,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115399'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 116095,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=116095'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 116705,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=116705'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -12647,8 +12624,13 @@ window.WOW_PVP_DATA = {
     },
     {
       "source": "wowhead",
-      "spell_id": 116847,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=116847'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      "spell_id": 116844,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=116844'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "source": "wowhead",
+      "spell_id": 119582,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=119582'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -13332,23 +13314,23 @@ window.WOW_PVP_DATA = {
     },
     {
       "source": "wowhead",
-      "spell_id": 115203,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115203'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 115546,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115546'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
       "spell_id": 116670,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=116670'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
-      "spell_id": 117959,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=117959'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      "spell_id": 116812,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=116812'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "source": "wowhead",
+      "spell_id": 117906,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=117906'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "source": "wowhead",
+      "spell_id": 117952,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=117952'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -14371,8 +14353,8 @@ window.WOW_PVP_DATA = {
     "external": []
   },
   "spellbook_inventory": {
-    "build": "12.1.7.71535",
-    "source_ref": "5f60698efee2d4fa245d35ddf6c5bb450e71667c",
+    "build": "12.1.7.71586",
+    "source_ref": "1aa12f982efa1b4a55bd51c8e2fbe03b2dfbaf36",
     "baseline_spell_ids": [
       8647,
       100780,
@@ -17098,7 +17080,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "monk-brewmaster",
-  "generated_at": "2026-12-22T14:48:01.211046+00:00",
+  "generated_at": "2026-12-22T23:45:00.178596+00:00",
   "validation": {
     "abilities": 4,
     "abilities_with_pvp_mechanics": 4,
@@ -17106,32 +17088,22 @@ window.WOW_PVP_DATA = {
     "changed_tooltips": 22,
     "talents_with_pvp_mechanics": 25,
     "unique_nodes": 124,
-    "tree_build": "12.1.7.71535",
-    "simc_build": "12.1.7.71535",
+    "tree_build": "12.1.7.71586",
+    "simc_build": "12.1.7.71586",
     "drustvar_builds": [
       "12.1.5.70783"
     ],
     "verification_status": "VERIFIED",
     "fetch_error_count": 0,
-    "source_warning_count": 186,
+    "source_warning_count": 182,
     "unresolved_count": 0,
     "review_required_count": 0,
     "fetch_error_examples": [],
     "source_warning_examples": [
       {
         "source": "wowhead",
-        "spell_id": 115008,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115008'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-      },
-      {
-        "source": "wowhead",
         "spell_id": 115078,
         "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115078'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-      },
-      {
-        "source": "wowhead",
-        "spell_id": 115173,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115173'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       },
       {
         "source": "wowhead",
@@ -17140,8 +17112,18 @@ window.WOW_PVP_DATA = {
       },
       {
         "source": "wowhead",
-        "spell_id": 115315,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115315'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+        "spell_id": 115399,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=115399'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      },
+      {
+        "source": "wowhead",
+        "spell_id": 116841,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=116841'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      },
+      {
+        "source": "wowhead",
+        "spell_id": 116844,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=116844'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       }
     ],
     "unresolved_examples": [],
@@ -17149,12 +17131,12 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "c4e2b50a18cc08adc177b4c99a23c2e97f1e338af05b98fa30cb7a184679cc57",
-    "captured_at": "2026-12-22T14:32:56.606532+00:00",
+    "snapshot_hash": "3977c5ff8cb283eb356c3b8f302cb2bfc1878c5685b4780e0ad24af465253699",
+    "captured_at": "2026-12-22T23:30:41.849765+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
-    "evidence_hash": "c284128842c4e85cd343cb1aa48d27f7e3a401e8286ffee55aa2aef5294ea1ed"
+    "evidence_hash": "b0ca90247ee1ef6d3f9961adf2835d805845c0606ba8dc363c2c55f8c36b5d93"
   },
   "coverage": {
     "schema": 1,
