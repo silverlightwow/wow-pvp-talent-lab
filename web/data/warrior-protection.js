@@ -1073,7 +1073,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 107570,
           "source_spell_id": 107570,
           "effect_index": 1,
-          "effect_text": "School Damage (Physical) (AP mod: 0.285 )",
+          "effect_text": "School Damage (2): physical (AP mod: 0.285)",
           "base_value": null,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": "direct",
@@ -1096,10 +1096,11 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "wowhead"
+            "simc",
+            "drustvar"
           ],
           "source_notes": [],
-          "confidence": "medium"
+          "confidence": "high"
         }
       ],
       "render_effect_count": 1,
@@ -13002,6 +13003,11 @@ window.WOW_PVP_DATA = {
   "source_warnings": [
     {
       "source": "wowhead",
+      "spell_id": 107570,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=107570'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "source": "wowhead",
       "spell_id": 152278,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=152278'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
@@ -17418,7 +17424,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "warrior-protection",
-  "generated_at": "2026-12-21T16:25:29.865778+00:00",
+  "generated_at": "2026-12-22T01:19:27.868027+00:00",
   "validation": {
     "abilities": 11,
     "abilities_with_pvp_mechanics": 11,
@@ -17433,11 +17439,16 @@ window.WOW_PVP_DATA = {
     ],
     "verification_status": "VERIFIED",
     "fetch_error_count": 0,
-    "source_warning_count": 149,
+    "source_warning_count": 150,
     "unresolved_count": 0,
     "review_required_count": 0,
     "fetch_error_examples": [],
     "source_warning_examples": [
+      {
+        "source": "wowhead",
+        "spell_id": 107570,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=107570'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      },
       {
         "source": "wowhead",
         "spell_id": 152278,
@@ -17457,11 +17468,6 @@ window.WOW_PVP_DATA = {
         "source": "wowhead",
         "spell_id": 202163,
         "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=202163'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-      },
-      {
-        "source": "wowhead",
-        "spell_id": 202168,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=202168'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       }
     ],
     "unresolved_examples": [],
@@ -17469,8 +17475,8 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "6f1aeabb34ed380d6c65e4432f1f9ed59d5608f7a27ce18ceb6b17598b7ba0f1",
-    "captured_at": "2026-12-21T16:05:36.327396+00:00",
+    "snapshot_hash": "e4d487e902d56e6c4853f7d2a69d9026349b4b526aa5bc15337334cf20173764",
+    "captured_at": "2026-12-22T00:58:34.963364+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
@@ -19712,6 +19718,27 @@ window.WOW_PVP_DATA = {
       {
         "key": [
           "talents",
+          112198,
+          107570,
+          107570,
+          1
+        ],
+        "amount_kind": "direct",
+        "values": {
+          "base_value": 0,
+          "spell_pvp_multiplier": 1.0,
+          "aura_factor": 0.85,
+          "final_pvp_multiplier": 0.85,
+          "final_pvp_value": null,
+          "simc_sp_coefficient": null,
+          "simc_ap_coefficient": 0.285,
+          "scaled_base_value": null,
+          "scaled_final_pvp_value": null
+        }
+      },
+      {
+        "key": [
+          "talents",
           112208,
           6544,
           52174,
@@ -20613,6 +20640,6 @@ window.WOW_PVP_DATA = {
         }
       }
     ],
-    "independent_hash": "4c1d23761e16198895155a68b9354d010e530f5886fc8272b6cd6452be102575"
+    "independent_hash": "ec2c4c6f98a6cda22f3f2f245066a9fe930c004fd3589373bfc1a0b7c000ad3c"
   }
 };
