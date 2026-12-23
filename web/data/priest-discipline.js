@@ -368,7 +368,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 132157,
           "source_spell_id": 132157,
           "effect_index": 1,
-          "effect_text": "School Damage (Holy) (SP mod: 0.4095)",
+          "effect_text": "School Damage (2): holy (SP mod: 0.4095)",
           "base_value": null,
           "spell_pvp_multiplier": 1.0,
           "amount_kind": "direct",
@@ -391,10 +391,11 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "wowhead"
+            "simc",
+            "drustvar"
           ],
           "source_notes": [],
-          "confidence": "medium"
+          "confidence": "high"
         },
         {
           "display_formulas": [],
@@ -12198,8 +12199,8 @@ window.WOW_PVP_DATA = {
   "source_warnings": [
     {
       "source": "wowhead",
-      "spell_id": 121536,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=121536'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      "spell_id": 132157,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=132157'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -13686,7 +13687,7 @@ window.WOW_PVP_DATA = {
   },
   "spellbook_inventory": {
     "build": "12.1.7.71586",
-    "source_ref": "fe1bb761342a4dfd5c886c5a38f922cafdddccf8",
+    "source_ref": "e6fb4766a00b1621d3fc744faf8a4265c2d2eb90",
     "baseline_spell_ids": [
       17,
       453,
@@ -16502,7 +16503,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "priest-discipline",
-  "generated_at": "2026-12-23T14:31:40.978478+00:00",
+  "generated_at": "2026-12-23T23:43:41.551034+00:00",
   "validation": {
     "abilities": 6,
     "abilities_with_pvp_mechanics": 6,
@@ -16524,8 +16525,8 @@ window.WOW_PVP_DATA = {
     "source_warning_examples": [
       {
         "source": "wowhead",
-        "spell_id": 121536,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=121536'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+        "spell_id": 132157,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=132157'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       },
       {
         "source": "wowhead",
@@ -16553,8 +16554,8 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "c8e6a9ef5b88ad010dab316505643b08aed19d7862a07a94f961de2b99beed92",
-    "captured_at": "2026-12-23T14:15:38.709482+00:00",
+    "snapshot_hash": "54e50eec394bdcaac96ed6fb2208789a0594b38b86cd000a0abff9bef7369c7d",
+    "captured_at": "2026-12-23T23:28:23.559983+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
@@ -18063,6 +18064,27 @@ window.WOW_PVP_DATA = {
           "talents",
           103870,
           132157,
+          132157,
+          1
+        ],
+        "amount_kind": "direct",
+        "values": {
+          "base_value": 0,
+          "spell_pvp_multiplier": 1.0,
+          "aura_factor": 1.5,
+          "final_pvp_multiplier": 1.5,
+          "final_pvp_value": null,
+          "simc_sp_coefficient": 0.4095,
+          "simc_ap_coefficient": null,
+          "scaled_base_value": null,
+          "scaled_final_pvp_value": null
+        }
+      },
+      {
+        "key": [
+          "talents",
+          103870,
+          132157,
           281265,
           1
         ],
@@ -18710,6 +18732,6 @@ window.WOW_PVP_DATA = {
         }
       }
     ],
-    "independent_hash": "2916c3a230e07bd07d6cfaeac7e978b0be30a2c72bc5c9d8aec27a029b1f7a2d"
+    "independent_hash": "ac4771080a0c63933126f951104dfa4865d51b269986f2e63c2b6960b2961899"
   }
 };
