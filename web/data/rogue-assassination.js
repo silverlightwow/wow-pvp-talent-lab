@@ -13293,11 +13293,6 @@ window.WOW_PVP_DATA = {
     },
     {
       "source": "wowhead",
-      "spell_id": 114018,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=114018'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
       "spell_id": 137034,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=137034'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
@@ -17582,7 +17577,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "rogue-assassination",
-  "generated_at": "2026-12-26T06:50:05.624483+00:00",
+  "generated_at": "2026-12-26T13:57:33.731152+00:00",
   "validation": {
     "abilities": 11,
     "abilities_with_pvp_mechanics": 11,
@@ -17597,7 +17592,7 @@ window.WOW_PVP_DATA = {
     ],
     "verification_status": "VERIFIED",
     "fetch_error_count": 0,
-    "source_warning_count": 148,
+    "source_warning_count": 147,
     "unresolved_count": 0,
     "review_required_count": 0,
     "fetch_error_examples": [],
@@ -17633,8 +17628,8 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "40ea85b400d47fbd91eea30bf0643cd48f4f419dc54bea74d29c021d689bb188",
-    "captured_at": "2026-12-26T06:33:33.449037+00:00",
+    "snapshot_hash": "6b4aee35af4756accda681145564e74c71f8aea04098c67e092ea69a2e1b82a8",
+    "captured_at": "2026-12-26T13:40:15.617952+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
