@@ -12647,7 +12647,7 @@ window.WOW_PVP_DATA = {
   },
   "spellbook_inventory": {
     "build": "12.1.7.71586",
-    "source_ref": "3071974863886fe9e79f88f6c6b2dad9f69034e3",
+    "source_ref": "852a46667bbc4603f6206cc5b7653189cd84f039",
     "baseline_spell_ids": [
       355913,
       356995,
@@ -15142,7 +15142,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "evoker-devastation",
-  "generated_at": "2026-12-25T07:06:32.134133+00:00",
+  "generated_at": "2026-12-26T06:46:19.410282+00:00",
   "validation": {
     "abilities": 5,
     "abilities_with_pvp_mechanics": 5,
@@ -15193,8 +15193,8 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "b9c964a844d8df447fbc7da7ad593762339d68d847f82936a775777c5600b62d",
-    "captured_at": "2026-12-25T06:53:54.972383+00:00",
+    "snapshot_hash": "40ea85b400d47fbd91eea30bf0643cd48f4f419dc54bea74d29c021d689bb188",
+    "captured_at": "2026-12-26T06:33:33.449037+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
