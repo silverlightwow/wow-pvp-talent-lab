@@ -12152,7 +12152,7 @@ window.WOW_PVP_DATA = {
   },
   "spellbook_inventory": {
     "build": "12.1.7.71586",
-    "source_ref": "6b42fe3a09cae6cce4d773c44b07cd97fe2efb9e",
+    "source_ref": "f7b2e8c9719253c07017578aa45a297fda45f203",
     "baseline_spell_ids": [
       3714,
       43265,
@@ -14878,7 +14878,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "death-knight-blood",
-  "generated_at": "2026-12-26T22:31:51.345584+00:00",
+  "generated_at": "2026-12-27T14:05:18.611343+00:00",
   "validation": {
     "abilities": 3,
     "abilities_with_pvp_mechanics": 3,
@@ -14929,8 +14929,8 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "f630c835249514a6363afff9d34726ffe256f5b5fa67fd3bb44af08fef195918",
-    "captured_at": "2026-12-26T22:21:54.558610+00:00",
+    "snapshot_hash": "1780b5c6c46f512c25d6d63cf6524adb25a0824faf8bd2c475167647960fb138",
+    "captured_at": "2026-12-27T13:54:21.653710+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
