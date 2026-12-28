@@ -13133,7 +13133,7 @@ window.WOW_PVP_DATA = {
   },
   "spellbook_inventory": {
     "build": "12.1.7.71586",
-    "source_ref": "4b20b69c52fda7b28ab102d970cd1ec485e7df65",
+    "source_ref": "5ed15ac26a4bc46af5a8047d27c13142d4461f63",
     "baseline_spell_ids": [
       136,
       781,
@@ -16971,7 +16971,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "hunter-beast-mastery",
-  "generated_at": "2026-12-27T22:50:39.280145+00:00",
+  "generated_at": "2026-12-28T07:32:34.497552+00:00",
   "validation": {
     "abilities": 4,
     "abilities_with_pvp_mechanics": 4,
@@ -17022,8 +17022,8 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "fd1cfc18711785d3ff75bee10d882f446b016b88f6b00b55061151abc9e34d2b",
-    "captured_at": "2026-12-27T22:37:29.017369+00:00",
+    "snapshot_hash": "4aca649977b2f5d6975e819edb6898268bfe404c5ecc2a9362cd2a3a0a6aa99a",
+    "captured_at": "2026-12-28T07:19:19.811958+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
