@@ -12737,7 +12737,7 @@ window.WOW_PVP_DATA = {
   },
   "spellbook_inventory": {
     "build": "12.1.7.71586",
-    "source_ref": "c48e56e44774e9fa4650299a1edef062f7c9334c",
+    "source_ref": "d2e9a8c6ff8046fab641bd53ff82fa27518bff3e",
     "baseline_spell_ids": [
       355913,
       356995,
@@ -15178,7 +15178,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "evoker-preservation",
-  "generated_at": "2026-12-29T07:50:22.562195+00:00",
+  "generated_at": "2026-12-29T20:37:38.385430+00:00",
   "validation": {
     "abilities": 5,
     "abilities_with_pvp_mechanics": 5,
@@ -15229,8 +15229,8 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "abfd63e7e18222985638b9e3c11a085121c85a2cceb15e9648bd078413a5d889",
-    "captured_at": "2026-12-29T07:37:45.188618+00:00",
+    "snapshot_hash": "85f738bd474b75a6213bb772f1be0fcf974d0a64688dd36b7c2cac6f243545b2",
+    "captured_at": "2026-12-29T20:24:35.346192+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
