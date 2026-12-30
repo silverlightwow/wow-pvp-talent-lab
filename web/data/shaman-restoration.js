@@ -4977,7 +4977,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 108280,
           "source_spell_id": 114942,
           "effect_index": 1,
-          "effect_text": "Heal (SP mod: 5.145)",
+          "effect_text": "Direct Heal (10) (SP mod: 5.145)",
           "base_value": null,
           "spell_pvp_multiplier": 1.75,
           "amount_kind": "direct",
@@ -5005,9 +5005,8 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "wowhead",
-            "drustvar",
             "simc",
+            "drustvar",
             "simc_generated"
           ],
           "source_notes": [],
@@ -12928,13 +12927,13 @@ window.WOW_PVP_DATA = {
     },
     {
       "source": "wowhead",
-      "spell_id": 116947,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=116947'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      "spell_id": 114942,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=114942'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
-      "spell_id": 123831,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=123831'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      "spell_id": 116947,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=116947'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -13962,7 +13961,7 @@ window.WOW_PVP_DATA = {
   },
   "spellbook_inventory": {
     "build": "12.1.7.71586",
-    "source_ref": "e25a00432c4c0926562dcabcdb58cf546f84b79b",
+    "source_ref": "723857d39c934935076856aa5289586184ce749f",
     "baseline_spell_ids": [
       2484,
       2645,
@@ -16903,7 +16902,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "shaman-restoration",
-  "generated_at": "2026-12-30T07:27:00.697506+00:00",
+  "generated_at": "2026-12-30T20:09:55.067815+00:00",
   "validation": {
     "abilities": 5,
     "abilities_with_pvp_mechanics": 5,
@@ -16954,8 +16953,8 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "2cf12cf3e9807d6273f7a2bf57edb472b37b814f07d0318b13d01dd377acd485",
-    "captured_at": "2026-12-30T07:10:14.712951+00:00",
+    "snapshot_hash": "58509fa430a7f9d62852838f4be6b2b9a4dfca2aca6951c58c161843fecd9d9a",
+    "captured_at": "2026-12-30T19:52:14.904017+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
