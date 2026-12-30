@@ -13692,7 +13692,7 @@ window.WOW_PVP_DATA = {
   },
   "spellbook_inventory": {
     "build": "12.1.7.71586",
-    "source_ref": "d2e9a8c6ff8046fab641bd53ff82fa27518bff3e",
+    "source_ref": "e25a00432c4c0926562dcabcdb58cf546f84b79b",
     "baseline_spell_ids": [
       17,
       453,
@@ -16508,7 +16508,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "priest-discipline",
-  "generated_at": "2026-12-29T20:40:33.637306+00:00",
+  "generated_at": "2026-12-30T07:25:26.781656+00:00",
   "validation": {
     "abilities": 6,
     "abilities_with_pvp_mechanics": 6,
@@ -16559,8 +16559,8 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "85f738bd474b75a6213bb772f1be0fcf974d0a64688dd36b7c2cac6f243545b2",
-    "captured_at": "2026-12-29T20:24:35.346192+00:00",
+    "snapshot_hash": "2cf12cf3e9807d6273f7a2bf57edb472b37b814f07d0318b13d01dd377acd485",
+    "captured_at": "2026-12-30T07:10:14.712951+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
