@@ -13474,7 +13474,7 @@ window.WOW_PVP_DATA = {
   },
   "spellbook_inventory": {
     "build": "12.1.7.71586",
-    "source_ref": "4b93d5f3f9a53bd1624562462d2fca90cca86c59",
+    "source_ref": "c5fe1cc99f2018cf680d8ee619d241f0aea7f51a",
     "baseline_spell_ids": [
       2484,
       2645,
@@ -16395,7 +16395,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "shaman-enhancement",
-  "generated_at": "2026-12-31T07:30:24.632849+00:00",
+  "generated_at": "2026-12-31T20:25:58.174099+00:00",
   "validation": {
     "abilities": 7,
     "abilities_with_pvp_mechanics": 7,
@@ -16446,8 +16446,8 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "dfe0ac664b2a8785e9ac190f52d6719c7098805c64a4acf2b69aea3ad22160d6",
-    "captured_at": "2026-12-31T07:13:27.466768+00:00",
+    "snapshot_hash": "2466f57c39c219a6c328f4e5b05df61ffa498cf46dd6050fafb3e417c5bc5846",
+    "captured_at": "2026-12-31T20:09:32.822231+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
