@@ -8812,7 +8812,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 444483,
           "source_spell_id": 114923,
           "effect_index": 1,
-          "effect_text": "Apply Aura (6) | Periodic Damage (3): arcane every 1 seconds (SP mod: 0.018803)",
+          "effect_text": "Apply Aura: Periodic Damage",
           "base_value": null,
           "spell_pvp_multiplier": 2.5,
           "amount_kind": "periodic",
@@ -8840,8 +8840,9 @@ window.WOW_PVP_DATA = {
             }
           ],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -11933,11 +11934,6 @@ window.WOW_PVP_DATA = {
   "source_warnings": [
     {
       "source": "wowhead",
-      "spell_id": 110959,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=110959'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
       "spell_id": 153626,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=153626'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
@@ -12530,11 +12526,6 @@ window.WOW_PVP_DATA = {
       "source": "wowhead",
       "spell_id": 1309497,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=1309497'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 114923,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=114923'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -13518,7 +13509,7 @@ window.WOW_PVP_DATA = {
   },
   "spellbook_inventory": {
     "build": "12.1.7.71586",
-    "source_ref": "723857d39c934935076856aa5289586184ce749f",
+    "source_ref": "4b93d5f3f9a53bd1624562462d2fca90cca86c59",
     "baseline_spell_ids": [
       66,
       120,
@@ -16256,7 +16247,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "mage-arcane",
-  "generated_at": "2026-12-30T20:06:06.966602+00:00",
+  "generated_at": "2026-12-31T07:27:09.267729+00:00",
   "validation": {
     "abilities": 7,
     "abilities_with_pvp_mechanics": 7,
@@ -16271,16 +16262,11 @@ window.WOW_PVP_DATA = {
     ],
     "verification_status": "VERIFIED",
     "fetch_error_count": 0,
-    "source_warning_count": 149,
+    "source_warning_count": 147,
     "unresolved_count": 0,
     "review_required_count": 0,
     "fetch_error_examples": [],
     "source_warning_examples": [
-      {
-        "source": "wowhead",
-        "spell_id": 110959,
-        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=110959'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-      },
       {
         "source": "wowhead",
         "spell_id": 153626,
@@ -16300,6 +16286,11 @@ window.WOW_PVP_DATA = {
         "source": "wowhead",
         "spell_id": 205022,
         "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=205022'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      },
+      {
+        "source": "wowhead",
+        "spell_id": 205025,
+        "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=205025'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
       }
     ],
     "unresolved_examples": [],
@@ -16307,8 +16298,8 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "58509fa430a7f9d62852838f4be6b2b9a4dfca2aca6951c58c161843fecd9d9a",
-    "captured_at": "2026-12-30T19:52:14.904017+00:00",
+    "snapshot_hash": "dfe0ac664b2a8785e9ac190f52d6719c7098805c64a4acf2b69aea3ad22160d6",
+    "captured_at": "2026-12-31T07:13:27.466768+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
