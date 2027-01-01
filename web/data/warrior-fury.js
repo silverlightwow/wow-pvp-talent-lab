@@ -3707,7 +3707,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 23881,
           "source_spell_id": 117313,
           "effect_index": 1,
-          "effect_text": "Direct Heal% (136)",
+          "effect_text": "Heal for % of Total Health",
           "base_value": 3.0,
           "spell_pvp_multiplier": 0.666667,
           "amount_kind": "direct",
@@ -3724,8 +3724,9 @@ window.WOW_PVP_DATA = {
           ],
           "aura_rules": [],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -3946,7 +3947,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 383848,
           "source_spell_id": 117313,
           "effect_index": 1,
-          "effect_text": "Direct Heal% (136)",
+          "effect_text": "Heal for % of Total Health",
           "base_value": 3.0,
           "spell_pvp_multiplier": 0.666667,
           "amount_kind": "direct",
@@ -3969,8 +3970,9 @@ window.WOW_PVP_DATA = {
           ],
           "aura_rules": [],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -4066,7 +4068,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 440277,
           "source_spell_id": 117313,
           "effect_index": 1,
-          "effect_text": "Direct Heal% (136)",
+          "effect_text": "Heal for % of Total Health",
           "base_value": 3.0,
           "spell_pvp_multiplier": 0.666667,
           "amount_kind": "direct",
@@ -4089,8 +4091,9 @@ window.WOW_PVP_DATA = {
           ],
           "aura_rules": [],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -7160,7 +7163,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 396749,
           "source_spell_id": 117313,
           "effect_index": 1,
-          "effect_text": "Direct Heal% (136)",
+          "effect_text": "Heal for % of Total Health",
           "base_value": 3.0,
           "spell_pvp_multiplier": 0.666667,
           "amount_kind": "direct",
@@ -7181,8 +7184,9 @@ window.WOW_PVP_DATA = {
           ],
           "aura_rules": [],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -10953,7 +10957,7 @@ window.WOW_PVP_DATA = {
           "talent_spell_id": 184361,
           "source_spell_id": 117313,
           "effect_index": 1,
-          "effect_text": "Direct Heal% (136)",
+          "effect_text": "Heal for % of Total Health",
           "base_value": 3.0,
           "spell_pvp_multiplier": 0.666667,
           "amount_kind": "direct",
@@ -10972,8 +10976,9 @@ window.WOW_PVP_DATA = {
           ],
           "aura_rules": [],
           "sources": [
-            "simc",
+            "wowhead",
             "drustvar",
+            "simc",
             "simc_generated"
           ],
           "source_notes": [],
@@ -11783,11 +11788,6 @@ window.WOW_PVP_DATA = {
       "source": "wowhead",
       "spell_id": 1300463,
       "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=1300463'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "source": "wowhead",
-      "spell_id": 117313,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.wowhead.com/spell=117313'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "source": "wowhead",
@@ -12796,7 +12796,7 @@ window.WOW_PVP_DATA = {
   },
   "spellbook_inventory": {
     "build": "12.1.7.71586",
-    "source_ref": "c5fe1cc99f2018cf680d8ee619d241f0aea7f51a",
+    "source_ref": "830674e611002ba118acc6739a909e7b76f894a0",
     "baseline_spell_ids": [
       100,
       355,
@@ -15509,7 +15509,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "warrior-fury",
-  "generated_at": "2026-12-31T20:27:36.174995+00:00",
+  "generated_at": "2027-01-01T07:51:32.564971+00:00",
   "validation": {
     "abilities": 2,
     "abilities_with_pvp_mechanics": 2,
@@ -15524,7 +15524,7 @@ window.WOW_PVP_DATA = {
     ],
     "verification_status": "VERIFIED",
     "fetch_error_count": 0,
-    "source_warning_count": 138,
+    "source_warning_count": 137,
     "unresolved_count": 0,
     "review_required_count": 0,
     "fetch_error_examples": [],
@@ -15560,8 +15560,8 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "2466f57c39c219a6c328f4e5b05df61ffa498cf46dd6050fafb3e417c5bc5846",
-    "captured_at": "2026-12-31T20:09:32.822231+00:00",
+    "snapshot_hash": "e822c8cd03e39e992a426025ef60bc31c620f9dbf322fc665253745fcbe414ff",
+    "captured_at": "2027-01-01T07:33:23.807877+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
