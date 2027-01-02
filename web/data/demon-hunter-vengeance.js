@@ -10810,7 +10810,7 @@ window.WOW_PVP_DATA = {
   },
   "spellbook_inventory": {
     "build": "12.1.7.71586",
-    "source_ref": "0f31a4f4098158282ca35a11943ac6387bdb63ce",
+    "source_ref": "ab1c68b3a3d2caf8f71af7ff163357eee92fc7a8",
     "baseline_spell_ids": [
       131347,
       183752,
@@ -13588,7 +13588,7 @@ window.WOW_PVP_DATA = {
     }
   },
   "slug": "demon-hunter-vengeance",
-  "generated_at": "2027-01-01T20:35:37.485995+00:00",
+  "generated_at": "2027-01-02T07:11:15.048005+00:00",
   "validation": {
     "abilities": 1,
     "abilities_with_pvp_mechanics": 1,
@@ -13639,8 +13639,8 @@ window.WOW_PVP_DATA = {
     "replay_verified": true
   },
   "source_snapshot": {
-    "snapshot_hash": "15a527b279c82b346b7eeaf4efbce64b8e27d324f898f5ee5e590d6107d3820c",
-    "captured_at": "2027-01-01T20:24:48.665541+00:00",
+    "snapshot_hash": "ead021740ba81394f764e6a27c1d5ce15003e6aa3b0ef1d86e6eba66173e7b7a",
+    "captured_at": "2027-01-02T07:00:22.789397+00:00",
     "parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "captured_parser_hash": "3a93102d80720f9b14836a88e49a5b322e7121217ea76a3465b41bc65afc8528",
     "archival_replay": false,
